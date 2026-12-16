@@ -321,7 +321,7 @@ def frames(path, record, count):
         cap.release()
 
 
-def render(video, timeline, sources, work):
+def render(video, timeline, sources, work, *, decorate=None):
     total = sum(t["frames"] for t in timeline)
     cmd = [
         "ffmpeg",
@@ -411,6 +411,8 @@ def render(video, timeline, sources, work):
                     if j == n - 1:
                         prev = frame.copy()
                     cv.multiply(frame, mask, dst=frame, scale=1 / 255)
+                    if decorate is not None:
+                        decorate(frame, scene, j, n)
                     stamp(frame, head, 164)
                     if j in subtitles:
                         sub, at = subtitles[j], j

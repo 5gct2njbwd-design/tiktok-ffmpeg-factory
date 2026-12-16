@@ -48,7 +48,7 @@ def word_count(video):
     )
 
 
-def produce(video, work):
+def produce(video, work, *, natural=False):
     import soundfile as sf
     from vosk import KaldiRecognizer, Model, SetLogLevel
 
@@ -63,7 +63,7 @@ def produce(video, work):
     scenes = video["scenes"]
     clips = []
     for i, scene in enumerate(scenes):
-        np.random.seed(21 + i)
+        np.random.seed(scene.get("seed", 21 + i) if natural else 21 + i)
         audio, _ = tts.synthesize(
             scene["text"], style, lang="fr", speed=speed, total_steps=10
         )
@@ -76,7 +76,7 @@ def produce(video, work):
     speech = sum(map(len, clips)) / tts.sample_rate
     target = count * 60 / 172
     tempo = 1.0
-    if not 166 <= count * 60 / (speech + sum(pauses)) <= 179:
+    if not natural and not 166 <= count * 60 / (speech + sum(pauses)) <= 179:
         tempo = float(np.clip(speech / max(0.1, target - sum(pauses)), 0.88, 1.12))
     LOG.info("Voix D, vitesse %.2f, correction atempo %.4f", speed, tempo)
     tracks = []

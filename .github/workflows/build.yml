@@ -170,7 +170,12 @@ jobs:
           elif [[ -n "$VIDEO_ID" ]]; then
             args=(--ids "$VIDEO_ID")
           fi
-          python render.py "${args[@]}"
+          if [[ "$VIDEO_ID" == "chile-miners-2010" ]]; then
+            unset COVERR_API_KEY
+            python -m chile.episode
+          else
+            python render.py "${args[@]}"
+          fi
       - name: Films contrôlés, planches, sources et crédits
         if: github.event_name != 'pull_request' && always() && !cancelled() && !inputs.test_coverr
         uses: actions/upload-artifact@v4
@@ -183,4 +188,14 @@ jobs:
             output/*.txt
           compression-level: 0
           if-no-files-found: error
-          retention-days: 2
+          retention-days: ${{ inputs.video_id == 'chile-miners-2010' && 14 || 2 }}
+      - name: Planche et mesures pour contrôle sur mobile
+        if: inputs.video_id == 'chile-miners-2010' && !inputs.test_coverr
+        uses: actions/upload-artifact@v4
+        with:
+          name: controle-chile-miners-2010
+          path: |
+            output/chile-miners-2010.jpg
+            output/chile-miners-2010.json
+            output/chile-miners-2010.txt
+          retention-days: 14

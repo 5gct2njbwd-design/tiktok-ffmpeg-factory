@@ -1,0 +1,90 @@
+{
+  "200": {
+    "provider": "NASA Earth Observatory",
+    "credit": "NASA Earth Observatory · Jesse Allen & Robert Simmon",
+    "page": "https://commons.wikimedia.org/wiki/File:San_Jose_Mine%2C_Chile.jpg",
+    "license": "Public domain",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "sha256": "0dc0f6e592cc9d249a4c6cc0f8e05da5ff36a170435b2882e3847cef16323db8"
+  },
+  "215": {
+    "provider": "Gobierno de Chile",
+    "credit": "Gobierno de Chile",
+    "page": "https://commons.wikimedia.org/wiki/File:Mina_San_Jos%C3%A9_-_Mass_at_Campamento_Esperanza_-_Gobierno_de_Chile.jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "sha256": "4feff5ceddab53bc605635f66e435e7679f1062088a2712747c0514f1b93758e"
+  },
+  "201": {
+    "provider": "Gobierno de Chile",
+    "credit": "Gobierno de Chile · José Manuel de la Maza",
+    "page": "https://commons.wikimedia.org/wiki/File:Mina_San_Jos%C3%A9_-Pi%C3%B1era_con_mensaje_de_mineros_atrapados.jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "sha256": "fb1c17262953dd66fb509e95b0bf99b559e3dcb51c0920edf9b48d6a465b56f6"
+  },
+  "10": {
+    "provider": "Gobierno de Chile",
+    "credit": "Gobierno de Chile",
+    "page": "https://commons.wikimedia.org/wiki/File:12.10.2010_Revisi%C3%B3n_del_plan_de_rescate_%285076776968%29.jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "sha256": "b747a67af1661b13093884ec4c4617fc829cbaa696ee3d6c031d6c905ac276c3"
+  },
+  "5": {
+    "provider": "Gobierno de Chile",
+    "credit": "Gobierno de Chile",
+    "page": "https://commons.wikimedia.org/wiki/File:12.10.10_Primera_prueba_de_la_c%C3%A1psula.jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "sha256": "e8e595194f10325153bb8494bec31dbe57a35d888c3db7f11bb066b162742533"
+  },
+  "2": {
+    "provider": "Gobierno de Chile",
+    "credit": "Gobierno de Chile",
+    "page": "https://commons.wikimedia.org/wiki/File:12.10.10_Descenso_del_primer_rescatista_%285076808127%29.jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "sha256": "73205e8fb4a120d423a96ed6614664bbfa948e34c79b4924230cb0880a629afd"
+  },
+  "21": {
+    "provider": "Gobierno de Chile",
+    "credit": "Gobierno de Chile",
+    "page": "https://commons.wikimedia.org/wiki/File:13.10.10_Florencio_%C3%81valos_%285077420228%29.jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "sha256": "8bd344dc5dafab518e99af2078200fb92ac124cff65bfce22dc004d9965bed82"
+  },
+  "28": {
+    "provider": "Gobierno de Chile",
+    "credit": "Gobierno de Chile",
+    "page": "https://commons.wikimedia.org/wiki/File:13.10.10_Osman_Araya.jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "sha256": "2240810297f1e5b8c4fa7b0883dc406e9259d3329ec5e02359d52901b36c5c8f"
+  },
+  "216": {
+    "provider": "Gobierno de Chile",
+    "credit": "Gobierno de Chile",
+    "page": "https://commons.wikimedia.org/wiki/File:Mina_San_Jos%C3%A9_-_Mario_G%C3%B3mez_Rescue_-_Gobierno_de_Chile.jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "sha256": "baae74465064550955f3197cdd32b936b4442c0c9cd602603ac1b2b1f4902e3c"
+  },
+  "205": {
+    "provider": "Gobierno de Chile",
+    "credit": "Gobierno de Chile",
+    "page": "https://commons.wikimedia.org/wiki/File:Mina_San_Jos%C3%A9_-_Luis_Urz%C3%BAa_-_Gobierno_de_Chile.jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "sha256": "65ff2db1275c4cadde57a013c9c9e4183afba66dd1eb10c9a9b42a7305fe1b00"
+  },
+  "7": {
+    "provider": "Gobierno de Chile",
+    "credit": "Gobierno de Chile",
+    "page": "https://commons.wikimedia.org/wiki/File:12.10.2010_Rescatistas.jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "sha256": "01f432f2ab80e4b2f4d1618a3fd8cabbff4ac61212bd03f3eccf31fb3380e985"
+  }
+}

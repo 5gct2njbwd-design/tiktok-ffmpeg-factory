@@ -225,11 +225,11 @@ def score(timeline, path):
     write_wave(path, bed)
 
 
-def mix(timeline, work, music):
+def mix(timeline, work, music, *, soundtrack=score):
     args = ["-i", work / "voice.wav"]
     graph = "[0:a]highpass=f=68,acompressor=threshold=0.16:ratio=2:attack=10:release=100[vo]"
     if music:
-        score(timeline, work / "music.wav")
+        soundtrack(timeline, work / "music.wav")
         args += ["-i", work / "music.wav"]
         graph += ";[1:a]volume=0.085[bed];[vo][bed]amix=inputs=2:normalize=0:duration=first[mix]"
     graph += (
