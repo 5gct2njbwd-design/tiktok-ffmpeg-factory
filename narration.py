@@ -122,18 +122,31 @@ def timeline(video, work):
     scale = float(video.get("length_scale", 1.04))
     if not 0.85 <= scale <= 1.25:
         raise ValueError("length_scale hors limites")
+    narrator = video.get("narrator", "piper")
+    if narrator not in ("D", "piper"):
+        raise ValueError("Narrateur inconnu")
+    takes = None
+    if not custom and narrator == "D":
+        from voice_d import produce
+
+        takes = produce(video, work)
     timeline = []
     tracks = []
     frame = 0
     for i, scene in enumerate(video["scenes"], 1):
-        audio, starts = personal(folder, i) if custom else synth(scene["text"], scale)
+        if takes is not None:
+            audio, starts, pause = takes[i - 1]
+        else:
+            audio, starts = (
+                personal(folder, i) if custom else synth(scene["text"], scale)
+            )
+            pause = float(scene.get("pause", 0.19))
         if (
             not np.isfinite(audio).all()
             or np.max(np.abs(audio)) < 0.015
             or np.std(audio) < 0.002
         ):
             raise ValueError(f"Voix absente au plan {i}")
-        pause = float(scene.get("pause", 0.19))
         if not 0 <= pause <= 1:
             raise ValueError("pause hors limites")
         frames = max(2 * FPS, round((len(audio) + pause * RATE) / STEP))
@@ -162,6 +175,15 @@ def timeline(video, work):
         frame += frames
     if not 60 * FPS <= frame <= 90 * FPS:
         raise ValueError(f"Durée {frame / FPS:.2f} s hors de [60, 90]")
+    if takes is not None:
+        from voice_d import word_count
+
+        wpm = word_count(video) * 60 * FPS / frame
+        LOG.info("Débit D avec pauses : %.1f mots/min", wpm)
+        if not 165 <= wpm <= 180:
+            raise ValueError(
+                f"Débit D hors cible ({wpm:.1f} mots/min), vérifier les pauses"
+            )
     write_wave(work / "voice.wav", np.concatenate(tracks))
     return timeline
 

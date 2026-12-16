@@ -12,7 +12,7 @@ on:
         description: "Voix de l’extrait uniquement"
         type: choice
         options: [A, B, C, D, E]
-        default: B
+        default: D
       video_id:
         description: "Identifiant à produire ou à reprendre (vide = lot entier)"
         type: string
@@ -34,7 +34,7 @@ concurrency:
 
 jobs:
   audition:
-    if: github.event_name == 'pull_request' || (github.event_name == 'workflow_dispatch' && (!inputs.mode || inputs.mode == 'audition') && !inputs.test_coverr)
+    if: (github.event_name == 'workflow_dispatch' && (!inputs.mode || inputs.mode == 'audition') && !inputs.test_coverr)
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     steps:
@@ -75,7 +75,7 @@ jobs:
 
       - name: Vérifier le montage court et ses sous-titres
         env:
-          VOICE: ${{ inputs.voice || 'B' }}
+          VOICE: ${{ inputs.voice || 'D' }}
         run: python -m audition.preview --voice "$VOICE"
       - uses: actions/upload-artifact@v4
         with:
@@ -119,7 +119,7 @@ jobs:
           fi
 
   render:
-    if: (github.event_name == 'schedule' && vars.FACTORY_DAILY == 'true') || (github.event_name == 'workflow_dispatch' && (inputs.mode == 'production' || inputs.test_coverr))
+    if: github.event_name == 'pull_request' || (github.event_name == 'schedule' && vars.FACTORY_DAILY == 'true') || (github.event_name == 'workflow_dispatch' && (inputs.mode == 'production' || inputs.test_coverr))
     runs-on: ubuntu-24.04
     timeout-minutes: 90
     steps:
@@ -141,7 +141,7 @@ jobs:
           python -m unittest discover -s tests -v
           python render.py --check
       - uses: actions/cache@v4
-        if: ${{ !inputs.test_coverr }}
+        if: github.event_name != 'pull_request' && !inputs.test_coverr
         with:
           path: .cache/fr_FR-upmc-medium.onnx*
           key: piper-pierre-${{ hashFiles('narration.py') }}
@@ -172,7 +172,7 @@ jobs:
           fi
           python render.py "${args[@]}"
       - name: Films contrôlés, planches, sources et crédits
-        if: always() && !cancelled() && !inputs.test_coverr
+        if: github.event_name != 'pull_request' && always() && !cancelled() && !inputs.test_coverr
         uses: actions/upload-artifact@v4
         with:
           name: tiktok-videos-${{ github.run_id }}-${{ github.run_attempt }}
