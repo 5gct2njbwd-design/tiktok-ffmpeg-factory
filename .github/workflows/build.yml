@@ -1,47 +1,94 @@
-
 name: Build TikTok videos
 
 on:
   workflow_dispatch:
+    inputs:
+      video_id:
+        description: "Identifiant à produire ou à reprendre (vide = lot entier)"
+        type: string
+        required: false
+      test_coverr:
+        description: "Tester Coverr uniquement (nécessite le secret)"
+        default: false
+        type: boolean
+  schedule:
+    - cron: "17 6 * * *"
+  pull_request:
 
 permissions:
   contents: read
 
+concurrency:
+  group: factory-${{ github.event_name }}-${{ github.ref }}
+  cancel-in-progress: false
+
 jobs:
   render:
-    runs-on: ubuntu-latest
-    timeout-minutes: 180
-
+    if: github.event_name != 'schedule' || vars.FACTORY_DAILY == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-
-      - name: Install dependencies
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Dépendances
         run: |
-          sudo apt-get update
-          sudo apt-get install -y ffmpeg fonts-dejavu-core
-          python -m pip install --upgrade pip
-          pip install -r requirements.txt
-
-      - name: Download French voice
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends ffmpeg fonts-open-sans
+          python -m pip install -r requirements.txt
+          python -m pip check
+      - name: Tests hors ligne
         run: |
-          mkdir -p models
-          curl -L --fail -o models/fr_FR-siwis-medium.onnx \
-            "https://huggingface.co/rhasspy/piper-voices/resolve/main/fr/fr_FR/siwis/medium/fr_FR-siwis-medium.onnx?download=true"
-          curl -L --fail -o models/fr_FR-siwis-medium.onnx.json \
-            "https://huggingface.co/rhasspy/piper-voices/resolve/main/fr/fr_FR/siwis/medium/fr_FR-siwis-medium.onnx.json?download=true"
-
-      - name: Render videos
+          python -m unittest discover -s tests -v
+          python render.py --check
+      - uses: actions/cache@v4
+        if: ${{ !inputs.test_coverr }}
+        with:
+          path: .cache/fr_FR-upmc-medium.onnx*
+          key: piper-pierre-${{ hashFiles('narration.py') }}
+      - name: Test réel Coverr
+        if: github.event_name == 'workflow_dispatch' && inputs.test_coverr
         env:
           COVERR_API_KEY: ${{ secrets.COVERR_API_KEY }}
         run: |
-          python render.py --input batch.json --output output --model models/fr_FR-siwis-medium.onnx
-
-      - name: Upload videos
-        if: always()
+          python - <<'PY'
+          from media import Library
+          from montage import frames
+          path, record = Library().choose({"visual_query":"ocean","providers":["coverr"]}, {}, 90)
+          assert record["provider"] == "Coverr"
+          assert sum(1 for _ in frames(path,record,90)) == 90
+          print("Coverr : recherche, téléchargement et décodage validés")
+          PY
+      - name: Démonstration sans secret sur la PR
+        if: github.event_name == 'pull_request'
+        run: python render.py --input examples/mars.json
+      - name: Production manuelle ou quotidienne
+        if: github.event_name != 'pull_request' && !inputs.test_coverr
+        env:
+          COVERR_API_KEY: ${{ secrets.COVERR_API_KEY }}
+          VIDEO_ID: ${{ inputs.video_id }}
+        run: |
+          args=()
+          if [[ "$GITHUB_EVENT_NAME" == "schedule" ]]; then
+            args=(--day "$(TZ=Europe/Paris date +%F)")
+          elif [[ -n "$VIDEO_ID" ]]; then
+            args=(--ids "$VIDEO_ID")
+          fi
+          python render.py "${args[@]}"
+      - name: Films contrôlés, planches, sources et crédits
+        if: always() && !cancelled() && !inputs.test_coverr
         uses: actions/upload-artifact@v4
         with:
-          name: tiktok-videos
-          path: output/*.mp4
-          if-no-files-found: warn
-          retention-days: 7
+          name: tiktok-videos-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            output/*.mp4
+            output/*.jpg
+            output/*.json
+            output/*.txt
+          compression-level: 0
+          if-no-files-found: error
+          retention-days: 2
