@@ -46,6 +46,7 @@ jobs:
           python -m unittest discover -s tests -v
           python render.py --check
       - uses: actions/cache@v4
+        if: ${{ !inputs.test_coverr }}
         with:
           path: .cache/fr_FR-upmc-medium.onnx*
           key: piper-pierre-${{ hashFiles('narration.py') }}
