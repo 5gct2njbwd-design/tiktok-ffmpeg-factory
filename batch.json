@@ -1,0 +1,35 @@
+{
+  "videos": [
+    {
+      "id": "demo-01",
+      "title": "Le mystère de la ville engloutie",
+      "voiceover": "Imagine une ville entière qui disparaît sous les eaux. Pendant des décennies, ses rues restent cachées, comme figées dans le temps. Puis un jour, le niveau de l'eau baisse et les premières traces réapparaissent. Des murs, des escaliers, des objets du quotidien : tout semble raconter la vie de ceux qui étaient là avant. Mais attention, cette vidéo est une mise en scène illustrative. Les images servent à créer une ambiance, pas à documenter un lieu précis. Alors, si tu pouvais explorer une ville engloutie, tu commencerais par quoi ?",
+      "scenes": [
+        {
+          "visual_query": "underwater ancient ruins city diving cinematic",
+          "caption": "Une ville sous l'eau ?"
+        },
+        {
+          "visual_query": "underwater stone street ruins diver",
+          "caption": "Des rues oubliées"
+        },
+        {
+          "visual_query": "underwater abandoned building architecture",
+          "caption": "Le temps s'est arrêté"
+        },
+        {
+          "visual_query": "underwater archaeology artifacts close up",
+          "caption": "Des traces du passé"
+        },
+        {
+          "visual_query": "diver exploring underwater ruins wide shot",
+          "caption": "Que découvrirais-tu ?"
+        },
+        {
+          "visual_query": "deep blue ocean sun rays underwater",
+          "caption": "Et toi, tu explorerais ?"
+        }
+      ]
+    }
+  ]
+}

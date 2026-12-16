@@ -1,0 +1,2 @@
+requests>=2.31,<3
+piper-tts>=1.2,<2
