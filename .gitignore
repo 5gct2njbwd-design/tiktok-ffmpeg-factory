@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+.cache/
+.ruff_cache/
+output/
+*.part
+.env

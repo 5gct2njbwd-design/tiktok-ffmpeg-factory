@@ -1,53 +1,61 @@
-# TikTok FFmpeg Cloud Factory
+# Les Marges de l’Histoire · Factory V2
 
-Production cloud depuis un iPhone : Claude prépare `batch.json`, GitHub Actions lance Piper + Pexels + FFmpeg, puis fournit les MP4 en téléchargement.
+Studio Cloud de courts documentaires en français. Le premier épisode raconte l’atterrissage de Perseverance, le 18 février 2021. Il utilise des documents NASA/JPL et des simulations identifiées à l’écran. Aucun compte de synthèse vocale ni aucune clé API ne sont nécessaires pour cet exemple.
 
-## Prérequis
-- Un compte GitHub gratuit et un dépôt **privé**.
-- Une clé API Pexels gratuite : https://www.pexels.com/api/
-- Le secret GitHub `PEXELS_API_KEY`.
-- Pas de PC local requis. Le dépôt se pilote depuis Safari / l'application GitHub.
+## Depuis Safari sur iPhone
 
-## Mise en route
-1. Crée un dépôt GitHub privé nommé `tiktok-ffmpeg-factory`.
-2. Téléverse tous les fichiers de ce pack en conservant leur arborescence.
-3. Dans le dépôt : Settings → Secrets and variables → Actions → New repository secret.
-   - Name : `PEXELS_API_KEY`
-   - Secret : ta clé Pexels.
-4. Ouvre l'onglet Actions, sélectionne **Build TikTok videos**, puis **Run workflow**.
-5. Le workflow lit `batch.json`, fabrique les vidéos et publie un artifact ZIP téléchargeable dans le résultat du workflow.
-6. Sur iPhone, ouvre le run terminé et télécharge `tiktok-videos`.
+1. Sur GitHub, ouvrir **Actions → Build TikTok videos → Run workflow**. Sélectionner la branche portant la V2. Une fois la V2 intégrée dans main, laisser les champs vides pour tout le lot, ou saisir un identifiant. Laisser le test Coverr décoché.
+2. Ouvrir l’exécution terminée. Sous **Artifacts**, toucher **tiktok-videos-…**. Il faut être connecté à GitHub. Si un bouton manque, demander la version pour ordinateur dans Safari.
+3. Dans **Fichiers → Téléchargements**, toucher le ZIP pour le décompresser. Contrôler le JPG, la vidéo avec le son et les sources JSON. Ouvrir le MP4 puis **Partager → Enregistrer la vidéo**. Joindre les crédits du TXT lors de la publication. Les téléchargements expirent après deux jours.
+4. Pour changer le programme, ouvrir **batch.json → crayon → Commit changes**. Garder la démonstration de référence dans [examples/mars.json](examples/mars.json). Le format des scènes a changé depuis la V1.
 
-## Modifier le contenu depuis le téléphone
-Édite `batch.json` dans GitHub (bouton crayon), remplace les exemples par les scripts validés par Claude, puis commit. Relance le workflow.
+Avant fusion, le formulaire GitHub peut afficher les champs de l’ancien workflow de main. Dans ce cas, choisir simplement la branche V2 pour rendre son lot. Une PR exécute la démo sans secret. Elle ne publie rien sur TikTok.
 
-## Format batch.json
-Chaque vidéo contient :
-- `id` : identifiant court, sans espace.
-- `title` : titre interne.
-- `voiceover` : narration française complète.
-- `scenes` : 6 à 10 scènes, chacune avec `visual_query` en anglais (meilleure recherche Pexels) et `caption` (texte court facultatif).
+**Confidentialité.** Le dépôt actuel est public. Le code, les textes, les fichiers ajoutés, les journaux et les artefacts peuvent être consultés par des tiers. Ne jamais déposer d’enregistrement confidentiel ni de clé. Pour une voix privée ou un sujet sous embargo, utiliser un dépôt privé et vérifier d’abord le budget Actions.
 
-Voir le fichier `batch.json` pour un exemple fonctionnel.
+## Deux films par jour
 
-## Paramètres de rendu
-- Vertical 1080x1920, H.264 / AAC, MP4.
-- Voix Piper française `fr_FR-siwis-medium`.
-- Vidéos stock Pexels téléchargées automatiquement.
-- Sous-titres français générés automatiquement à partir de la narration.
-- Les clips sont recadrés et accélérés / ralentis pour couvrir chaque scène.
-- Si une recherche Pexels échoue, le moteur crée une carte visuelle de secours à partir d'un fond uni et du texte de scène.
+Préparer deux entrées différentes par jour avec le même champ `publish_on` au format AAAA-MM-JJ. Après intégration sur la branche par défaut, dans **Settings → Secrets and variables → Actions → Variables**, créer `FACTORY_DAILY` avec la valeur `true`. Le lancement est prévu à 06 h 17 UTC et sélectionne la date de Paris. GitHub peut décaler ou suspendre des déclenchements. Un calendrier incomplet échoue avec le nombre d’entrées trouvées. Désactiver la variable pour mettre en pause. Ne pas l’activer sur la seule démo.
 
-## Coût et limites
-- FFmpeg et Piper sont gratuits / open source.
-- Pexels API est gratuite sous réserve de ses limites et conditions.
-- GitHub Actions a des quotas gratuits, variables selon le type de dépôt et l'offre. Le rendu de 60 vidéos doit être mesuré; ce pack ne promet pas que tous les lots tiendront dans le quota gratuit.
-- La génération de la voix dépend du téléchargement du modèle Piper. Les fichiers de modèle ne sont pas redistribués dans ce dépôt.
-- La clé Pexels ne doit jamais être écrite dans `batch.json`, dans le code ou dans un fichier public.
-- Vérifie les droits et la pertinence de chaque média, et ne présente jamais une vidéo stock comme une preuve documentaire d'un fait.
+Une production de 60 films suppose 60 scripts sourcés sur 30 jours. Le système automatise le montage à partir du lot. La rédaction, la vérification éditoriale, la publication et les droits des personnes restent à la charge de l’éditeur. Pour une reprise, lancer seulement l’identifiant en échec. Les films validés du même lot restent récupérables. Le mode CLI `--resume` évite de refaire un MP4 déjà validé si son empreinte et celle des entrées correspondent sur le même disque. Un nouveau runner GitHub repart sans les exports précédents.
 
-## Dépannage
-- `PEXELS_API_KEY missing` : ajouter le secret exactement sous ce nom.
-- `No scenes` : chaque vidéo doit contenir au moins une scène.
-- `Piper failed` : relancer le workflow; si l'URL du modèle change, vérifier la page officielle du modèle Piper.
-- Les rendus sont dans `output/` puis dans l'artifact `tiktok-videos`.
+## Contrat JSON
+
+- Racine `videos`, liste d’objets avec `id` unique (minuscules, chiffres, tirets, soulignés), `title`, `date` de l’événement depuis 2001, `sources` factuelles et `scenes`. Facultatif `music` (booléen, ambiance instrumentale originale), `length_scale` de 0,85 à 1,25 (plus élevé = plus lent), `publish_on` et `assets`.
+- Une scène est un plan. Les champs `text` successifs constituent le script. Viser 22 à 26 phrases brèves, environ 6 à 10 mots chacune. Durée imposée de 2 à 5 s par plan avec les pauses, 60 à 90 s au total. Raccourcir la phrase si le journal signale un dépassement. Écrire les nombres en lettres. Le champ `display` permet une transcription équivalente abrégée, par exemple une date en chiffres.
+- `visual_query` décrit le sujet concret. Sans `asset`, le moteur recherche des illustrations, dans l’ordre Coverr si configuré, Commons images, Commons vidéos. Pour imposer un ordre, utiliser `providers`. Les valeurs sont `coverr`, `commons-image`, `commons-video`, `nasa-image` et `nasa-video`. Les recherches NASA automatiques privilégient la prudence et exigent un crédit JPL explicite. Beaucoup de recherches ne satisfont pas ce filtre. Un résultat de recherche ne prouve jamais un fait.
+- Un `asset` désigne une entrée validée de `assets` avec `nasa_id` du catalogue images.nasa.gov, `media` (image ou video), `kind` (archive ou illustration), `credit` et éventuellement `license` (URL, politique JPL par défaut). Utiliser uniquement des documents dont on a vérifié la date, la provenance, la licence et les restrictions. Les identifiants de la démo sont fixés pour préserver le sens du récit. Un document indisponible provoque un échec.
+- `start` est le départ dans la vidéo source en secondes. `focus` contient [x, y, zoom] avec les coordonnées relatives de 0 à 1 et un zoom de 1 à 4. Sinon, détection de la zone de détail. Vérifier les sujets coupés et les textes déjà présents dans les médias. Le recadrage peut agrandir des archives peu définies.
+- `accent` choisit un mot jaune, `break_after` la limite souhaitée entre deux groupes de mots, `pause` le silence final de 0 à 1 seconde. Les horodatages suivent les phonèmes Piper. Si le nombre de mots diffère ou si `display` est fourni, la phrase entière suit son extrait vocal. Une seule couche de texte parlé, deux lignes au maximum.
+
+Exemple de plan à recherche automatique, à insérer parmi les autres scènes du lot.
+
+```json
+{
+  "text": "Sur Terre, on attend toujours la réponse.",
+  "accent": "réponse",
+  "visual_query": "radio telescope desert",
+  "providers": ["coverr", "commons-image", "commons-video"]
+}
+```
+
+## Voix personnelle et Coverr
+
+Des mémos vocaux M4A, WAV ou MP3 déposés dans `voice/<id>/01.m4a`, `02.m4a`, etc. remplacent automatiquement Piper. Un fichier par scène, dans l’ordre, sans long silence. Le sous-titre reprend la phrase complète pendant le plan. Le dossier doit être complet. Aucun clonage vocal, aucun envoi à un service de voix. Ne pas envoyer de mémo privé sur un dépôt public.
+
+Pour Coverr, créer une application sur [Developers](https://coverr.co/developers). Dans **Settings → Secrets and variables → Actions → New repository secret**, enregistrer uniquement `COVERR_API_KEY`. Cocher **Tester Coverr uniquement** pour tester la recherche, un téléchargement et le décodage de 90 images. Si le test échoue, contrôler le secret, le quota et le domaine de téléchargement. Aucun abonnement n’est requis pour la démonstration Mars.
+
+[Videos by Coverr](https://coverr.co/?utm_source=tiktok_ffmpeg_factory&utm_medium=referral&utm_campaign=api) · Ajouter « Videos by Coverr (coverr.co) » à la description de tout film utilisant ces médias. Conserver les attributions Commons et JPL. Lire [l’audit](AUDIT.md) avant publication.
+
+## Reproduire sur un runner Linux
+
+Python 3.12, FFmpeg et ffprobe avec libx264 et AAC, polices `fonts-open-sans`.
+
+```sh
+python -m pip install -r requirements.txt
+python -m unittest discover -s tests -v
+python render.py --check
+python render.py --input examples/mars.json --output output --resume
+```
+
+Le JPG présente chaque plan à mi-parcours. Le JSON documente les sources, les condensats SHA-256, les repères de sous-titres et les mesures. Le TXT fournit les crédits à reprendre. Le cache local des médias bruts est exclu de Git et des artefacts. Seuls Piper et le cache pip persistent entre les runners. Respecter les conditions de chaque fournisseur avant de conserver un original.
