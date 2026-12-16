@@ -33,7 +33,7 @@ jobs:
 
       - name: Render videos
         env:
-          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          COVERR_API_KEY: ${{ secrets.COVERR_API_KEY }}
         run: |
           python render.py --input batch.json --output output --model models/fr_FR-siwis-medium.onnx
 
