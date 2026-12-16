@@ -8,6 +8,11 @@ on:
         type: choice
         options: [audition, original, production]
         default: audition
+      voice:
+        description: "Voix de l’extrait uniquement"
+        type: choice
+        options: [A, B, C, D, E]
+        default: B
       video_id:
         description: "Identifiant à produire ou à reprendre (vide = lot entier)"
         type: string
@@ -29,7 +34,7 @@ concurrency:
 
 jobs:
   audition:
-    if: inputs.mode == 'audition' && !inputs.test_coverr
+    if: github.event_name == 'pull_request' || (github.event_name == 'workflow_dispatch' && (!inputs.mode || inputs.mode == 'audition') && !inputs.test_coverr)
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     steps:
@@ -57,6 +62,7 @@ jobs:
             .cache/audition/pock
             .cache/audition/vosk.zip
           key: audition-${{ hashFiles('audition/sha256.json') }}
+      - run: python -m unittest discover -s tests -v
       - name: Comparer cinq timbres sur un paragraphe identique
         run: python -m audition.generate
       - uses: actions/upload-artifact@v4
@@ -66,6 +72,18 @@ jobs:
           compression-level: 0
           if-no-files-found: error
           retention-days: 30
+
+      - name: Vérifier le montage court et ses sous-titres
+        env:
+          VOICE: ${{ inputs.voice || 'B' }}
+        run: python -m audition.preview --voice "$VOICE"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: extrait-mars-v21
+          path: output/extrait/
+          compression-level: 0
+          if-no-files-found: error
+          retention-days: 14
 
   original:
     if: inputs.mode == 'original'

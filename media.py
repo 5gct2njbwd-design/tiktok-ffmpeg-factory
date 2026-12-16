@@ -158,7 +158,14 @@ class Library:
             if "429" in str(err) or "401" in str(err) or "403" in str(err):
                 self.calls = 40
             raise
-        for row in sorted(data["hits"], key=lambda x: not x.get("is_vertical")):
+
+        # Preserve relevance order for comparable footage. A tall original beats
+        # a landscape file whose usable vertical crop would be smaller.
+        def rank(row):
+            h, w = int(row.get("max_height") or 0), int(row.get("max_width") or 0)
+            return (min(h, w * 16 / 9) >= 1920, bool(row.get("is_vertical")), h >= 2160)
+
+        for row in sorted(data["hits"], key=rank, reverse=True):
             url = (row.get("urls") or {}).get("mp4_download")
             if (
                 not url
@@ -180,6 +187,8 @@ class Library:
 
     def get(self, item):
         key = item["provider"] + ":" + item["id"]
+        if item.get("variant") == "original":
+            key += ":original"
         if key in self.downloads:
             return self.downloads[key]
         path = CACHE / sha256(key.encode()).hexdigest()
@@ -254,8 +263,28 @@ class Library:
     def checked(self, item, scene, frames):
         if item["kind"] not in ("archive", "illustration") or not item["credit"]:
             raise ValueError("Statut éditorial ou crédit manquant")
-        path, info = self.get(item)
         start = float(scene.get("start", 0))
+        if item["provider"] == "NASA" and item["media"] == "video":
+            # Never reuse the old ~large cache entry for an original master.
+            master = dict(
+                item,
+                variant="original",
+                url=item["url"].replace("~large.mp4", "~orig.mp4"),
+            )
+            try:
+                path, info = self.get(master)
+                if info["duration"] < start + frames / FPS:
+                    raise ValueError("Original trop court")
+                item = master
+            except (ValueError, RuntimeError) as err:
+                LOG.warning(
+                    "Original NASA indisponible (%s). Version large de la même référence.",
+                    err,
+                )
+                path, info = self.get(item)
+                item = dict(item, variant="large")
+        else:
+            path, info = self.get(item)
         if start < 0 or (
             item["media"] == "video" and info["duration"] < start + frames / FPS
         ):

@@ -1,15 +1,23 @@
-# Les Marges de l’Histoire · Factory V2
+# Les Marges de l’Histoire · Factory V2.1
 
 Studio Cloud de courts documentaires en français. Le premier épisode raconte l’atterrissage de Perseverance, le 18 février 2021. Il utilise des documents NASA/JPL et des simulations identifiées à l’écran. Aucun compte de synthèse vocale ni aucune clé API ne sont nécessaires pour cet exemple.
 
-## Depuis Safari sur iPhone
+## Comparatif Mars sur iPhone
 
-1. Sur GitHub, ouvrir **Actions → Build TikTok videos → Run workflow**. Sélectionner la branche portant la V2. Une fois la V2 intégrée dans main, laisser les champs vides pour tout le lot, ou saisir un identifiant. Laisser le test Coverr décoché.
+Dans les artefacts du contrôle de la PR, télécharger **voix-mars-v21** (30 jours) et **extrait-mars-v21** (14 jours). Décompresser dans Fichiers et écouter les M4A A à E au même volume. B illustre le montage, sans engagement. Le mode audition recalcule les repères de sous-titres sur la prise choisie et limite la vidéo à 15–20 secondes. Le paragraphe est isolé du lot de production.
+
+Pour refaire le test sur une autre prise, utiliser par exemple `gh workflow run build.yml --ref factory-v2.1 -f mode=audition -f voice=D`. Le mode original contrôle le fichier V2 tant que son artefact reste disponible. La production conserve Piper en attendant validation.
+
+## Production après validation
+
+### Depuis Safari sur iPhone
+
+1. Sur GitHub, ouvrir **Actions → Build TikTok videos → Run workflow**. Sélectionner la branche portant la V2. Une fois la V2 intégrée dans main, choisir le mode production et laisser video_id vide pour tout le lot, ou saisir un identifiant. Laisser le test Coverr décoché.
 2. Ouvrir l’exécution terminée. Sous **Artifacts**, toucher **tiktok-videos-…**. Il faut être connecté à GitHub. Si un bouton manque, demander la version pour ordinateur dans Safari.
 3. Dans **Fichiers → Téléchargements**, toucher le ZIP pour le décompresser. Contrôler le JPG, la vidéo avec le son et les sources JSON. Ouvrir le MP4 puis **Partager → Enregistrer la vidéo**. Joindre les crédits du TXT lors de la publication. Les téléchargements expirent après deux jours.
 4. Pour changer le programme, ouvrir **batch.json → crayon → Commit changes**. Garder la démonstration de référence dans [examples/mars.json](examples/mars.json). Le format des scènes a changé depuis la V1.
 
-Avant fusion, le formulaire GitHub peut afficher les champs de l’ancien workflow de main. Dans ce cas, choisir simplement la branche V2 pour rendre son lot. Une PR exécute la démo sans secret. Elle ne publie rien sur TikTok.
+Avant fusion, le formulaire GitHub peut afficher les champs de l’ancien workflow de main. Sur factory-v2.1, une exécution sans mode ou une PR lance le comparatif court sans secret. Elle ne publie rien sur TikTok.
 
 **Confidentialité.** Le dépôt actuel est public. Le code, les textes, les fichiers ajoutés, les journaux et les artefacts peuvent être consultés par des tiers. Ne jamais déposer d’enregistrement confidentiel ni de clé. Pour une voix privée ou un sujet sous embargo, utiliser un dépôt privé et vérifier d’abord le budget Actions.
 

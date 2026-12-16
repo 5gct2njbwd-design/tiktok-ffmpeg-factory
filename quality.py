@@ -19,7 +19,7 @@ def require(condition, message):
         raise ValueError("Contrôle : " + message)
 
 
-def streams(path, total):
+def streams(path, total, *, excerpt=False):
     meta = json.loads(
         run(
             "ffprobe",
@@ -46,7 +46,10 @@ def streams(path, total):
     require(a["codec_name"] == "aac" and int(a["sample_rate"]) == 48000, "format audio")
     require(abs(float(a["duration"]) - total / FPS) < 0.05, "décalage de durée audio")
     seconds = float(meta["format"]["duration"])
-    require(60 <= seconds <= 90.001 and abs(seconds - total / FPS) < 0.05, "durée")
+    low, high = (15, 20) if excerpt else (60, 90.001)
+    require(low <= seconds <= high and abs(seconds - total / FPS) < 0.05, "durée")
+    require(int(v.get("nb_frames", 0)) == total, "nombre d’images")
+    require(v.get("sample_aspect_ratio", "1:1") in ("1:1", "N/A"), "pixels non carrés")
     with path.open("rb") as f:
         header = f.read(4096)
     require(b"moov" in header and b"ftyp" in header, "MP4 faststart")
@@ -113,9 +116,9 @@ def check_cues(timeline):
     return dict(cues=count, max_anchor_delta_ms=round(max(errors) * 1000, 1))
 
 
-def inspect(path, timeline, sheet):
+def inspect(path, timeline, sheet, *, excerpt=False):
     total = sum(t["frames"] for t in timeline)
-    report = streams(path, total)
+    report = streams(path, total, excerpt=excerpt)
     report.update(audio(path))
     report.update(check_cues(timeline))
     columns = 5

@@ -11,7 +11,6 @@ import zipfile
 
 import numpy as np
 import requests
-import soundfile as sf
 
 from common import digest, ff, save
 
@@ -103,6 +102,8 @@ def synthesize(model, style):
 
 
 def normalize(samples, rate, output):
+    import soundfile as sf
+
     if not np.isfinite(samples).all() or np.max(np.abs(samples)) < 0.03:
         raise ValueError("Échantillon silencieux ou invalide")
     # Keep 90 ms of lead-in. Avoid clipping the initial consonant.
