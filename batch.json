@@ -56,8 +56,8 @@
       },
       "scenes": [
         {
-          "text": "Sur Mars, ce robot est déjà au sol.",
-          "accent": "déjà",
+          "text": "La NASA allait vivre sept minutes de terreur.",
+          "accent": "terreur",
           "visual_query": "Perseverance touchdown dust",
           "asset": "descente",
           "start": 180.8,
@@ -66,11 +66,11 @@
             0.744,
             2.14
           ],
-          "break_after": 2
+          "panel": true
         },
         {
-          "text": "Sur Terre, on attend toujours la réponse.",
-          "accent": "réponse",
+          "text": "Et personne sur Terre ne pouvait intervenir.",
+          "accent": "personne",
           "visual_query": "JPL mission control room",
           "asset": "controle",
           "start": 5.2,
@@ -79,11 +79,11 @@
             0.5,
             1.02
           ],
-          "break_after": 2
+          "pause": 0.28
         },
         {
-          "text": "Nous sommes le dix-huit février deux mille vingt et un.",
-          "accent": "février",
+          "text": "La raison tient à la distance entre Mars et la Terre.",
+          "accent": "Mars",
           "visual_query": "Mars globe",
           "asset": "simulation",
           "start": 28.7,
@@ -91,25 +91,10 @@
             0.428,
             0.5,
             1.0
-          ],
-          "display": "Nous sommes le 18 février 2021.",
-          "pause": 0.32
+          ]
         },
         {
-          "text": "En Californie, les ingénieurs retiennent leur souffle.",
-          "accent": "souffle",
-          "visual_query": "engineer control desk headset",
-          "asset": "controle",
-          "start": 28.25,
-          "focus": [
-            0.545,
-            0.5,
-            1.04
-          ],
-          "break_after": 2
-        },
-        {
-          "text": "Le signal met onze minutes et vingt-deux secondes à venir.",
+          "text": "Un signal radio met plus de onze minutes à la parcourir.",
           "accent": "onze",
           "visual_query": "Mars spacecraft orbit",
           "asset": "simulation",
@@ -119,10 +104,10 @@
             0.5,
             1.02
           ],
-          "break_after": 5
+          "break_after": 4
         },
         {
-          "text": "La descente, elle, ne dure que sept minutes.",
+          "text": "Or, la descente ne dure que sept minutes.",
           "accent": "sept",
           "visual_query": "meteor Mars sky",
           "asset": "simulation",
@@ -131,12 +116,24 @@
             0.42,
             0.5,
             1.0
-          ],
-          "break_after": 3
+          ]
         },
         {
-          "text": "Impossible de piloter depuis la Terre.",
-          "accent": "Impossible",
+          "text": "Quand les ingénieurs reçoivent le signal du début de la descente,",
+          "accent": "ingénieurs",
+          "visual_query": "engineer control desk headset",
+          "asset": "controle",
+          "start": 28.25,
+          "focus": [
+            0.545,
+            0.5,
+            1.04
+          ],
+          "pause": 0
+        },
+        {
+          "text": "Persévérance est donc déjà au sol.",
+          "accent": "déjà",
           "visual_query": "JPL ground control engineer",
           "asset": "controle",
           "start": 15.7,
@@ -145,11 +142,11 @@
             0.5,
             1.02
           ],
-          "break_after": 3
+          "pause": 0.32
         },
         {
-          "text": "Persévérance doit se débrouiller tout seul.",
-          "accent": "seul",
+          "text": "Mais dans quel état ?",
+          "accent": "état",
           "visual_query": "Mars descent capsule",
           "asset": "simulation",
           "start": 63.6,
@@ -158,10 +155,10 @@
             0.5,
             1.0
           ],
-          "break_after": 2
+          "pause": 0.48
         },
         {
-          "text": "Regardez ce parachute se déployer.",
+          "text": "Un parachute se déploie au-dessus de Persévérance.",
           "accent": "parachute",
           "visual_query": "Mars parachute inflation onboard",
           "asset": "descente",
@@ -170,11 +167,12 @@
             0.224,
             0.5,
             1.43
-          ]
+          ],
+          "panel": true
         },
         {
-          "text": "Il fait plus de vingt mètres de diamètre.",
-          "accent": "diamètre",
+          "text": "Plus de vingt mètres de diamètre. Et pourtant, ça ne suffit pas.",
+          "accent": "mètres",
           "visual_query": "parachute canopy",
           "asset": "descente",
           "start": 20,
@@ -183,10 +181,10 @@
             0.52,
             1.45
           ],
-          "break_after": 6
+          "panel": true
         },
         {
-          "text": "Le bouclier thermique se détache.",
+          "text": "Le bouclier thermique se détache à son tour.",
           "accent": "bouclier",
           "visual_query": "heat shield separation",
           "asset": "descente",
@@ -195,11 +193,12 @@
             0.486,
             0.46,
             1.48
-          ]
+          ],
+          "panel": true
         },
         {
-          "text": "Pour la première fois, la caméra voit le sol.",
-          "accent": "sol",
+          "text": "En dessous, des rochers menacent les roues du robot.",
+          "accent": "rochers",
           "visual_query": "Jezero crater aerial",
           "asset": "descente",
           "start": 99,
@@ -208,10 +207,10 @@
             0.48,
             1.37
           ],
-          "break_after": 4
+          "panel": true
         },
         {
-          "text": "Le robot compare le relief à une carte.",
+          "text": "Sa caméra compare le terrain à une carte.",
           "accent": "carte",
           "visual_query": "Jezero relief",
           "asset": "descente",
@@ -221,11 +220,11 @@
             0.47,
             1.37
           ],
-          "break_after": 5
+          "panel": true
         },
         {
-          "text": "Puis il choisit un terrain sans danger.",
-          "accent": "danger",
+          "text": "En quelques secondes, il choisit seul où se poser.",
+          "accent": "seul",
           "visual_query": "rover landing site",
           "asset": "descente",
           "start": 145,
@@ -234,11 +233,11 @@
             0.48,
             1.4
           ],
-          "break_after": 3
+          "panel": true
         },
         {
-          "text": "À deux kilomètres du sol, le parachute est largué.",
-          "accent": "largué",
+          "text": "Et là, il se sépare de son parachute.",
+          "accent": "parachute",
           "visual_query": "Mars backshell separation",
           "asset": "simulation",
           "start": 90,
@@ -246,12 +245,11 @@
             0.46,
             0.5,
             1
-          ],
-          "break_after": 5
+          ]
         },
         {
-          "text": "Huit moteurs freinent la chute.",
-          "accent": "moteurs",
+          "text": "Désormais, huit moteurs freinent sa chute.",
+          "accent": "huit",
           "visual_query": "thrusters Mars descent",
           "asset": "simulation",
           "start": 96.7,
@@ -262,8 +260,8 @@
           ]
         },
         {
-          "text": "C’est alors que la grue volante entre en action.",
-          "accent": "grue",
+          "text": "Comment descendre le robot sans poser les moteurs avec lui ?",
+          "accent": "moteurs",
           "visual_query": "sky crane Mars",
           "asset": "simulation",
           "start": 126.4,
@@ -272,10 +270,11 @@
             0.5,
             1.02
           ],
-          "break_after": 6
+          "pause": 0.22,
+          "break_after": 4
         },
         {
-          "text": "Elle descend le robot au bout de trois câbles.",
+          "text": "Une grue volante le suspend à trois câbles.",
           "accent": "câbles",
           "visual_query": "rover lowered by cables",
           "asset": "descente",
@@ -285,11 +284,11 @@
             0.248,
             2.25
           ],
-          "break_after": 4
+          "panel": true
         },
         {
-          "text": "Voici la photo prise juste avant le contact.",
-          "accent": "contact",
+          "text": "Cette photo saisit les derniers mètres de la descente.",
+          "accent": "mètres",
           "visual_query": "Perseverance hanging",
           "asset": "grue",
           "focus": [
@@ -300,7 +299,7 @@
           "break_after": 3
         },
         {
-          "text": "Dès que les roues touchent le sol, les câbles sont coupés.",
+          "text": "Au contact du sol, les câbles sont coupés.",
           "accent": "coupés",
           "visual_query": "Jezero rover wheel",
           "asset": "roue",
@@ -308,12 +307,11 @@
             0.295,
             0.5,
             1.0
-          ],
-          "break_after": 7
+          ]
         },
         {
-          "text": "Elle repart pour éviter de tomber sur le robot.",
-          "accent": "repart",
+          "text": "La grue s’éloigne pour retomber à bonne distance.",
+          "accent": "éloigne",
           "visual_query": "sky crane flyaway",
           "asset": "simulation",
           "start": 133.86,
@@ -321,11 +319,10 @@
             0.392,
             0.23,
             1.23
-          ],
-          "break_after": 4
+          ]
         },
         {
-          "text": "En Californie, la nouvelle arrive enfin.",
+          "text": "En Californie, le signal arrive enfin.",
           "accent": "enfin",
           "visual_query": "JPL controllers celebrate",
           "asset": "controle",
@@ -335,10 +332,10 @@
             0.5,
             1.05
           ],
-          "break_after": 2
+          "pause": 0.25
         },
         {
-          "text": "Une première image apparaît sur les écrans.",
+          "text": "Une première image confirme que Persévérance a survécu.",
           "accent": "image",
           "visual_query": "Perseverance first photo screens",
           "asset": "controle",
@@ -360,10 +357,10 @@
             0.396,
             1.57
           ],
-          "break_after": 6
+          "panel": true
         },
         {
-          "text": "Et si la vie avait existé dans ce lac ?",
+          "text": "Et si ses roches avaient gardé des traces de vie ?",
           "accent": "vie",
           "visual_query": "Jezero first color",
           "asset": "sol",
@@ -372,9 +369,10 @@
             0.5,
             1.0
           ],
-          "pause": 0.85
+          "pause": 0.55
         }
-      ]
+      ],
+      "narrator": "D"
     }
   ]
 }

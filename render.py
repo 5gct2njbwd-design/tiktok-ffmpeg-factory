@@ -60,6 +60,8 @@ def fingerprint(video):
     files = [
         *Path(".").glob("*.py"),
         Path("requirements.txt"),
+        Path("audition/generate.py"),
+        Path("audition/sha256.json"),
         *(Path("voice") / video["id"]).glob("*"),
     ]
     inputs = [(str(p), digest(p)) for p in sorted(files) if p.is_file()]
@@ -76,7 +78,11 @@ def credits(records, video, custom):
             )
         else:
             credits.append(item["credit"])
-    if not custom:
+    if not custom and video.get("narrator") == "D":
+        credits.append(
+            "Voix synthétique D · Supertone Supertonic 3 M5 · https://huggingface.co/Supertone/supertonic-3/blob/main/LICENSE"
+        )
+    elif not custom:
         credits.append(
             "Voix synthétique Piper, UPMC Pierre · données CC BY-SA 4.0 · https://github.com/marytts/upmc-pierre-data"
         )
@@ -110,6 +116,14 @@ def process(video, output, library, resume):
         ]
         render(video, tl, sources, work)
         result = inspect(work / "film.mp4", tl, work / "sheet.jpg")
+        if not tl[0]["personal"] and video.get("narrator") == "D":
+            from voice_d import word_count
+
+            result.update(
+                narrator="Supertonic 3 M5",
+                words=word_count(video),
+                wpm=round(word_count(video) * 60 / result["duration"], 2),
+            )
         result["render_seconds"] = round(time.monotonic() - start, 1)
         records = [item for _, item in sources]
         save(

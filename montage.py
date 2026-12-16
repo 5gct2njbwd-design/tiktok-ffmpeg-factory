@@ -83,6 +83,8 @@ def cues(t, accent, break_after=None):
     if len(offsets) == len(words) and len(words) >= 6 and t["frames"] >= 67:
         candidates = []
         for i in range(2, len(words) - 1):
+            if offsets[i] is None:
+                continue
             at = round(offsets[i] / STEP)
             if min(at, t["frames"] - at) < 26:
                 continue
@@ -122,6 +124,8 @@ def cues(t, accent, break_after=None):
     if break_after and len(offsets) == len(words):
         if not 0 < break_after < len(words):
             raise ValueError("Découpage de sous-titre impossible")
+        if offsets[break_after] is None:
+            raise ValueError("Repère de sous-titre absent")
         if (
             min(offsets[break_after] / STEP, t["frames"] - offsets[break_after] / STEP)
             >= 22
@@ -252,13 +256,25 @@ def shade():
     return np.broadcast_to(np.uint8(255 * rows)[:, None, None], (H, W, 3)).copy()
 
 
-def crop(img, point, progress, index):
+def framing(width, height, zoom, panel=False):
+    """Preserve intentional camera panels, but limit extra magnification."""
+    if not 1 <= zoom <= 4:
+        raise ValueError("zoom hors limites")
+    fit = max(W / width, H / height)
+    if not panel:
+        zoom = min(zoom, max(1.0, 1.35 / fit))
+    motion = 0.085 if fit * zoom <= 1.15 else (0.035 if fit * zoom <= 1.8 else 0.015)
+    return zoom, motion
+
+
+def crop(img, point, progress, index, panel=False):
     h, w = img.shape[:2]
     x, y, z = point
     if not (0 <= x <= 1 and 0 <= y <= 1 and 1 <= z <= 4):
         raise ValueError("focus hors limites")
     k = progress if index % 2 else 1 - progress
-    scale = max(W / w, H / h) * z * (1 + 0.085 * k)
+    z, motion = framing(w, h, z, panel)
+    scale = max(W / w, H / h) * z * (1 + motion * k)
     dx = np.clip(
         x * w * scale - W / 2 + (progress - 0.5) * 68 * (-1) ** (index // 2),
         0,
@@ -266,7 +282,9 @@ def crop(img, point, progress, index):
     )
     dy = np.clip(y * h * scale - H / 2 + (k - 0.5) * 40, 0, h * scale - H)
     mat = np.float32([[scale, 0, -dx], [0, scale, -dy]])
-    return cv.warpAffine(img, mat, (W, H), borderMode=cv.BORDER_REPLICATE)
+    return cv.warpAffine(
+        img, mat, (W, H), flags=cv.INTER_LANCZOS4, borderMode=cv.BORDER_REPLICATE
+    )
 
 
 def frames(path, record, count):
@@ -328,13 +346,13 @@ def render(video, timeline, sources, work):
         "-threads",
         "2",
         "-preset",
-        "veryfast",
+        "medium",
         "-crf",
-        "19",
+        "18",
         "-maxrate",
-        "10M",
+        "20M",
         "-bufsize",
-        "16M",
+        "32M",
         "-pix_fmt",
         "yuv420p",
         "-profile:v",
@@ -376,7 +394,15 @@ def render(video, timeline, sources, work):
                 for j, img in enumerate(frames(path, record, n)):
                     if j == 0:
                         t["focus"] = scene.get("focus") or focus(img)
-                    frame = crop(img, t["focus"], j / (n - 1), i)
+                        t["base_zoom"], t["extra_zoom"] = framing(
+                            img.shape[1],
+                            img.shape[0],
+                            t["focus"][2],
+                            scene.get("panel", False),
+                        )
+                    frame = crop(
+                        img, t["focus"], j / (n - 1), i, scene.get("panel", False)
+                    )
                     if j == n // 2 and cv.resize(frame, (64, 108)).std() < 4:
                         raise ValueError(f"Plan {i + 1} uniforme")
                     if j < transition:

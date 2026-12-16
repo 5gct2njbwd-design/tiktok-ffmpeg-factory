@@ -66,7 +66,8 @@
             0.744,
             2.14
           ],
-          "break_after": 2
+          "break_after": 2,
+          "panel": true
         },
         {
           "text": "Sur Terre, on attend toujours la réponse.",
@@ -170,7 +171,8 @@
             0.224,
             0.5,
             1.43
-          ]
+          ],
+          "panel": true
         },
         {
           "text": "Il fait plus de vingt mètres de diamètre.",
@@ -183,7 +185,8 @@
             0.52,
             1.45
           ],
-          "break_after": 6
+          "break_after": 6,
+          "panel": true
         },
         {
           "text": "Le bouclier thermique se détache.",
@@ -195,7 +198,8 @@
             0.486,
             0.46,
             1.48
-          ]
+          ],
+          "panel": true
         },
         {
           "text": "Pour la première fois, la caméra voit le sol.",
@@ -208,7 +212,8 @@
             0.48,
             1.37
           ],
-          "break_after": 4
+          "break_after": 4,
+          "panel": true
         },
         {
           "text": "Le robot compare le relief à une carte.",
@@ -221,7 +226,8 @@
             0.47,
             1.37
           ],
-          "break_after": 5
+          "break_after": 5,
+          "panel": true
         },
         {
           "text": "Puis il choisit un terrain sans danger.",
@@ -234,7 +240,8 @@
             0.48,
             1.4
           ],
-          "break_after": 3
+          "break_after": 3,
+          "panel": true
         },
         {
           "text": "À deux kilomètres du sol, le parachute est largué.",
@@ -285,7 +292,8 @@
             0.248,
             2.25
           ],
-          "break_after": 4
+          "break_after": 4,
+          "panel": true
         },
         {
           "text": "Voici la photo prise juste avant le contact.",
@@ -360,7 +368,8 @@
             0.396,
             1.57
           ],
-          "break_after": 6
+          "break_after": 6,
+          "panel": true
         },
         {
           "text": "Et si la vie avait existé dans ce lac ?",
