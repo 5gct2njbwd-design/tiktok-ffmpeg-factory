@@ -1,20 +1,31 @@
 name: Build TikTok videos
 
 on:
+  push:
+    branches: [v3-factory]
+    paths: ['inbox/current.json']
   workflow_dispatch:
     inputs:
       mode:
-        description: "Un épisode V3, ou modes V2 historiques"
+        description: "Lot, épisode V3, mesure ou modes historiques"
         type: choice
-        options: [episode, audition, original, production]
+        options: [batch, episode, benchmark, audition, original, production]
         default: episode
+      only_id:
+        description: "Relancer seulement cet ID dans le lot"
+        type: string
+      benchmark:
+        description: "Mode benchmark seulement, nombre de mesures sans export"
+        type: choice
+        options: ["1", "3", "5"]
+        default: "1"
       voice:
         description: "Voix de l’extrait uniquement"
         type: choice
         options: [A, B, C, D, E]
         default: D
       video_id:
-        description: "Nom du manifeste V3 sans .json (vide = current), ou ID V2"
+        description: "Noms sans .json, séparés par des virgules pour un lot (vide = boîte de réception)"
         type: string
         required: false
       test_coverr:
@@ -29,12 +40,99 @@ permissions:
   contents: read
 
 concurrency:
-  group: factory-${{ github.event_name }}-${{ github.ref }}
+  group: factory-${{ github.ref }}-${{ github.event_name == 'pull_request' && 'pr' || 'render' }}
   cancel-in-progress: false
 
 jobs:
+  plan:
+    if: github.ref == 'refs/heads/v3-factory' && ((github.event_name == 'push' && vars.FACTORY_AUTO == 'true') || (github.event_name == 'workflow_dispatch' && (inputs.mode == 'batch' || inputs.mode == 'benchmark' || !inputs.mode) && !inputs.test_coverr))
+    runs-on: ubuntu-24.04
+    outputs:
+      ids: ${{ steps.plan.outputs.ids }}
+      names: ${{ steps.select.outputs.names }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - id: select
+        env:
+          NAMES: ${{ inputs.video_id }}
+          MODE: ${{ inputs.mode }}
+        run: |
+          if [[ -z "$MODE" && ! -f inbox/current.json ]]; then
+            NAMES=current
+            if [[ ! -f episodes/current.json ]]; then NAMES=chile-miners-2010; fi
+          fi
+          [[ "$NAMES" =~ ^[a-z0-9,_\ -]*$ ]] || exit 2
+          echo "names=$NAMES" >> "$GITHUB_OUTPUT"
+      - id: plan
+        env:
+          NAMES: ${{ steps.select.outputs.names }}
+          ONLY: ${{ inputs.only_id }}
+          BENCH: ${{ inputs.mode == 'benchmark' && inputs.benchmark || '0' }}
+        run: python3 -m v3.batch plan
+
+  batch:
+    needs: plan
+    name: Film • ${{ matrix.id }}
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        id: ${{ fromJSON(needs.plan.outputs.ids) }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    env:
+      EPISODE_ID: ${{ matrix.id }}
+      NAMES: ${{ needs.plan.outputs.names }}
+      ONLY: ${{ inputs.only_id }}
+      BENCH: ${{ inputs.mode == 'benchmark' && inputs.benchmark || '0' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Dépendances CPU
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends ffmpeg fonts-open-sans
+          python -m pip install -r requirements.txt
+          python -m pip check
+      - uses: actions/cache@v4
+        with:
+          key: models-v3-${{ hashFiles('audition/sha256.json') }}
+          path: |
+            .cache/audition/super
+            .cache/audition/vosk.zip
+      - uses: actions/cache@v4
+        if: inputs.mode != 'benchmark'
+        with:
+          key: approved-media-v1-${{ matrix.id }}-${{ hashFiles('episodes/*.json', 'inbox/current.json') }}
+          restore-keys: approved-media-v1-${{ matrix.id }}-
+          path: .cache/approved
+      - name: Production isolée
+        run: python -m v3.batch worker
+      - uses: actions/upload-artifact@v4
+        if: success() && inputs.mode != 'benchmark'
+        with:
+          name: film-${{ matrix.id }}-${{ github.run_id }}-${{ github.run_attempt }}
+          path: output/batch/
+          retention-days: 7
+          if-no-files-found: error
+          compression-level: 0
+      - uses: actions/upload-artifact@v4
+        if: always() && !cancelled()
+        with:
+          name: mesures-${{ matrix.id }}-${{ github.run_id }}-${{ github.run_attempt }}
+          path: output/metrics/
+          retention-days: 14
+          if-no-files-found: warn
+
   episode:
-    if: github.event_name == 'workflow_dispatch' && (!inputs.mode || inputs.mode == 'episode') && !inputs.test_coverr
+    if: github.event_name == 'workflow_dispatch' && inputs.mode == 'episode' && !inputs.test_coverr
     runs-on: ubuntu-24.04
     timeout-minutes: 45
     steps:
