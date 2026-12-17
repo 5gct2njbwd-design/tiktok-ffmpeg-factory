@@ -6,7 +6,7 @@ from types import SimpleNamespace
 import unittest
 from unittest.mock import patch, Mock
 
-from v3 import batch, drive, remote
+from v3 import batch, connect, drive, remote
 from v3.manifest import Asset
 from v3.summary import summarize
 
@@ -248,3 +248,69 @@ class DriveTest(unittest.TestCase):
             (dest / "video/test.mp4").write_text("corrupt")
             with self.assertRaises(drive.DriveError):
                 drive.validate_bundle(dest)
+
+    def test_oauth_setup(self):
+        from urllib.parse import parse_qs, urlsplit
+        import hashlib
+        import base64
+
+        root = dict(self.item, mimeType=drive.FOLDER)
+        token = dict(scope=drive.SCOPE, access_token="access", refresh_token="refresh")
+        with (
+            patch("v3.connect.HTTPServer") as server,
+            patch("v3.connect.webbrowser.open") as browser,
+            patch(
+                "v3.connect.request", side_effect=[token, {"files": []}, root]
+            ) as api,
+        ):
+            callback = server.return_value.__enter__.return_value
+            callback.server_port = 12345
+            callback.code = "response"
+            data = connect.connect(dict(client_id="client", client_secret="secret"))
+            params = parse_qs(urlsplit(browser.call_args.args[0]).query)
+            self.assertEqual(params["state"], [callback.state])
+            self.assertEqual(params["scope"], [drive.SCOPE])
+            self.assertEqual(params["redirect_uri"], ["http://127.0.0.1:12345/"])
+            self.assertNotIn("client_secret", params)
+            verifier = api.call_args_list[0].kwargs["data"]["code_verifier"]
+            digest = hashlib.sha256(verifier.encode()).digest()
+            self.assertEqual(
+                params["code_challenge"],
+                [base64.urlsafe_b64encode(digest).decode().rstrip("=")],
+            )
+            self.assertNotIn("access_token", data)
+            self.assertEqual(data["folder_id"], "remote")
+            self.assertEqual(data["refresh_token"], "refresh")
+
+    def test_refuse_broader_token(self):
+        with patch.object(
+            drive,
+            "request",
+            return_value={"scope": "https://www.googleapis.com/auth/drive"},
+        ):
+            with self.assertRaises(drive.DriveError):
+                drive.Drive(
+                    dict(
+                        client_id="client",
+                        client_secret="secret",
+                        refresh_token="token",
+                        folder_id="root",
+                    )
+                )
+
+    def test_drive_duplicate_script(self):
+        properties = dict(script="a" * 64, manifest="b" * 64)
+        self.client.find = Mock(
+            return_value=dict(
+                self.item, mimeType=drive.FOLDER, appProperties=properties
+            )
+        )
+        with patch.object(drive, "request") as api:
+            self.assertEqual(self.client.folder("root", "sample", properties), "remote")
+            with self.assertRaises(drive.DriveError):
+                self.client.folder("root", "new-id", properties)
+            with self.assertRaises(drive.DriveError):
+                self.client.folder(
+                    "root", "sample", dict(properties, manifest="c" * 64)
+                )
+            api.assert_not_called()

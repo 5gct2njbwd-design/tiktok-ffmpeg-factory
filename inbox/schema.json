@@ -1,0 +1,600 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$defs": {
+    "Asset": {
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "enum": [
+            "archive",
+            "illustration",
+            "reconstruction",
+            "diagram"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "credit": {
+          "pattern": "\\S",
+          "title": "Credit",
+          "type": "string"
+        },
+        "license": {
+          "enum": [
+            "CC BY 2.0",
+            "CC BY 2.5",
+            "CC BY 3.0",
+            "CC BY 4.0",
+            "CC0",
+            "Public domain",
+            "Original"
+          ],
+          "title": "License",
+          "type": "string"
+        },
+        "rights_checked": {
+          "title": "Rights Checked",
+          "type": "boolean"
+        },
+        "provider": {
+          "anyOf": [
+            {
+              "pattern": "\\S",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Provider"
+        },
+        "page": {
+          "anyOf": [
+            {
+              "format": "uri",
+              "maxLength": 2083,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Page"
+        },
+        "license_url": {
+          "anyOf": [
+            {
+              "format": "uri",
+              "maxLength": 2083,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "License Url"
+        },
+        "file": {
+          "anyOf": [
+            {
+              "pattern": "\\S",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "File"
+        },
+        "source_url": {
+          "anyOf": [
+            {
+              "pattern": "\\S",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Source Url"
+        },
+        "commons": {
+          "anyOf": [
+            {
+              "pattern": "\\S",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Commons"
+        },
+        "sha256": {
+          "anyOf": [
+            {
+              "pattern": "^[0-9a-f]{64}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Sha256"
+        },
+        "media": {
+          "default": "image",
+          "enum": [
+            "image",
+            "video"
+          ],
+          "title": "Media",
+          "type": "string"
+        },
+        "crop": {
+          "anyOf": [
+            {
+              "maxItems": 4,
+              "minItems": 4,
+              "prefixItems": [
+                {
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                {
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                {
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                {
+                  "minimum": 0,
+                  "type": "integer"
+                }
+              ],
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Crop"
+        },
+        "inset": {
+          "default": false,
+          "title": "Inset",
+          "type": "boolean"
+        },
+        "diagram": {
+          "anyOf": [
+            {
+              "enum": [
+                "depth",
+                "shaft"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Diagram"
+        },
+        "heading": {
+          "anyOf": [
+            {
+              "pattern": "\\S",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Heading"
+        },
+        "depth": {
+          "anyOf": [
+            {
+              "pattern": "\\S",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Depth"
+        }
+      },
+      "required": [
+        "kind",
+        "credit",
+        "license",
+        "rights_checked"
+      ],
+      "title": "Asset",
+      "type": "object"
+    },
+    "Display": {
+      "additionalProperties": false,
+      "properties": {
+        "start": {
+          "minimum": 0,
+          "title": "Start",
+          "type": "integer"
+        },
+        "count": {
+          "minimum": 1,
+          "title": "Count",
+          "type": "integer"
+        },
+        "word": {
+          "pattern": "\\S",
+          "title": "Word",
+          "type": "string"
+        }
+      },
+      "required": [
+        "start",
+        "count",
+        "word"
+      ],
+      "title": "Display",
+      "type": "object"
+    },
+    "Fact": {
+      "additionalProperties": false,
+      "properties": {
+        "claim": {
+          "pattern": "\\S",
+          "title": "Claim",
+          "type": "string"
+        },
+        "url": {
+          "format": "uri",
+          "maxLength": 2083,
+          "minLength": 1,
+          "title": "Url",
+          "type": "string"
+        },
+        "verified": {
+          "title": "Verified",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "claim",
+        "url",
+        "verified"
+      ],
+      "title": "Fact",
+      "type": "object"
+    },
+    "Paragraph": {
+      "additionalProperties": false,
+      "properties": {
+        "text": {
+          "pattern": "\\S",
+          "title": "Text",
+          "type": "string"
+        },
+        "pause": {
+          "default": 0.12,
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Pause",
+          "type": "number"
+        },
+        "seed": {
+          "anyOf": [
+            {
+              "maximum": 4294967295,
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Seed"
+        },
+        "display": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/Display"
+          },
+          "title": "Display",
+          "type": "array"
+        }
+      },
+      "required": [
+        "text"
+      ],
+      "title": "Paragraph",
+      "type": "object"
+    },
+    "Shot": {
+      "additionalProperties": false,
+      "properties": {
+        "start": {
+          "maxItems": 2,
+          "minItems": 2,
+          "prefixItems": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "minimum": 0,
+              "type": "integer"
+            }
+          ],
+          "title": "Start",
+          "type": "array"
+        },
+        "asset": {
+          "pattern": "\\S",
+          "title": "Asset",
+          "type": "string"
+        },
+        "accent": {
+          "pattern": "\\S",
+          "title": "Accent",
+          "type": "string"
+        },
+        "focus": {
+          "default": [
+            0.5,
+            0.5,
+            1
+          ],
+          "maxItems": 3,
+          "minItems": 3,
+          "prefixItems": [
+            {
+              "maximum": 1,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "maximum": 1,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "maximum": 4,
+              "minimum": 1,
+              "type": "number"
+            }
+          ],
+          "title": "Focus",
+          "type": "array"
+        },
+        "split": {
+          "anyOf": [
+            {
+              "exclusiveMinimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Split"
+        },
+        "offset": {
+          "default": 0,
+          "minimum": 0,
+          "title": "Offset",
+          "type": "number"
+        },
+        "label": {
+          "anyOf": [
+            {
+              "pattern": "\\S",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Label"
+        },
+        "label_size": {
+          "default": 51,
+          "maximum": 90,
+          "minimum": 20,
+          "title": "Label Size",
+          "type": "integer"
+        },
+        "label_y": {
+          "default": 419,
+          "maximum": 1020,
+          "minimum": 310,
+          "title": "Label Y",
+          "type": "integer"
+        },
+        "closing": {
+          "default": [],
+          "items": {
+            "pattern": "\\S",
+            "type": "string"
+          },
+          "maxItems": 3,
+          "title": "Closing",
+          "type": "array"
+        }
+      },
+      "required": [
+        "start",
+        "asset",
+        "accent"
+      ],
+      "title": "Shot",
+      "type": "object"
+    },
+    "Episode": {
+      "additionalProperties": false,
+      "properties": {
+        "version": {
+          "const": 3,
+          "title": "Version",
+          "type": "integer"
+        },
+        "id": {
+          "pattern": "^[a-z0-9][a-z0-9_-]{0,63}$",
+          "title": "Id",
+          "type": "string"
+        },
+        "date": {
+          "format": "date",
+          "title": "Date",
+          "type": "string"
+        },
+        "title": {
+          "pattern": "\\S",
+          "title": "Title",
+          "type": "string"
+        },
+        "description": {
+          "pattern": "\\S",
+          "title": "Description",
+          "type": "string"
+        },
+        "cover_title": {
+          "pattern": "\\S",
+          "title": "Cover Title",
+          "type": "string"
+        },
+        "cover_bridge": {
+          "default": "",
+          "title": "Cover Bridge",
+          "type": "string"
+        },
+        "cover_impact": {
+          "pattern": "\\S",
+          "title": "Cover Impact",
+          "type": "string"
+        },
+        "cover_footer": {
+          "pattern": "\\S",
+          "title": "Cover Footer",
+          "type": "string"
+        },
+        "cover_shot": {
+          "default": 0,
+          "minimum": 0,
+          "title": "Cover Shot",
+          "type": "integer"
+        },
+        "facts": {
+          "items": {
+            "$ref": "#/$defs/Fact"
+          },
+          "minItems": 1,
+          "title": "Facts",
+          "type": "array"
+        },
+        "speed": {
+          "default": 1.11,
+          "maximum": 1.15,
+          "minimum": 1.1,
+          "title": "Speed",
+          "type": "number"
+        },
+        "music_lift": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Music Lift"
+        },
+        "paragraphs": {
+          "items": {
+            "$ref": "#/$defs/Paragraph"
+          },
+          "minItems": 1,
+          "title": "Paragraphs",
+          "type": "array"
+        },
+        "assets": {
+          "additionalProperties": {
+            "$ref": "#/$defs/Asset"
+          },
+          "title": "Assets",
+          "type": "object"
+        },
+        "shots": {
+          "items": {
+            "$ref": "#/$defs/Shot"
+          },
+          "minItems": 1,
+          "title": "Shots",
+          "type": "array"
+        }
+      },
+      "required": [
+        "version",
+        "id",
+        "date",
+        "title",
+        "description",
+        "cover_title",
+        "cover_impact",
+        "cover_footer",
+        "facts",
+        "paragraphs",
+        "assets",
+        "shots"
+      ],
+      "title": "Episode",
+      "type": "object"
+    }
+  },
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "episodes"
+  ],
+  "properties": {
+    "episodes": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 30,
+      "items": {
+        "oneOf": [
+          {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9_-]{0,63}$"
+          },
+          {
+            "$ref": "#/$defs/Episode"
+          }
+        ]
+      }
+    }
+  }
+}

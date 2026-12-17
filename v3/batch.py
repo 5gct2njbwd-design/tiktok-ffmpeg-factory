@@ -8,7 +8,6 @@ import json
 import os
 from pathlib import Path
 import re
-import resource
 import subprocess
 import sys
 import time
@@ -124,6 +123,8 @@ def organize(raw, target, key):
 
 
 def usage():
+    import resource  # Linux render workers only. OAuth setup also runs on Windows.
+
     own = resource.getrusage(resource.RUSAGE_SELF)
     children = resource.getrusage(resource.RUSAGE_CHILDREN)
     return (

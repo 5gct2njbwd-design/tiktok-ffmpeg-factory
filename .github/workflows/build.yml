@@ -9,8 +9,8 @@ on:
       mode:
         description: "Lot, épisode V3, mesure ou modes historiques"
         type: choice
-        options: [batch, episode, benchmark, audition, original, production]
-        default: episode
+        options: [auto, batch, episode, benchmark, audition, original, production]
+        default: auto
       only_id:
         description: "Relancer seulement cet ID dans le lot"
         type: string
@@ -45,7 +45,7 @@ concurrency:
 
 jobs:
   plan:
-    if: github.ref == 'refs/heads/v3-factory' && ((github.event_name == 'push' && vars.FACTORY_AUTO == 'true') || (github.event_name == 'workflow_dispatch' && (inputs.mode == 'batch' || inputs.mode == 'benchmark' || !inputs.mode) && !inputs.test_coverr))
+    if: github.ref == 'refs/heads/v3-factory' && ((github.event_name == 'push' && vars.FACTORY_AUTO == 'true') || (github.event_name == 'workflow_dispatch' && (inputs.mode == 'batch' || inputs.mode == 'benchmark' || inputs.mode == 'auto' || !inputs.mode) && !inputs.test_coverr))
     runs-on: ubuntu-24.04
     outputs:
       ids: ${{ steps.plan.outputs.ids }}
@@ -59,7 +59,7 @@ jobs:
           NAMES: ${{ inputs.video_id }}
           MODE: ${{ inputs.mode }}
         run: |
-          if [[ -z "$MODE" && ! -f inbox/current.json ]]; then
+          if [[ "$GITHUB_EVENT_NAME" == workflow_dispatch && ( -z "$MODE" || "$MODE" == auto ) && -z "$NAMES" && ! -f inbox/current.json ]]; then
             NAMES=current
             if [[ ! -f episodes/current.json ]]; then NAMES=chile-miners-2010; fi
           fi

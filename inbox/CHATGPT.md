@@ -1,0 +1,38 @@
+# Préparer un lot dans ChatGPT
+
+Dans une conversation ChatGPT avec accès aux sources, joindre ce fichier, [le schéma](schema.json) et [l’exemple complet](../episodes/chile-miners-2010.json). Préciser les sujets, textes imposés et dates. Copier la consigne ci-dessous. Le moteur ne nécessite ni appel à un modèle de langage, ni clé d’API, ni développement par épisode.
+
+> Prépare pour Les Marges de l’Histoire un fichier UTF-8 nommé current.json. Respecte le schéma fourni. Le seul champ racine est episodes, une liste de manifestes complets. Produis du JSON sans commentaires, commandes ni balises Markdown. Ne modifie pas le dépôt. Réutilise les règles de l’exemple, jamais ses références ou crédits pour un autre sujet. Ne livre pas de lot prêt à lancer si une preuve manque. Liste alors les points précis qui restent à vérifier.
+>
+> Attribue à chaque épisode un id unique en minuscules ASCII de 1 à 64 caractères, sans espaces. N’emploie que des chiffres, des lettres, le tiret et le soulignement, en commençant par une lettre ou un chiffre. Fournis version 3, title, date ISO, description, cover_title, cover_bridge facultatif, cover_impact, cover_footer avec la date et cover_shot. Choisis pour la couverture une archive autorisée avec un sujet dans la moitié haute. Ne mets pas de description sur l’image. Pour facts, ouvre les sources documentaires et recoupe les affirmations. Renseigne claim, url et verified pour chacune. N’invente aucun fait, média, droit, auteur, identifiant ou condensat.
+>
+> Écris une narration française immersive, sans préambule, avec enjeux, révélations vérifiées et dénouement. Si je fournis le texte, conserve-le. Regroupe les phrases en paragraphes cohérents dans paragraphs. Le moteur lit directement text. Écris les dates et nombres en lettres pour la voix, avec display pour leur seule typographie. Vise environ 185 à 210 mots et 61 à 75 secondes. Utilise speed 1.11, une pause de 0,07 à 0,20 seconde après chaque paragraphe et quelques pauses dramatiques courtes. Aucune adaptation de vitesse par plan.
+>
+> Renseigne assets avec les seules images et vidéos dont tu as ouvert la fiche de droits et vérifié la pertinence. Privilégie Wikimedia Commons et le champ commons selon l’exemple ci-dessous. Renseigne la licence exacte et l’auteur, sans traduction du crédit. Refuse les restrictions NC, ND ou toute licence absente de la liste. Une reconstitution porte kind reconstruction. Un visuel contextuel non contemporain porte kind illustration. Réserve archive aux véritables documents de l’événement. Les déclarations rights_checked et verified ne passent à true qu’après vérification réelle. Ne demande jamais de secret.
+>
+> Choisis 20 à 26 plans distincts d’environ 2 à 4 secondes. Chaque shot référence une clé asset et un mot accent. Tous les indices démarrent à zéro. start = [indice du paragraphe, indice du mot dans ce paragraphe avant display]. Le premier start vaut [0,0]. Les suivants sont strictement croissants. Chaque plan se termine au début du suivant. Évite de couper sur une ponctuation, un mot fusionné ou un nom propre difficile à reconnaître. Ne génère pas une seconde couche de sous-titres. Laisse split absent si tu n’as pas de coupure sûre. Vérifie que le JSON est complet et que les indices sont valides.
+
+## Média distant sans dépôt manuel
+
+Cet objet est un exemple réel de fiche d’archive, réutilisable uniquement pour le sujet correspondant. Il peut remplacer une entrée locale dans assets. Le nom Commons est décodé, sans préfixe File. La fiche de licence garde son URL.
+
+```json
+{
+  "commons": "Mina_San_José_-_Mass_at_Campamento_Esperanza_-_Gobierno_de_Chile.jpg",
+  "kind": "archive",
+  "media": "image",
+  "provider": "Gobierno de Chile",
+  "credit": "Gobierno de Chile",
+  "page": "https://commons.wikimedia.org/wiki/File:Mina_San_Jos%C3%A9_-_Mass_at_Campamento_Esperanza_-_Gobierno_de_Chile.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "rights_checked": true
+}
+```
+
+- **commons** — Le moteur demande à Wikimedia le fichier courant, la licence, les restrictions, la page, l’auteur CC BY et l’empreinte SHA-1. Si la fiche Artist comporte des précisions, reprendre son texte intégral sans balises dans credit. Ajouter sha256 si la version doit impérativement rester figée. L’autorisation de publier et le droit à l’image restent à vérifier par l’éditeur.
+- **source_url** — Autre possibilité, une URL directe HTTPS définitive vers upload.wikimedia.org ou thumb.wikimedia.org sous /wikipedia/commons/, ou images-assets.nasa.gov sous /image/ ou /video/. Le SHA-256 du fichier exact est obligatoire. Sur ordinateur, utiliser `sha256sum photo.jpg` ou `shasum -a 256 photo.jpg`. Ne pas déduire une licence d’un nom de domaine. Les liens signés, paramètres de requête et redirections sont refusés.
+- **file** — Chemin relatif au dépôt si le fichier y est déjà présent, avec son SHA-256. Les trois modes sont exclusifs. Les schémas générés par le moteur ne nécessitent pas de fichier.
+- **Formats distants** — JPEG ou PNG jusqu’à 32 Mo, MP4, MOV, WebM ou Ogg jusqu’à 350 Mo. Le contrôle existant vérifie aussi les dimensions et le conteneur. Un échec arrête l’épisode concerné, sans image de substitution. Le cache ne dispense pas de vérifier les empreintes.
+
+Pour un lot de manifestes déjà stockés, [example.json](example.json) montre la forme abrégée avec les noms de fichiers sans extension. Les deux formes peuvent être mélangées. Le texte du lot et les résultats GitHub sont publics.

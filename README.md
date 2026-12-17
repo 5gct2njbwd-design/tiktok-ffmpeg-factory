@@ -1,26 +1,47 @@
-# Les Marges de l’Histoire · V3, phase 1
+# Les Marges de l’Histoire · V3, phase 2
 
-Un manifeste JSON pilote un épisode. Le moteur produit le film, sa couverture Cinematic Edition V2, un aperçu de grille, une planche de contrôle, la description, les sources et les mesures. Le mode `episode` ne demande ni secret ni abonnement. Il ne publie rien.
+Un fichier JSON suffit pour produire un lot de 1 à 30 épisodes, avec au plus trois rendus simultanés. Chaque film conserve le moteur V3 de phase 1 et ses contrôles. Aucune publication automatique. Google Drive reste facultatif.
 
-[Spécification officielle](V3_SPEC.md) · [Audit du moteur](AUDIT-V3.md) · [Manifeste complet des 33 mineurs](episodes/chile-miners-2010.json) · [Modes V2 conservés](README-V2.md)
+[Spécification](V3_SPEC.md) · [Consigne ChatGPT](inbox/CHATGPT.md) · [Schéma du lot](inbox/schema.json) · [Exemple complet](episodes/chile-miners-2010.json) · [Connecter Drive](DRIVE.md) · [Audit](AUDIT-V3.md) · [Modes V2](README-V2.md)
 
 ## Depuis Safari sur iPhone
 
-1. Se connecter à [GitHub Actions](https://github.com/5gct2njbwd-design/tiktok-ffmpeg-factory/actions/workflows/build.yml), ouvrir **Build TikTok videos**, puis **Run workflow**. Demander la version pour ordinateur si nécessaire.
-2. Choisir impérativement la branche **v3-factory**. Si GitHub affiche les champs, choisir **episode**, laisser Coverr décoché et donner le nom du manifeste sans extension, par exemple `chile-miners-2010`. La voix A–E ne concerne que les auditions V2.
-3. Si le formulaire de la branche par défaut n’affiche aucun champ ou si le nom reste vide, le mode V3 lit `episodes/current.json` lorsqu’il existe. En son absence, il rend le pilote chilien. Vérifier la branche et lancer.
-4. Dans l’exécution terminée, toucher **episode-v3-…** pour télécharger le ZIP complet ou **controle-v3-…** pour les fichiers légers. Les deux expirent après 14 jours. Dans **Fichiers → Téléchargements**, toucher le ZIP, puis le MP4 et **Partager → Enregistrer la vidéo**.
-5. Contrôler le son, la planche et la grille avant diffusion. Conserver les crédits et les mentions de licence, y compris pour la couverture. Le dépôt et ses journaux sont publics. Ne pas ajouter de médias privés, de clés ou d’archives sans droits.
+1. Donner à ChatGPT la [consigne](inbox/CHATGPT.md), le schéma et l’exemple avec les sujets souhaités. Demander **current.json**. Relire les faits, les images et les droits. Le dépôt et ses journaux sont publics. Aucun secret ou média confidentiel.
+2. Sur [v3-factory/inbox](https://github.com/5gct2njbwd-design/tiktok-ffmpeg-factory/tree/v3-factory/inbox), choisir **Add file → Upload files** ou modifier le fichier existant avec le crayon. Enregistrer seulement **inbox/current.json** sur **v3-factory**. Pour un essai, copier [example.json](inbox/example.json) sous ce nom. Ne pas modifier le code. Les médias distants autorisés sont récupérés pendant le rendu.
+3. **Option en un geste** — Dans [Variables du dépôt](https://github.com/5gct2njbwd-design/tiktok-ffmpeg-factory/settings/variables/actions), créer une fois `FACTORY_AUTO` avec la valeur `true`. Chaque mise à jour de ce fichier sur cette branche lance alors le lot. Attendre la fin avant d’en envoyer un autre. GitHub peut remplacer une exécution en attente si plusieurs lots s’accumulent.
+4. **Sans déclenchement automatique** — Ouvrir [Build TikTok videos](https://github.com/5gct2njbwd-design/tiktok-ffmpeg-factory/actions/workflows/build.yml) → **Run workflow** → **v3-factory**. Choisir **batch** et laisser les noms vides. Si GitHub masque les champs, le mode automatique lit le même fichier. En son absence, le mode automatique utilise `episodes/current.json` puis, à défaut, le pilote chilien. Demander la version pour ordinateur de Safari si nécessaire.
+5. Ouvrir le résumé de l’exécution. Sous **Artifacts**, télécharger un ZIP **film-…** par épisode réussi (7 jours) et **mesures-…** pour les statistiques (14 jours). Dans **Fichiers → Téléchargements**, décompresser, ouvrir le MP4, toucher **Partager → Enregistrer la vidéo**. Avec [Drive activé](DRIVE.md), retrouver directement le dossier dans l’application Drive. Contrôler le son, les sous-titres, la planche, la grille et les crédits avant diffusion.
+6. **Échec** — Pour une panne temporaire, utiliser **Re-run failed jobs** ou relancer le job du film concerné. Pour corriger le contenu, remplacer le JSON par un lot contenant seulement les épisodes corrigés ou renseigner `only_id` en mode **batch** si le formulaire le propose. Une relance GitHub de la même exécution utilise l’ancienne révision.
+
+## Lots et relances en ligne de commande
+
+Ces commandes sont des alternatives. Remplacer les exemples de noms et d’identifiants par les siens.
+
+```bash
+gh workflow run build.yml --ref v3-factory -f mode=batch
+gh workflow run build.yml --ref v3-factory -f mode=batch -f video_id=nom1,nom2
+gh workflow run build.yml --ref v3-factory -f mode=batch -f only_id=identifiant
+python -m v3.batch plan
+python -m v3.batch run --parallel 3
+python -m v3.batch run --only identifiant
+```
+
+- **Entrée** — La clé `episodes` contient des manifestes complets ou des noms de fichiers sous `episodes/` sans extension. `video_id` (localement `--names`) remplace cette liste. `only_id` (localement `--only`) filtre par ID du manifeste, y compris si le nom du fichier diffère. Pour relancer un lot nommé, redonner aussi les noms.
+- **Protection** — Identifiants uniques et narrations distinctes après normalisation de la casse et des espaces. Un lot illisible, une référence introuvable ou un doublon bloque la planification. Ensuite chaque épisode est indépendant. Une seule nouvelle tentative automatique pour un téléchargement distant transitoire. Les autres erreurs arrêtent le film concerné.
+- **Stockage** — Sous `output/batch/<id>/`, dossiers `video`, `miniatures`, `textes`, `rapports` et reçu `checksums.json`. En local, une sortie identique et vérifiée est réutilisée. Une sortie différente sous le même ID est refusée. Les machines GitHub sont temporaires, donc un nouveau lancement complet peut recalculer les films. Drive vérifie aussi l’ID et la narration entre les lots, sans écrasement.
+- **Cache** — Dépendances Python, Supertonic, Vosk et médias distants contrôlés. Le cache GitHub des médias est restauré par identifiant. Le cache local est partagé entre les épisodes. Les données en cache peuvent expirer, les empreintes restent contrôlées.
+- **Mesures** — Chaque tâche consigne le temps écoulé, les secondes CPU utilisateur et système, le pic mémoire par processus, les octets livrés et les essais dans `output/metrics/`. Le résumé consolide ces valeurs. Le mode `benchmark` reproduit le pilote 1, 3 ou 5 fois sans exporter les copies. Le plafond reste fixé à trois.
+- **Compatibilité** — Pour retrouver les archives individuelles de phase 1, choisir explicitement `episode` avec un seul nom. Les ZIP **episode-v3-…** et **controle-v3-…** restent alors disponibles 14 jours.
 
 ## Préparer un autre épisode sans changer le code
 
-Dupliquer le manifeste d’exemple dans `episodes/current.json` ou `episodes/<nom>.json` sur **v3-factory**. Conserver l’exemple pour les tests. Déposer les médias autorisés dans le dépôt et utiliser des chemins relatifs à sa racine. Un manifeste contient toutes les décisions de production. Il ne s’appuie ni sur le script Python du Chili ni sur le lot Mars.
+Dupliquer le manifeste d’exemple dans `episodes/current.json` ou `episodes/<nom>.json` sur **v3-factory**. Conserver l’exemple pour les tests. Utiliser les [sources distantes autorisées](inbox/CHATGPT.md) ou des chemins relatifs à la racine pour les médias locaux. Un manifeste contient toutes les décisions de production. Il ne s’appuie ni sur le script Python du Chili ni sur le lot Mars.
 
 - **Identité** — `version` vaut 3. Choisir un `id` court en minuscules sans espaces, un `title`, une `date` ISO et une `description`. L’identifiant détermine les noms en sortie.
 - **Faits** — pour chaque affirmation importante, renseigner dans `facts` une formulation vérifiée, une URL et `verified: true` après lecture de la source. Une recherche d’image ne constitue pas une source factuelle.
 - **Voix** — chaque objet de `paragraphs` contient le `text` prononcé en français, les nombres en lettres, éventuellement une `pause` finale en secondes de 0 à 1 et une graine `seed` reproductible. La vitesse globale `speed` va de 1,10 à 1,15. Viser initialement 185 à 210 mots. La durée et le débit mesurés décident de l’acceptation. Le moteur ne réécrit pas le texte et n’accélère aucun segment pour le faire tenir.
 - **Typographie** — `display` permet de représenter plusieurs mots parlés par un seul groupe visuel. Par exemple `{"start":3,"count":3,"word":"2010,"}` affiche « 2010, » à la place de « deux mille dix, ». Utiliser ces remplacements dans l’ordre et sans chevauchement.
-- **Visuels** — les clés de `assets` nomment des fichiers `image` ou `video` déjà sélectionnés. Fournir `file`, `sha256` obtenu avec `sha256sum chemin`, `credit`, `license`, `kind` et `rights_checked: true`. Une archive exige `provider`, `page` et `license_url`. Les valeurs admises figurent dans [le validateur](v3/manifest.py). Utiliser `reconstruction` pour une reconstitution IA, `illustration` pour une autre illustration et `diagram` pour les schémas de profondeur ou de puits. Le moteur affiche leur statut. Les vérifications automatiques portent sur les déclarations, les formats et les empreintes. L’examen des droits et des faits reste éditorial.
+- **Visuels** — les clés de `assets` nomment des fichiers `image` ou `video` déjà sélectionnés. Pour un média local, fournir `file`, `sha256` obtenu avec `sha256sum chemin`, `credit`, `license`, `kind` et `rights_checked: true`. Une archive exige `provider`, `page` et `license_url`. Les valeurs admises figurent dans [le validateur](v3/manifest.py). Utiliser `reconstruction` pour une reconstitution IA, `illustration` pour une autre illustration et `diagram` pour les schémas de profondeur ou de puits. Le moteur affiche leur statut. Les vérifications automatiques portent sur les déclarations, les formats et les empreintes. L’examen des droits et des faits reste éditorial.
 - **Montage** — tous les indices commencent à zéro. `shots[].start` désigne [paragraphe, mot prononcé] avant les substitutions. Commencer à [0,0], dans l’ordre, et viser 2 à 5 s par plan. Renseigner `asset`, `accent` et éventuellement `split` (nombre de groupes affichés avant le second sous-titre), `focus` [x, y, zoom] et `offset` en secondes pour une vidéo. `music_lift` choisit le plan du changement musical. Sans lui, la piste originale V2 reste continue.
 - **Couverture** — `cover_shot` choisit le plan de fond. Préférer une photo d’archive dont le sujet reste visible dans la partie haute. Renseigner `cover_title`, éventuellement `cover_bridge`, puis `cover_impact` et `cover_footer` avec la date à afficher. La description reste séparée.
 
