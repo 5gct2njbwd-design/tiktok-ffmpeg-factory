@@ -1,0 +1,600 @@
+{
+  "version": 3,
+  "id": "apollo-8-earthrise",
+  "title": "Apollo 8 · Qui a pris la photo du lever de Terre ?",
+  "date": "1968-12-24",
+  "description": "Le 24 décembre 1968, une photo en noir et blanc précède de peu le célèbre Lever de Terre. Comment a-t-on retrouvé le photographe ? #Apollo8 #Histoire #Espace #Earthrise",
+  "cover_title": "LEVER",
+  "cover_bridge": "DE",
+  "cover_impact": "TERRE",
+  "cover_footer": "24 DÉCEMBRE 1968",
+  "cover_shot": 21,
+  "editorial": {
+    "topic": "Exploration spatiale",
+    "structure": "Enquête photographique",
+    "hook": "La pellicule noir et blanc menace le cliché couleur",
+    "experiment": "Point de vue du photographe dès la première image",
+    "beats": [
+      1,
+      2,
+      4,
+      7,
+      9,
+      11,
+      14,
+      16,
+      19,
+      20
+    ]
+  },
+  "facts": [
+    {
+      "claim": "Le 24 décembre 1968, Borman, Lovell et Anders sont les premiers humains en orbite lunaire.",
+      "url": "https://www.nasa.gov/mission/apollo-8/",
+      "verified": true
+    },
+    {
+      "claim": "Les astronautes voient la Terre au début de la quatrième révolution. Le premier cliché est monochrome.",
+      "url": "https://www.nasa.gov/history/50-years-ago-apollo-8-in-lunar-orbit/",
+      "verified": true
+    },
+    {
+      "claim": "Anders utilise un téléobjectif, réclame le magasin couleur à Lovell. Borman et Anders ont tous deux revendiqué la prise de vue. Les calculs de visibilité identifient le hublot d’Anders.",
+      "url": "https://www.smithsonianmag.com/science-nature/who-took-legendary-earthrise-photo-apollo-8-180967505/",
+      "verified": true
+    },
+    {
+      "claim": "La NASA reconstitue la trajectoire et les vues des hublots puis synchronise les clichés de la séquence.",
+      "url": "https://science.nasa.gov/svs/earthrise-the-45th-anniversary/",
+      "verified": true
+    }
+  ],
+  "speed": 1.13,
+  "music_lift": 19,
+  "paragraphs": [
+    {
+      "text": "Cette photo a failli rester en noir et blanc. Pour la prendre en couleur, il faut changer de pellicule. Et le vaisseau tourne.",
+      "pause": 0.1
+    },
+    {
+      "text": "Le vingt-quatre décembre mille neuf cent soixante-huit, trois hommes tournent autour de la Lune. Aucun être humain ne l’avait fait avant eux.",
+      "pause": 0.1,
+      "display": [
+        {
+          "start": 1,
+          "count": 1,
+          "word": "24"
+        },
+        {
+          "start": 3,
+          "count": 4,
+          "word": "1968,"
+        }
+      ]
+    },
+    {
+      "text": "À bord, William Anders photographie les cratères avec un téléobjectif. Frank Borman, le commandant, fait pivoter la capsule.",
+      "pause": 0.1
+    },
+    {
+      "text": "Soudain, au bord du hublot, une petite tache apparaît au-dessus de l’horizon gris. C’est la Terre.",
+      "pause": 0.1
+    },
+    {
+      "text": "Anders déclenche. Voici la première image. Regardez bien. Pas une trace de bleu.",
+      "pause": 0.1
+    },
+    {
+      "text": "Il réclame aussitôt une pellicule couleur à son coéquipier, Jim Lovell. Mais chacun voit maintenant la scène depuis un angle différent.",
+      "pause": 0.1
+    },
+    {
+      "text": "Alors, qui a pris la photo que vous connaissez ? Pendant des années, deux astronautes en revendiquent la paternité.",
+      "pause": 0.1,
+      "display": [
+        {
+          "start": 8,
+          "count": 2,
+          "word": "connaissez ?"
+        }
+      ]
+    },
+    {
+      "text": "Pour trancher, des décennies plus tard, une équipe de la NASA reconstitue la trajectoire du vaisseau, puis la vue depuis chacun des cinq hublots.",
+      "pause": 0.1
+    },
+    {
+      "text": "Au moment où la Terre apparaît, un seul hublot permet de la voir. Celui de William Anders.",
+      "pause": 0.1
+    },
+    {
+      "text": "Et voilà ce qu’il a photographié. Ils étaient partis observer la Lune. C’est notre planète qui a volé la vedette.",
+      "pause": 0.1
+    }
+  ],
+  "assets": {
+    "0": {
+      "commons": "NASA-Apollo8-Dec24-Earthrise.jpg",
+      "provider": "NASA",
+      "kind": "archive",
+      "rights_checked": true,
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-NASA",
+      "credit": "NASA / William Anders",
+      "page": "https://commons.wikimedia.org/wiki/File:NASA-Apollo8-Dec24-Earthrise.jpg",
+      "sha256": "24fd2a4f833534ca6741ed96d03b028ac1d8fda2cd129ded4d208535f541d4da",
+      "crop": [
+        0,
+        630,
+        2400,
+        2400
+      ]
+    },
+    "2": {
+      "commons": "Apollo 8 Crewmembers - GPN-2000-001125.jpg",
+      "provider": "NASA",
+      "kind": "archive",
+      "rights_checked": true,
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-NASA",
+      "credit": "NASA",
+      "page": "https://commons.wikimedia.org/wiki/File:Apollo_8_Crewmembers_-_GPN-2000-001125.jpg",
+      "sha256": "1db8b8ec46e0d66f25e8f06385f2ac54750e29db42c91c2f2989b83dde2e83a5"
+    },
+    "4": {
+      "commons": "AS08-14-2383.jpg",
+      "provider": "NASA",
+      "kind": "archive",
+      "rights_checked": true,
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-NASA",
+      "credit": "NASA / William Anders",
+      "page": "https://commons.wikimedia.org/wiki/File:AS08-14-2383.jpg",
+      "sha256": "8e5edf852811bf65693c5c3fe653142ed523b3f2836c0040e7245e3c606cee6f"
+    },
+    "5": {
+      "commons": "AS08-13-2329.jpg",
+      "provider": "NASA",
+      "kind": "archive",
+      "rights_checked": true,
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-NASA",
+      "credit": "NASA / William Anders",
+      "page": "https://commons.wikimedia.org/wiki/File:AS08-13-2329.jpg",
+      "sha256": "fb97563556d4bd74e0d8d36d159e42eaa8a9a94fb2a110155ba0b90daae88fe1"
+    },
+    "7": {
+      "commons": "AS08-13-2344.jpg",
+      "provider": "NASA",
+      "kind": "archive",
+      "rights_checked": true,
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-NASA",
+      "credit": "NASA",
+      "page": "https://commons.wikimedia.org/wiki/File:AS08-13-2344.jpg",
+      "sha256": "3812bb667c38c4f4dac2b7f6294d6e31ad4678317cd926bb450af90431563af9"
+    },
+    "9": {
+      "commons": "Computer-generated_visualization_of_the_Apollo_8_spacecraft.jpg",
+      "provider": "NASA Goddard",
+      "kind": "illustration",
+      "rights_checked": true,
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-NASA",
+      "credit": "Ernie Wright / NASA Goddard SVS",
+      "page": "https://commons.wikimedia.org/wiki/File:Computer-generated_visualization_of_the_Apollo_8_spacecraft.jpg",
+      "sha256": "314b4ea9b2ee0e1c05cd2394758e5ec265db40e5dc72cdf89aa528f2c7fb759d"
+    },
+    "11": {
+      "commons": "Earthrise-_The_45th_Anniversary_(11516009673).jpg",
+      "provider": "NASA Goddard",
+      "kind": "illustration",
+      "rights_checked": true,
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-NASA",
+      "credit": "Ernie Wright / NASA Goddard SVS",
+      "page": "https://commons.wikimedia.org/wiki/File:Earthrise-_The_45th_Anniversary_(11516009673).jpg",
+      "sha256": "168cf329c5d822b4e674440e3d0b9820a67d196adafb18185f5695e208c74547"
+    },
+    "15": {
+      "commons": "ASTRONAUT_LOVELL,_JAMES_A_,_JR_-_APOLLO_VIII_(GUIDANCE_&_NAVIGATION_-G&N-)_(S69-35098).jpg",
+      "provider": "NASA",
+      "kind": "archive",
+      "rights_checked": true,
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-NASA",
+      "credit": "NASA",
+      "page": "https://commons.wikimedia.org/wiki/File:ASTRONAUT_LOVELL,_JAMES_A_,_JR_-_APOLLO_VIII_(GUIDANCE_%26_NAVIGATION_-G%26N-)_(S69-35098).jpg",
+      "sha256": "b3ecde2f26935586fdb3f06b52e5af7669a4d93041f22fb60491663421665acc"
+    },
+    "30": {
+      "commons": "Mission_Control_Center_(MCC)_-_Apollo_8_(S68-56007).jpg",
+      "provider": "NASA",
+      "kind": "archive",
+      "rights_checked": true,
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-NASA",
+      "credit": "NASA",
+      "page": "https://commons.wikimedia.org/wiki/File:Mission_Control_Center_(MCC)_-_Apollo_8_(S68-56007).jpg",
+      "sha256": "efcf09113ef371241de209114b02b9f78a3e9d900775381aa1276daa0ca4a3ba"
+    },
+    "31": {
+      "commons": "Frank_Borman.jpg",
+      "provider": "NASA",
+      "kind": "archive",
+      "rights_checked": true,
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-NASA",
+      "credit": "NASA",
+      "page": "https://commons.wikimedia.org/wiki/File:Frank_Borman.jpg",
+      "sha256": "e5a4dbb54efd10310f09a0366a1fa43929de6f477c503aafe1565b993e8d6ead"
+    },
+    "36": {
+      "commons": "Luna_Surface_from_Apollo_8_Spacecraft_-_46334204632.jpg",
+      "provider": "NASA",
+      "kind": "archive",
+      "rights_checked": true,
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "credit": "NASA Goddard Photo and Video",
+      "page": "https://commons.wikimedia.org/wiki/File:Luna_Surface_from_Apollo_8_Spacecraft_-_46334204632.jpg",
+      "sha256": "6764ee15adc752e28a3a11c0bc0ec7ef88d9250f4cf5d251b478c351573cc62a"
+    },
+    "38": {
+      "commons": "Apollo_8_Crew_-_46334205072.jpg",
+      "provider": "NASA",
+      "kind": "archive",
+      "rights_checked": true,
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "credit": "NASA Goddard Photo and Video",
+      "page": "https://commons.wikimedia.org/wiki/File:Apollo_8_Crew_-_46334205072.jpg",
+      "sha256": "40f250fa1160a6ffefe82a363efbb820b2b8f76ecbb4d19115d5cb0d49237c94"
+    },
+    "anders": {
+      "commons": "Apollo 8 Crewmembers - GPN-2000-001125.jpg",
+      "provider": "NASA",
+      "kind": "archive",
+      "rights_checked": true,
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-NASA",
+      "credit": "NASA",
+      "page": "https://commons.wikimedia.org/wiki/File:Apollo_8_Crewmembers_-_GPN-2000-001125.jpg",
+      "sha256": "1db8b8ec46e0d66f25e8f06385f2ac54750e29db42c91c2f2989b83dde2e83a5",
+      "crop": [
+        1850,
+        1080,
+        3300,
+        3590
+      ]
+    },
+    "detail": {
+      "commons": "AS08-13-2329.jpg",
+      "provider": "NASA",
+      "kind": "archive",
+      "rights_checked": true,
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-NASA",
+      "credit": "NASA / William Anders",
+      "page": "https://commons.wikimedia.org/wiki/File:AS08-13-2329.jpg",
+      "sha256": "fb97563556d4bd74e0d8d36d159e42eaa8a9a94fb2a110155ba0b90daae88fe1",
+      "crop": [
+        1060,
+        380,
+        2060,
+        1860
+      ]
+    },
+    "camera": {
+      "file": "illustrations/d80cfdf84047064b601481af8c6cd5103c3c39e54917ce0efd80f548428b8d9f.png",
+      "sha256": "d80cfdf84047064b601481af8c6cd5103c3c39e54917ce0efd80f548428b8d9f",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "film": {
+      "file": "illustrations/a3858edf93695d9906190dbb8343730cb5ef0ff406bfeb94f2586f39ec8cd47e.png",
+      "sha256": "a3858edf93695d9906190dbb8343730cb5ef0ff406bfeb94f2586f39ec8cd47e",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    }
+  },
+  "shots": [
+    {
+      "start": [
+        0,
+        0
+      ],
+      "asset": "camera",
+      "accent": "blanc.",
+      "focus": [
+        0.5,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "start": [
+        0,
+        9
+      ],
+      "asset": "film",
+      "accent": "pellicule.",
+      "focus": [
+        0.5,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "start": [
+        0,
+        19
+      ],
+      "asset": "9",
+      "accent": "tourne.",
+      "focus": [
+        0.51,
+        0.47,
+        1
+      ]
+    },
+    {
+      "start": [
+        1,
+        7
+      ],
+      "asset": "2",
+      "accent": "Lune.",
+      "focus": [
+        0.39,
+        0.5,
+        1
+      ]
+    },
+    {
+      "start": [
+        1,
+        14
+      ],
+      "asset": "7",
+      "accent": "Aucun",
+      "focus": [
+        0.69,
+        0.55,
+        1
+      ]
+    },
+    {
+      "start": [
+        2,
+        0
+      ],
+      "asset": "anders",
+      "accent": "cratères",
+      "focus": [
+        0.5,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "start": [
+        2,
+        10
+      ],
+      "asset": "31",
+      "accent": "pivoter",
+      "focus": [
+        0.5,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "start": [
+        3,
+        0
+      ],
+      "asset": "36",
+      "accent": "Soudain,",
+      "focus": [
+        0.5,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "start": [
+        3,
+        7
+      ],
+      "asset": "camera",
+      "accent": "Terre.",
+      "focus": [
+        0.45,
+        0.31,
+        1.15
+      ]
+    },
+    {
+      "start": [
+        4,
+        0
+      ],
+      "asset": "5",
+      "accent": "déclenche.",
+      "focus": [
+        0.62,
+        0.5,
+        1
+      ]
+    },
+    {
+      "start": [
+        4,
+        6
+      ],
+      "asset": "detail",
+      "accent": "bleu.",
+      "focus": [
+        0.5,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "start": [
+        5,
+        0
+      ],
+      "asset": "film",
+      "accent": "couleur",
+      "focus": [
+        0.5,
+        0.5,
+        1.12
+      ]
+    },
+    {
+      "start": [
+        5,
+        6
+      ],
+      "asset": "15",
+      "accent": "Lovell.",
+      "focus": [
+        0.45,
+        0.51,
+        1.15
+      ]
+    },
+    {
+      "start": [
+        5,
+        11
+      ],
+      "asset": "38",
+      "accent": "angle",
+      "focus": [
+        0.45,
+        0.5,
+        1
+      ],
+      "label": "ENTRAÎNEMENT · 1968"
+    },
+    {
+      "start": [
+        6,
+        0
+      ],
+      "asset": "4",
+      "accent": "photo",
+      "focus": [
+        0.56,
+        0.52,
+        1.35
+      ]
+    },
+    {
+      "start": [
+        6,
+        10
+      ],
+      "asset": "2",
+      "accent": "deux",
+      "focus": [
+        0.48,
+        0.29,
+        1.42
+      ]
+    },
+    {
+      "start": [
+        7,
+        0
+      ],
+      "asset": "30",
+      "accent": "trancher,",
+      "focus": [
+        0.5,
+        0.5,
+        1.0
+      ],
+      "label": "HOUSTON · 1968"
+    },
+    {
+      "start": [
+        7,
+        6
+      ],
+      "asset": "9",
+      "accent": "trajectoire",
+      "focus": [
+        0.57,
+        0.48,
+        1
+      ],
+      "label": "RECONSTITUTION · NASA"
+    },
+    {
+      "start": [
+        7,
+        16
+      ],
+      "asset": "11",
+      "accent": "hublots.",
+      "focus": [
+        0.5,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "start": [
+        8,
+        0
+      ],
+      "asset": "5",
+      "accent": "seul",
+      "focus": [
+        0.62,
+        0.53,
+        1.25
+      ]
+    },
+    {
+      "start": [
+        8,
+        13
+      ],
+      "asset": "anders",
+      "accent": "Anders.",
+      "focus": [
+        0.5,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "start": [
+        9,
+        6
+      ],
+      "asset": "0",
+      "accent": "planète",
+      "focus": [
+        0.57,
+        0.5,
+        1
+      ]
+    }
+  ]
+}
