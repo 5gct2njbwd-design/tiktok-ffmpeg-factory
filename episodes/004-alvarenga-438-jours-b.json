@@ -1,0 +1,540 @@
+{
+  "version": 3,
+  "id": "004-alvarenga-438-jours-b",
+  "title": "004 · José Salvador Alvarenga — 438 JOURS EN MER",
+  "date": "2014-01-30",
+  "description": "Partis à deux du Mexique, ils se font une promesse en plein Pacifique. Après 438 jours en mer, José Salvador Alvarenga rentre pour la tenir. Reconstitutions illustrées par IA. #LesMargesDeLHistoire #Alvarenga #438Jours #Survie #HistoireVraie",
+  "cover_title": "438 JOURS",
+  "cover_bridge": "EN",
+  "cover_impact": "MER",
+  "cover_footer": "30 JANVIER 2014",
+  "cover_shot": 4,
+  "editorial": {
+    "topic": "Survie en mer",
+    "structure": "Une promesse à tenir",
+    "hook": "La barque minuscule face aux vagues donne la mesure des 438 jours annoncés.",
+    "experiment": "Révéler la proximité de la côte dès la troisième phrase",
+    "beats": [
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      15,
+      16,
+      18,
+      19,
+      21
+    ]
+  },
+  "facts": [
+    {
+      "claim": "Départ du Mexique en novembre 2012 avec Ezequiel Córdoba, dérive de 438 jours et arrivée à Ebon le 30 janvier 2014.",
+      "url": "https://www.latercera.com/noticia/438-dias-la-deriva/",
+      "verified": true
+    },
+    {
+      "claim": "Selon le récit recueilli par Jonathan Franklin, le moteur tombe en panne en vue des montagnes. GPS puis radio inutilisables, pêche à la main, récupération de pluie, capture d’oiseaux, pacte, décès de Córdoba, arrivée à la nage et visite de deux heures à sa mère.",
+      "url": "https://www.theguardian.com/world/2015/nov/07/fisherman-lost-at-sea-436-days-book-extract",
+      "verified": true
+    }
+  ],
+  "speed": 1.14,
+  "music_lift": 19,
+  "paragraphs": [
+    {
+      "text": "Quatre cent trente-huit jours en pleine mer. Sans moteur. Sans secours. Et pourtant, au début, il voit encore les montagnes de la côte.",
+      "pause": 0.09,
+      "display": [
+        {
+          "start": 0,
+          "count": 3,
+          "word": "438"
+        }
+      ]
+    },
+    {
+      "text": "Tout commence en novembre deux mille douze, au Mexique.",
+      "pause": 0.09,
+      "display": [
+        {
+          "start": 4,
+          "count": 3,
+          "word": "2012,"
+        }
+      ]
+    },
+    {
+      "text": "José Salvador Alvarenga part pêcher avec Ezequiel Córdoba.",
+      "pause": 0.09
+    },
+    {
+      "text": "Les deux pêcheurs ont déjà rempli leur glacière quand une violente tempête les oblige à rentrer.",
+      "pause": 0.09
+    },
+    {
+      "text": "Pendant que Córdoba vide la barque au seau, le moteur lâche. Alvarenga appelle son patron.",
+      "pause": 0.09
+    },
+    {
+      "text": "Il demande leur position. Mais le GPS est en panne. Puis la radio se tait. Plus aucun contact.",
+      "pause": 0.09
+    },
+    {
+      "text": "Le vent les entraîne au large, dans le Pacifique.",
+      "pause": 0.09
+    },
+    {
+      "text": "Pour manger, raconte Alvarenga, il plonge les bras dans l’eau. Quand un poisson passe entre ses mains, il les referme.",
+      "pause": 0.09
+    },
+    {
+      "text": "Au bout de deux semaines, enfin, ils recueillent l’eau de pluie. Ils attrapent même des oiseaux. Mais Córdoba s’affaiblit.",
+      "pause": 0.09
+    },
+    {
+      "text": "Les deux hommes se font alors une promesse. Celui qui survivra ira voir la famille de l’autre.",
+      "pause": 0.09
+    },
+    {
+      "text": "Córdoba meurt. Pendant des mois, Alvarenga dérive seul.",
+      "pause": 0.09
+    },
+    {
+      "text": "Le trente janvier deux mille quatorze, une île apparaît. Il rejoint à la nage l’atoll d’Ebon, aux îles Marshall.",
+      "pause": 0.09,
+      "display": [
+        {
+          "start": 1,
+          "count": 5,
+          "word": "30 janvier 2014,"
+        }
+      ]
+    },
+    {
+      "text": "Dès qu’il reprend des forces, il retourne au Mexique. Il passe deux heures avec la mère de Córdoba.",
+      "pause": 0.09
+    }
+  ],
+  "assets": {
+    "ocean": {
+      "commons": "Ocean world Earth.jpg",
+      "provider": "NASA",
+      "kind": "illustration",
+      "media": "image",
+      "credit": "NASA, Apollo 11 (AS11-36-5348)",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-NASA",
+      "page": "https://commons.wikimedia.org/wiki/File:Ocean_world_Earth.jpg",
+      "rights_checked": true
+    },
+    "p0": {
+      "file": "illustrations/1964eb0fccd50e5e129fc9b9e6400bb812191723affe13105153f045840a4ce7.png",
+      "sha256": "1964eb0fccd50e5e129fc9b9e6400bb812191723affe13105153f045840a4ce7",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p1": {
+      "file": "illustrations/8b0a10f4c720d180e7c910945e85e6533f262662f4e80bc4fbfb9816adbd824a.png",
+      "sha256": "8b0a10f4c720d180e7c910945e85e6533f262662f4e80bc4fbfb9816adbd824a",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p10": {
+      "file": "illustrations/7c12ade84d7de5e71c0186a17820263536df2c724f0790211d0d62f4a2a99dc5.png",
+      "sha256": "7c12ade84d7de5e71c0186a17820263536df2c724f0790211d0d62f4a2a99dc5",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p3": {
+      "file": "illustrations/57e37ca4315231dc51c1bb1c99344a7cde7278f69fe92362a8b4237478fa59eb.png",
+      "sha256": "57e37ca4315231dc51c1bb1c99344a7cde7278f69fe92362a8b4237478fa59eb",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p4": {
+      "file": "illustrations/1ba8211b32b6ee39aee6ea1b08a9ca4e248f57ccd35f071cb74a054bd34aebc7.png",
+      "sha256": "1ba8211b32b6ee39aee6ea1b08a9ca4e248f57ccd35f071cb74a054bd34aebc7",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p5": {
+      "file": "illustrations/3701428081d26b350067baaaf2b2b6acec4dcb250d37a661c61eef3c2e4e1ff6.png",
+      "sha256": "3701428081d26b350067baaaf2b2b6acec4dcb250d37a661c61eef3c2e4e1ff6",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p6": {
+      "file": "illustrations/25aa284273d6c9ce2207baa91aff35fc92e4f36e1d612207f8c8e09eccc3b43a.png",
+      "sha256": "25aa284273d6c9ce2207baa91aff35fc92e4f36e1d612207f8c8e09eccc3b43a",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p7": {
+      "file": "illustrations/d77892434440b36229729f08b7eafef126706f82a90ad9ddebb7429653784231.png",
+      "sha256": "d77892434440b36229729f08b7eafef126706f82a90ad9ddebb7429653784231",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p8": {
+      "file": "illustrations/906862a18704609a3b8cb048816aab6b77c39842a35806e19250d664e029771c.png",
+      "sha256": "906862a18704609a3b8cb048816aab6b77c39842a35806e19250d664e029771c",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p9": {
+      "file": "illustrations/4dfbe741e6819ed850bb1d49d0dffa35d8225e22420e673537b513863654011f.png",
+      "sha256": "4dfbe741e6819ed850bb1d49d0dffa35d8225e22420e673537b513863654011f",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p2": {
+      "file": "illustrations/967b648f0dda69b11ebd56c73ec1bd0bd0989fde47cdbf70d30e72bc3132e855.png",
+      "sha256": "967b648f0dda69b11ebd56c73ec1bd0bd0989fde47cdbf70d30e72bc3132e855",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p11": {
+      "file": "illustrations/ce1259850c2d05f835e955f0862faf85515d8fa7d3aa357711368990edfbac87.png",
+      "sha256": "ce1259850c2d05f835e955f0862faf85515d8fa7d3aa357711368990edfbac87",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p12": {
+      "file": "illustrations/3b0aa957d54c3d4be3c1b30ee989ca1408e7c2ce18f5e3995f0b4b6246bc2e67.png",
+      "sha256": "3b0aa957d54c3d4be3c1b30ee989ca1408e7c2ce18f5e3995f0b4b6246bc2e67",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p13": {
+      "file": "illustrations/08f8d15038f7e1f55cbdd0847290b48c04aaa6144ed7ce180ebdf3556a5c0942.png",
+      "sha256": "08f8d15038f7e1f55cbdd0847290b48c04aaa6144ed7ce180ebdf3556a5c0942",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p14": {
+      "file": "illustrations/17a9d78943ebb52748a6e60d1aa957bd92b6be9abceb64ac42d05cdf618bf70c.png",
+      "sha256": "17a9d78943ebb52748a6e60d1aa957bd92b6be9abceb64ac42d05cdf618bf70c",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p16": {
+      "file": "illustrations/f98b635d6923249d6c0584f4e5fe8a0930db37c5f63b7ee5cdd0570417c73a80.png",
+      "sha256": "f98b635d6923249d6c0584f4e5fe8a0930db37c5f63b7ee5cdd0570417c73a80",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p15": {
+      "file": "illustrations/b64aac16be7f58a0a612836d0b8e26b263b1c9f8c4fca9ab62eac826f44a16e9.png",
+      "sha256": "b64aac16be7f58a0a612836d0b8e26b263b1c9f8c4fca9ab62eac826f44a16e9",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p17": {
+      "file": "illustrations/7cc28d13b2c34963d0ec015925e431105274bff57f1eb064a81d62999e5ba065.png",
+      "sha256": "7cc28d13b2c34963d0ec015925e431105274bff57f1eb064a81d62999e5ba065",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p18": {
+      "file": "illustrations/ed5a8dc9614fe1fe3d50aafc83c55aa28e133d2944d82f8faa0e728e6d204d8a.png",
+      "sha256": "ed5a8dc9614fe1fe3d50aafc83c55aa28e133d2944d82f8faa0e728e6d204d8a",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p19": {
+      "file": "illustrations/e96c361073c5f427c47eea6c1778315692420fb459e122c09c84feebc7b83bd9.png",
+      "sha256": "e96c361073c5f427c47eea6c1778315692420fb459e122c09c84feebc7b83bd9",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p20": {
+      "file": "illustrations/81b56177d1e4e23c3a2c9beca45f474ff7882f2a6e0c5420d1c4a59b55268fef.png",
+      "sha256": "81b56177d1e4e23c3a2c9beca45f474ff7882f2a6e0c5420d1c4a59b55268fef",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p21": {
+      "file": "illustrations/be8253a7f3b5c778c7c920097fccdfd5d5e98318880711b3d15b189ed5376eac.png",
+      "sha256": "be8253a7f3b5c778c7c920097fccdfd5d5e98318880711b3d15b189ed5376eac",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    }
+  },
+  "shots": [
+    {
+      "asset": "p0",
+      "start": [
+        0,
+        0
+      ],
+      "accent": "438"
+    },
+    {
+      "asset": "p1",
+      "start": [
+        0,
+        7
+      ],
+      "accent": "moteur."
+    },
+    {
+      "asset": "p10",
+      "start": [
+        0,
+        13
+      ],
+      "accent": "montagnes"
+    },
+    {
+      "asset": "p3",
+      "start": [
+        1,
+        0
+      ],
+      "accent": "Mexique."
+    },
+    {
+      "asset": "p4",
+      "start": [
+        2,
+        0
+      ],
+      "accent": "Alvarenga"
+    },
+    {
+      "asset": "p5",
+      "start": [
+        3,
+        0
+      ],
+      "accent": "glacière"
+    },
+    {
+      "asset": "p6",
+      "start": [
+        3,
+        8
+      ],
+      "accent": "tempête"
+    },
+    {
+      "asset": "p7",
+      "start": [
+        4,
+        0
+      ],
+      "accent": "seau,"
+    },
+    {
+      "asset": "p8",
+      "start": [
+        4,
+        8
+      ],
+      "accent": "appelle"
+    },
+    {
+      "asset": "p9",
+      "start": [
+        5,
+        0
+      ],
+      "accent": "GPS"
+    },
+    {
+      "asset": "p2",
+      "start": [
+        5,
+        10
+      ],
+      "accent": "radio"
+    },
+    {
+      "asset": "ocean",
+      "start": [
+        6,
+        0
+      ],
+      "accent": "Pacifique."
+    },
+    {
+      "asset": "p11",
+      "start": [
+        7,
+        0
+      ],
+      "accent": "bras"
+    },
+    {
+      "asset": "p12",
+      "start": [
+        7,
+        10
+      ],
+      "accent": "poisson"
+    },
+    {
+      "asset": "p13",
+      "start": [
+        8,
+        0
+      ],
+      "accent": "pluie."
+    },
+    {
+      "asset": "p14",
+      "start": [
+        8,
+        11
+      ],
+      "accent": "oiseaux."
+    },
+    {
+      "asset": "p16",
+      "start": [
+        9,
+        0
+      ],
+      "accent": "promesse."
+    },
+    {
+      "asset": "p15",
+      "start": [
+        9,
+        8
+      ],
+      "accent": "famille"
+    },
+    {
+      "asset": "p17",
+      "start": [
+        10,
+        0
+      ],
+      "accent": "seul."
+    },
+    {
+      "asset": "p18",
+      "start": [
+        11,
+        0
+      ],
+      "accent": "île"
+    },
+    {
+      "asset": "p19",
+      "start": [
+        11,
+        9
+      ],
+      "accent": "Marshall."
+    },
+    {
+      "asset": "p20",
+      "start": [
+        12,
+        0
+      ],
+      "accent": "Mexique."
+    },
+    {
+      "asset": "p21",
+      "start": [
+        12,
+        9
+      ],
+      "accent": "mère"
+    }
+  ]
+}
