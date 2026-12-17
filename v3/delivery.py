@@ -127,6 +127,15 @@ def verify(path, tl, sheet, stats):
 
 def deliver(ep, work, media, tl, stats, art, out):
     q, probe = verify(work / "film.mp4", tl, work / "sheet.jpg", stats)
+    if ep.editorial:
+        require(tl[0]["start"] == tl[0]["dissolve_frames"] == 0, "fondu initial")
+        require(tl[0]["cues"][0]["first"] == 0, "sous-titres tardifs")
+        video = cv.VideoCapture(str(work / "film.mp4"))
+        try:
+            ok, frame = video.read()
+            require(ok and frame[0:1050].std() >= 5, "première image vide")
+        finally:
+            video.release()
     q["speed"] = ep.speed
     records = [r for _, r in media]
     lines = [

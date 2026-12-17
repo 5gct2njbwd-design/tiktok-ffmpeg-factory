@@ -173,7 +173,16 @@ class Shot(Model):
     closing: list[Text] = Field(default=[], max_length=3)
 
 
+class Editorial(Model):
+    topic: Text
+    structure: Text
+    hook: Text
+    experiment: Text | None = None
+    beats: list[Index] = Field(min_length=1)
+
+
 class Episode(Model):
+    editorial: Editorial | None = None
     version: Literal[3]
     id: str = Field(pattern=r"^[a-z0-9][a-z0-9_-]{0,63}$")
     date: date
@@ -199,6 +208,19 @@ class Episode(Model):
             and (self.music_lift is None or self.music_lift < len(self.shots)),
             "index hors montage",
         )
+        if self.editorial:
+            beats = self.editorial.beats
+            require(
+                beats == sorted(set(beats))
+                and beats[0] > 0
+                and beats[-1] < len(self.shots),
+                "indices de relance invalides",
+            )
+            require(
+                self.shots[0].asset in self.assets
+                and self.assets[self.shots[0].asset].kind != "diagram",
+                "ouvrir sur le sujet",
+            )
         visible = {
             (i, j): w
             for i, p in enumerate(self.paragraphs)

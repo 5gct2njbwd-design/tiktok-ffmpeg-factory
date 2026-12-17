@@ -256,6 +256,56 @@
       "title": "Display",
       "type": "object"
     },
+    "Editorial": {
+      "additionalProperties": false,
+      "properties": {
+        "topic": {
+          "pattern": "\\S",
+          "title": "Topic",
+          "type": "string"
+        },
+        "structure": {
+          "pattern": "\\S",
+          "title": "Structure",
+          "type": "string"
+        },
+        "hook": {
+          "pattern": "\\S",
+          "title": "Hook",
+          "type": "string"
+        },
+        "experiment": {
+          "anyOf": [
+            {
+              "pattern": "\\S",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Experiment"
+        },
+        "beats": {
+          "items": {
+            "minimum": 0,
+            "type": "integer"
+          },
+          "minItems": 1,
+          "title": "Beats",
+          "type": "array"
+        }
+      },
+      "required": [
+        "topic",
+        "structure",
+        "hook",
+        "beats"
+      ],
+      "title": "Editorial",
+      "type": "object"
+    },
     "Fact": {
       "additionalProperties": false,
       "properties": {
@@ -453,6 +503,17 @@
     "Episode": {
       "additionalProperties": false,
       "properties": {
+        "editorial": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Editorial"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
         "version": {
           "const": 3,
           "title": "Version",

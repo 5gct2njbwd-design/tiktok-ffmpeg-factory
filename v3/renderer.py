@@ -24,6 +24,16 @@ def narration(ep):
 
 
 def synchronize(ep, takes, work):
+    opening = {}
+    if ep.editorial:
+        # Keep a 3 ms consonant margin and shift all measured anchors together.
+        audio, starts, pause = takes[0]
+        active = np.flatnonzero(np.abs(audio) > 0.005)
+        require(len(active) > 0, "accroche muette")
+        trim = max(0, int(active[0]) - round(RATE * 0.003))
+        shifted = [None if t is None else max(0, t - trim) for t in starts]
+        takes = [(audio[trim:], shifted, pause), *takes[1:]]
+        opening["voice_onset_ms"] = round((int(active[0]) - trim) * 1000 / RATE, 2)
     track, anchors, words, missing = [], {}, [], []
     pos = 0
     for i, (para, (audio, starts, pause)) in enumerate(
@@ -62,6 +72,12 @@ def synchronize(ep, takes, work):
         all(words[i][1] is not None for i in indexes[:-1]), "coupe sur mot sans repère"
     )
     frames = [round(words[i][1] / STEP) for i in indexes[:-1]] + [total]
+    if ep.editorial:
+        beats = [frames[i] for i in ep.editorial.beats]
+        require(frames[1] <= 3 * FPS, "premier plan au-delà de 3 s")
+        require(beats[0] <= 7.6 * FPS, "première relance après 7,6 s")
+        require(max(np.diff([*beats, total])) <= 12 * FPS, "plus de 12 s sans relance")
+        opening["beat_seconds"] = [round(b / FPS, 3) for b in beats]
     scenes, tl = [], []
     for i, shot in enumerate(ep.shots):
         chunk = words[indexes[i] : indexes[i + 1]]
@@ -99,7 +115,7 @@ def synchronize(ep, takes, work):
     return (
         dict(scenes=scenes),
         tl,
-        dict(words=count, wpm=round(wpm, 2), unmatched=missing),
+        dict(words=count, wpm=round(wpm, 2), unmatched=missing, **opening),
     )
 
 

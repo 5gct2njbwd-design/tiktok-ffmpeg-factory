@@ -1,8 +1,16 @@
-# Les Marges de l’Histoire · V3, phase 2
+# Les Marges de l’Histoire · V3, phase 3
 
 Un fichier JSON suffit pour produire un lot de 1 à 30 épisodes, avec au plus trois rendus simultanés. Chaque film conserve le moteur V3 de phase 1 et ses contrôles. Aucune publication automatique. Google Drive reste facultatif.
 
 [Spécification](V3_SPEC.md) · [Mesures 1, 3 et 5](MESURES.md) · [Consigne ChatGPT](inbox/CHATGPT.md) · [Schéma du lot](inbox/schema.json) · [Exemple complet](episodes/chile-miners-2010.json) · [Connecter Drive](DRIVE.md) · [Audit](AUDIT-V3.md) · [Modes V2](README-V2.md)
+
+## Suivi et expériences depuis Safari
+
+[Installer le journal privé Road to 10K](suivi/README.md) dans un projet Apps Script séparé. Le suivi manuel conserve les relevés TikTok à 24 h, 72 h et 10 jours, les expériences et les classements par trafic. Ne pas enregistrer les statistiques du compte dans ce dépôt public. L’API Metricool est désactivée.
+
+La [consigne ChatGPT](inbox/CHATGPT.md) demande désormais un bloc `editorial` avec sujet, structure, intention d’accroche, expérience éventuelle et indices des plans de relance. Les manifestes existants restent compatibles. Avec ce bloc, l’image et le premier sous-titre commencent à la première trame. Le moteur retire l’attente avant la première consonne en conservant environ 3 ms de marge. Il recalcule les repères sans modifier la vitesse, le texte ou la hauteur. Le premier plan doit durer de 2 à 3 s. La première relance intervient au plus tard à 7,6 s et les suivantes à 12 s d’intervalle maximum, conclusion comprise. Le rapport QA indique `quality.voice_onset_ms` et `quality.beat_seconds`. Vérifier éditorialement la force de la première image et le sens des relances, ainsi que l’absence de fondu intégré dans la source.
+
+Tests du suivi et du transfert Drive sous Node avec `node --test tests/*.test.cjs`. Aucun secret nécessaire.
 
 ## Depuis Safari sur iPhone
 
