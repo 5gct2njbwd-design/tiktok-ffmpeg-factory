@@ -78,6 +78,8 @@ class Asset(Model):
     page: HttpUrl | None = None
     license_url: HttpUrl | None = None
     file: Text | None = None
+    source_url: Text | None = None
+    commons: Text | None = None
     sha256: str | None = Field(default=None, pattern="^[0-9a-f]{64}$")
     media: Literal["image", "video"] = "image"
     crop: tuple[Index, Index, Index, Index] | None = None
@@ -107,15 +109,35 @@ class Asset(Model):
                 and self.heading
                 and self.depth
                 and self.license == "Original"
-                and not self.file
+                and not (self.file or self.source_url or self.commons)
                 and self.media == "image",
                 "schéma incomplet",
             )
         else:
             require(
-                self.file and self.sha256 and not self.diagram,
-                "fichier et empreinte obligatoires",
+                sum(bool(x) for x in (self.file, self.source_url, self.commons)) == 1
+                and (self.commons or self.sha256)
+                and not self.diagram,
+                "une source unique et son empreinte sont requises",
             )
+        if self.source_url or self.commons:
+            require(
+                self.license != "Original"
+                and self.page.scheme == "https"
+                and self.license_url.scheme == "https",
+                "source externe sans droits",
+            )
+            if self.source_url:
+                from .remote import validate_url
+
+                validate_url(self.source_url)
+            if self.commons:
+                require(
+                    self.page.host == "commons.wikimedia.org"
+                    and not any(c in self.commons for c in "|/:#?")
+                    and len(self.commons) <= 250,
+                    "Titre Commons invalide",
+                )
         if self.crop:
             x, y, x2, y2 = self.crop
             require(self.media == "image" and x < x2 and y < y2, "recadrage invalide")
@@ -123,6 +145,10 @@ class Asset(Model):
         return self
 
     def path(self):
+        if self.source_url or self.commons:
+            from .remote import fetch
+
+            return fetch(self)
         p = (ROOT / self.file).resolve()
         require(
             not Path(self.file).is_absolute()

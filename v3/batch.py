@@ -1,6 +1,7 @@
 """Plan one immutable matrix and run one isolated worker per matrix entry."""
 
 import argparse
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 import hashlib
 import json
@@ -69,6 +70,7 @@ def plan(names="", only="", benchmark=0):
         items = batch["episodes"]
     if not isinstance(items, list) or not 1 <= len(items) <= 30:
         raise ValueError("Lot de 1 à 30 épisodes attendu")
+    ids = set()
     jobs = {}
     seen = set()
     for entry in items:
@@ -77,8 +79,9 @@ def plan(names="", only="", benchmark=0):
         if not isinstance(entry, dict):
             raise ValueError("Manifeste attendu")
         key = identifier(entry.get("id"))
-        if key in jobs:
+        if key in ids:
             raise ValueError("ID en double : " + key)
+        ids.add(key)
         if only and key != only:
             continue
         paragraphs = entry.get("paragraphs")
@@ -202,16 +205,51 @@ def worker(entry, benchmark=0):
                 )
 
 
+def run_local(jobs, parallel):
+    # Copy the validated plan once, so an edit during a batch cannot change a queued episode.
+    from .summary import summarize
+
+    def launch(item):
+        key, entry = item
+        return subprocess.run(
+            [sys.executable, "-m", "v3.batch", "isolated", "--id", key],
+            input=json.dumps(entry).encode(),
+            env={**os.environ, "V3_SHARED_CACHE": "1"},
+        ).returncode
+
+    with ThreadPoolExecutor(max_workers=parallel) as pool:
+        results = list(pool.map(launch, jobs.items()))
+    rows = [
+        read(p)
+        for key in jobs
+        if (p := Path("output/metrics") / (key + ".json")).is_file()
+    ]
+    print(summarize(rows, list(jobs)))
+    if any(results):
+        raise SystemExit(1)
+
+
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("action", choices=["plan", "worker"])
+    parser.add_argument("action", choices=["plan", "worker", "run", "isolated"])
     parser.add_argument("--names", default=os.getenv("NAMES", ""))
     parser.add_argument("--only", default=os.getenv("ONLY", ""))
     parser.add_argument("--benchmark", type=int, default=int(os.getenv("BENCH") or 0))
     parser.add_argument("--id", default=os.getenv("EPISODE_ID"))
+    parser.add_argument("--parallel", type=int, choices=(1, 2, 3), default=3)
     args = parser.parse_args()
+    if args.action == "isolated":
+        entry = json.load(sys.stdin)
+        if entry["id"] != args.id:
+            raise ValueError("ID de tâche différent")
+        worker(entry)
+        return
     jobs = plan(args.names, args.only, args.benchmark)
-    if args.action == "plan":
+    if args.action == "run":
+        if args.benchmark:
+            parser.error("Mesure dédiée via GitHub uniquement")
+        run_local(jobs, args.parallel)
+    elif args.action == "plan":
         matrix = json.dumps(list(jobs), separators=(",", ":"))
         print(matrix)
         if "GITHUB_OUTPUT" in os.environ:

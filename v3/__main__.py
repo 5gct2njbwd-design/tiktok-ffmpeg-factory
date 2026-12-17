@@ -28,4 +28,10 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    from .remote import TemporaryDownload
+
+    try:
+        main()
+    except TemporaryDownload as exc:
+        logging.warning("%s", exc)
+        raise SystemExit(75) from None

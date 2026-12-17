@@ -52,10 +52,20 @@ def produce(video, work, *, natural=False):
     import soundfile as sf
     from vosk import KaldiRecognizer, Model, SetLogLevel
 
-    prepare({"super", "vosk.zip"})
-    SetLogLevel(-1)
-    aligner = Model(str(ROOT / "vosk-model-small-fr-0.22"))
-    tts = supertonic()
+    from contextlib import nullcontext
+    import os
+
+    shared = os.environ.get("V3_SHARED_CACHE") == "1"
+    ROOT.mkdir(exist_ok=True, parents=True)
+    with (ROOT / "prepare.lock").open("a") if shared else nullcontext() as lock:
+        if shared:
+            import fcntl
+
+            fcntl.flock(lock, fcntl.LOCK_EX)
+        prepare({"super", "vosk.zip"})
+        SetLogLevel(-1)
+        aligner = Model(str(ROOT / "vosk-model-small-fr-0.22"))
+        tts = supertonic()
     style = tts.get_voice_style(VOICES["D"])
     speed = float(video.get("speed", 1.12))
     if not 1.10 <= speed <= 1.15:

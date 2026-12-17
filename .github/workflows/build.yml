@@ -131,6 +131,46 @@ jobs:
           retention-days: 14
           if-no-files-found: warn
 
+  summary:
+    needs: [plan, batch]
+    if: always() && !cancelled() && needs.plan.result == 'success'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: mesures-*-${{ github.run_id }}-*
+          path: measures
+      - env:
+          PLANNED_IDS: ${{ needs.plan.outputs.ids }}
+        run: python3 -m v3.summary
+
+  drive:
+    needs: [plan, batch]
+    if: always() && !cancelled() && github.ref == 'refs/heads/v3-factory' && needs.plan.result == 'success' && inputs.mode != 'benchmark' && vars.FACTORY_DRIVE == 'true'
+    environment: drive
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: "python -m pip install --only-binary=:all: requests==2.34.2"
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: film-*-${{ github.run_id }}-*
+          path: bundles
+      - name: Exporter les films validés et vérifier les empreintes Drive
+        env:
+          FACTORY_DRIVE_OAUTH: ${{ secrets.FACTORY_DRIVE_OAUTH }}
+        run: python3 -m v3.drive
+
   episode:
     if: github.event_name == 'workflow_dispatch' && inputs.mode == 'episode' && !inputs.test_coverr
     runs-on: ubuntu-24.04
