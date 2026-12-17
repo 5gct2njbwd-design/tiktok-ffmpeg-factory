@@ -156,6 +156,15 @@ class Asset(Model):
             and not any(part.startswith(".") for part in p.relative_to(ROOT).parts),
             "chemin média interdit",
         )
+        if p.is_relative_to(ROOT / "illustrations"):
+            require(
+                self.kind == "reconstruction"
+                and self.license == "Original"
+                and self.media == "image"
+                and self.provider == "Reconstitution IA"
+                and self.file == f"illustrations/{self.sha256}.png",
+                "illustration ChatGPT mal identifiée",
+            )
         require(p.is_file() and digest(p) == self.sha256, "empreinte " + self.file)
         return p
 

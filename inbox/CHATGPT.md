@@ -16,6 +16,10 @@ Dans une conversation ChatGPT avec accès aux sources, joindre ce fichier, [le s
 >
 > Choisis 20 à 26 plans distincts d’environ 2 à 4 secondes. Chaque shot référence une clé asset et un mot accent. Tous les indices démarrent à zéro. start = [indice du paragraphe, indice du mot dans ce paragraphe avant display]. Le premier start vaut [0,0]. Les suivants sont strictement croissants. Chaque plan se termine au début du suivant. Évite de couper sur une ponctuation, un mot fusionné ou un nom propre difficile à reconnaître. Ne génère pas une seconde couche de sous-titres. Laisse split absent si tu n’as pas de coupure sûre. Vérifie que le JSON est complet et que les indices sont valides.
 
+## Illustrations originales
+
+Quand la production avec génération et envoi GitHub est explicitement demandée dans une session habilitée, suivre [la procédure illustrée par Apollo 8](ILLUSTRATIONS.md). La consigne de préparation seule ci-dessus reste valable dans une conversation sans accès en écriture. Les emplacements temporaires ChatGPT doivent être remplacés par l’importateur avant validation du schéma final.
+
 ## Média distant sans dépôt manuel
 
 Cet objet est un exemple réel de fiche d’archive, réutilisable uniquement pour le sujet correspondant. Il peut remplacer une entrée locale dans assets. Le nom Commons est décodé, sans préfixe File. La fiche de licence garde son URL.

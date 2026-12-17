@@ -4,6 +4,10 @@ Un fichier JSON suffit pour produire un lot de 1 à 30 épisodes, avec au plus t
 
 [Spécification](V3_SPEC.md) · [Mesures 1, 3 et 5](MESURES.md) · [Consigne ChatGPT](inbox/CHATGPT.md) · [Schéma du lot](inbox/schema.json) · [Exemple complet](episodes/chile-miners-2010.json) · [Connecter Drive](DRIVE.md) · [Audit](AUDIT-V3.md) · [Modes V2](README-V2.md)
 
+## Illustrations originales ChatGPT
+
+[Importer les illustrations depuis une session habilitée](inbox/ILLUSTRATIONS.md) sans téléchargement sur iPhone. Les créations ChatGPT et les archives Commons peuvent coexister dans le même [épisode](episodes/apollo-8-earthrise.json). La sélection du lot déclenche le workflow habituel.
+
 ## Suivi et expériences depuis Safari
 
 [Installer le journal privé Road to 10K](suivi/README.md) dans un projet Apps Script séparé. Le suivi manuel conserve les relevés TikTok à 24 h, 72 h et 10 jours, les expériences et les classements par trafic. Ne pas enregistrer les statistiques du compte dans ce dépôt public. L’API Metricool est désactivée.
