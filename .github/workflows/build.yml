@@ -3,7 +3,7 @@ name: Build TikTok videos
 on:
   push:
     branches: [v3-factory]
-    paths: ['inbox/current.json']
+    paths: ['inbox/current.json', '.github/workflows/build.yml']
   workflow_dispatch:
     inputs:
       mode:
@@ -45,7 +45,7 @@ concurrency:
 
 jobs:
   plan:
-    if: github.ref == 'refs/heads/v3-factory' && ((github.event_name == 'push' && vars.FACTORY_AUTO == 'true') || (github.event_name == 'workflow_dispatch' && (inputs.mode == 'batch' || inputs.mode == 'benchmark' || inputs.mode == 'auto' || !inputs.mode) && !inputs.test_coverr))
+    if: github.event.head_commit.message != 'Livraison compacte 004' && github.ref == 'refs/heads/v3-factory' && ((github.event_name == 'push' && vars.FACTORY_AUTO == 'true') || (github.event_name == 'workflow_dispatch' && (inputs.mode == 'batch' || inputs.mode == 'benchmark' || inputs.mode == 'auto' || !inputs.mode) && !inputs.test_coverr))
     runs-on: ubuntu-24.04
     outputs:
       ids: ${{ steps.plan.outputs.ids }}
@@ -384,3 +384,65 @@ jobs:
             output/chile-miners-2010.json
             output/chile-miners-2010.txt
           retention-days: 14
+
+  livraison004:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/v3-factory' && github.event.head_commit.message == 'Livraison compacte 004'
+    permissions:
+      contents: read
+      actions: read
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 50159702750
+          name: film-004-alvarenga-438-jours-c-50159702750-1
+          path: compact
+      - name: Encodage et vérification de la copie Drive
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends ffmpeg fonts-open-sans
+          python -m pip install -r requirements.txt
+          python - <<'PY'
+          from v3.delivery import verify
+          from common import digest
+          from pathlib import Path
+          import subprocess,json
+          key="004-alvarenga-438-jours-c"
+          base=Path('compact')/key
+          receipt=base/'checksums.json'
+          doc=json.loads(receipt.read_text())
+          for name,expected in doc['files'].items():
+              assert digest(base/name)==expected
+          mp=base/'video'/(key+'.mp4')
+          assert digest(mp)=='f479e1a372e89772479085a9583535b25f4859cf80adb635f016ff2d50a9c6a5'
+          qa=base/'rapports'/(key+'-qa.json')
+          report=json.loads(qa.read_text())
+          args=['ffmpeg','-loglevel','error','-y','-i',str(mp),'-c:v','libx264','-preset','medium','-b:v','4700k','-pix_fmt','yuv420p']
+          subprocess.run(args+['-pass','1','-an','-f','null','/dev/null'],check=True)
+          subprocess.run(args+['-pass','2','-c:a','copy','-movflags','+faststart','new.mp4'],check=True)
+          Path('new.mp4').replace(mp)
+          stats={k:report['quality'][k] for k in ('words','wpm','unmatched','voice_onset_ms','beat_seconds','speed')}
+          q,probe=verify(mp,report['timeline'],base/'rapports'/(key+'.jpg'),stats)
+          print("QA004",q,report['cover'])
+          report.update(quality=q,ffprobe=probe)
+          qa.write_text(json.dumps(report,ensure_ascii=False,indent=2))
+          doc['files']={k:digest(base/k) for k in doc['files']}
+          receipt.write_text(json.dumps(doc,indent=2))
+          assert sum(p.stat().st_size for p in base.rglob('*') if p.is_file())<48980000
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: film-004-alvarenga-438-jours-c-${{ github.run_id }}-${{ github.run_attempt }}
+          path: compact/
+          compression-level: 0
+          if-no-files-found: error
+          retention-days: 7
