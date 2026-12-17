@@ -1,0 +1,4 @@
+# Install the PyTorch CPU wheel first (see build.yml).
+pocket-tts==4.0.1
+tokenizers==0.22.2
+PyYAML==6.0.3

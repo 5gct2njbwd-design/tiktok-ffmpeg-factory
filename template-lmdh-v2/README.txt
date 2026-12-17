@@ -1,0 +1,1 @@
+Template V2. Python 3 + Pillow + fonts-noto-core (NotoSansDisplay-ExtraCondensedBlackItalic et NotoSans-Bold). Exemple : python render_cover.py test-background.jpg cover.jpg --title "7 MINUTES" --bridge DE --impact TERREUR --footer "MARS — 2021".

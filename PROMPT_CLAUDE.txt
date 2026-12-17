@@ -1,11 +1,16 @@
-Tu es le directeur de production de mon usine TikTok FFmpeg.
-À partir de mes sujets, produis un batch.json strictement conforme au schéma du fichier fourni :
-- 3 à 10 vidéos par lot;
-- chaque narration en français naturel de 130 à 190 mots pour viser 60–90 secondes;
-- 6 à 10 scènes par vidéo;
-- visual_query en anglais, descriptif et concret, optimisé pour rechercher des vidéos stock Pexels;
-- caption très courte (2 à 6 mots), lisible à l'écran;
-- varie les plans et évite de répéter les mêmes requêtes;
-- ne présente jamais les visuels stock comme des preuves historiques;
-- vérifie les faits et ajoute les sources dans un champ "sources" si le sujet est réel.
-Réponds uniquement avec le JSON valide, sans bloc Markdown.
+Prépare uniquement un JSON valide pour Les Marges de l’Histoire, en suivant examples/mars.json et README.md.
+Pour chaque sujet réel depuis 2001, vérifier les faits auprès de sources primaires, citer leurs URL dans sources. En cas d’incertitude, demander une vérification avant production.
+Deux objets par date de production publish_on. Distinguer cette date de date, le jour de l’événement.
+Chaque vidéo a un id unique en minuscules sans espaces, un title, une date ISO, des sources et environ 25 scènes de 6 à 10 mots en français. Viser 175 à 195 mots, avec une accroche immédiate, une chronologie vérifiable et une conclusion précise.
+Pour chaque scène donner text (phrase prononcée), accent (mot de cette phrase), visual_query (sujet visuel concret en anglais). Écrire les nombres en lettres. Utiliser display uniquement pour afficher une forme courte équivalente.
+Les recherches automatiques sont des illustrations. Ne jamais inventer un identifiant d’archive, une licence ou une URL. Réserver asset aux ressources du catalogue NASA effectivement vérifiées et déclarées dans assets avec leurs crédits. Aucune clé dans le lot.
+
+Construire le récit avant de découper les scènes.
+- Dès les trois premières secondes, nommer le protagoniste et le danger ou le paradoxe, sans salutation ni présentation de la chaîne.
+- Avant dix secondes, révéler un premier fait qui en explique l’enjeu. Pour l’essai Mars, ouvrir exactement par « La NASA allait vivre sept minutes de terreur. Et personne sur Terre ne pouvait intervenir. » Expliquer ensuite le délai des communications avec une source NASA.
+- Toutes les deux à trois scènes, faire avancer une question concrète avec une contrainte vérifiée, une décision ou une conséquence. Alterner vues d’ensemble, détails du mécanisme et réactions humaines selon les archives disponibles. Identifier chaque simulation.
+- Réserver au dénouement la réponse précise à la tension initiale. Terminer par une question seulement si elle prolonge naturellement le récit.
+- Relire à voix haute et vérifier les durées sur la narration synthétisée. Raccourcir si nécessaire. Pour chaque relance, contrôler la source, la date et le lien causal. Écarter toute pensée prêtée aux protagonistes, citation inventée ou incertitude présentée comme un fait.
+
+Si le texte est fourni, le conserver mot pour mot, ponctuation comprise. Découper uniquement aux espaces, renseigner les métadonnées et les plans. Signaler séparément toute difficulté factuelle ou de durée. Ne pas réécrire pour ajuster le débit.
+Pour une création originale, écrire pour la voix D ("narrator": "D", "speed": 1.12). Viser 165 à 180 mots par minute, pauses comprises. Faire vivre chaque décision et sa conséquence. Couper les répétitions, les inventaires descriptifs et toute phrase sans apport. Exploiter les silences courts avant une réponse décisive. Clore sur une révélation étayée ou une ouverture intrigante ancrée dans les sources.

@@ -1,0 +1,177 @@
+"""One episode, with no executable settings or episode-specific branches."""
+
+from functools import partial
+import logging
+import numpy as np
+from PIL import Image, ImageOps
+
+import graphics
+from common import FPS, digest
+from media import probe
+from montage import cues, render
+from narration import RATE, STEP, mix, score, write_wave
+from quality import check_cues, require
+from voice_d import produce, word_count
+
+
+def narration(ep):
+    return dict(
+        speed=ep.speed,
+        scenes=[
+            p.model_dump(exclude_none=True, exclude={"display"}) for p in ep.paragraphs
+        ],
+    )
+
+
+def synchronize(ep, takes, work):
+    track, anchors, words, missing = [], {}, [], []
+    pos = 0
+    for i, (para, (audio, starts, pause)) in enumerate(
+        zip(ep.paragraphs, takes, strict=True)
+    ):
+        require(
+            len(starts) == len(para.text.split())
+            and np.isfinite(audio).all()
+            and np.std(audio) > 0.002,
+            f"narration {i}",
+        )
+        known = [x for x in starts if x is not None]
+        require(
+            known
+            and known[0] == 0
+            and known[-1] < len(audio)
+            and all(a < b for a, b in zip(known, known[1:], strict=False)),
+            f"repères {i}",
+        )
+        for j, word in para.tokens().items():
+            anchors[i, j] = len(words)
+            if starts[j] is None:
+                missing.append((i, j))
+            words.append((word, None if starts[j] is None else pos + starts[j]))
+        clip = np.pad(audio, (0, round(RATE * pause)))
+        track.append(clip)
+        pos += len(clip)
+    total = round(pos / STEP)
+    duration = total / FPS
+    count = word_count(narration(ep))
+    wpm = count * 60 / duration
+    require(61 <= duration <= 75, f"durée {duration:.2f} s hors de 61–75 s")
+    require(170 <= wpm <= 185, f"débit {wpm:.2f} hors de 170–185 mots/min")
+    indexes = [anchors[s.start] for s in ep.shots] + [len(words)]
+    require(
+        all(words[i][1] is not None for i in indexes[:-1]), "coupe sur mot sans repère"
+    )
+    frames = [round(words[i][1] / STEP) for i in indexes[:-1]] + [total]
+    scenes, tl = [], []
+    for i, shot in enumerate(ep.shots):
+        chunk = words[indexes[i] : indexes[i + 1]]
+        frame = frames[i]
+        t = dict(
+            start=frame,
+            frames=frames[i + 1] - frame,
+            words=[w for w, _ in chunk],
+            offsets=[None if n is None else n - frame * STEP for _, n in chunk],
+        )
+        t["cues"] = cues(t, shot.accent, shot.split)
+        require(
+            not shot.split or len(t["cues"]) == 2,
+            f"coupure de sous-titre trop courte au plan {i}",
+        )
+        asset = ep.assets[shot.asset]
+        scenes.append(
+            dict(
+                **shot.model_dump(exclude={"start", "split"}),
+                break_after=shot.split,
+                diagram=asset.diagram,
+                depth=asset.depth,
+            )
+        )
+        tl.append(t)
+    check_cues(tl)
+    require(
+        [w for t in tl for w in t["words"]] == [w for w, _ in words],
+        "texte absent ou répété",
+    )
+    pcm = np.concatenate(track)
+    write_wave(
+        work / "voice.wav", np.pad(pcm, (0, max(0, total * STEP - pos)))[: total * STEP]
+    )
+    return (
+        dict(scenes=scenes),
+        tl,
+        dict(words=count, wpm=round(wpm, 2), unmatched=missing),
+    )
+
+
+def prepare(ep, work):
+    media = []
+    for i, shot in enumerate(ep.shots):
+        a = ep.assets[shot.asset]
+        path = work / f"asset-{i}.png"
+        if a.kind == "diagram":
+            graphics.section(path, a.heading)
+            provider = "Schéma hors échelle"
+        else:
+            src = a.path()
+            provider = (
+                "Reconstitution IA"
+                if a.kind == "reconstruction"
+                else a.provider or "Création originale"
+            )
+            info = probe(src, a.media)
+            if a.crop:
+                with Image.open(src) as im:
+                    require(
+                        a.crop[2] <= im.width and a.crop[3] <= im.height,
+                        "recadrage hors image",
+                    )
+                    view = im.crop(a.crop)
+                    if a.inset:
+                        card = Image.new("RGB", (1080, 1920), "#191d22")
+                        card.paste(
+                            ImageOps.contain(
+                                view, (918, 1060), Image.Resampling.LANCZOS
+                            ),
+                            (81, 246),
+                        )
+                        view = card
+                    view.save(path)
+            else:
+                path = src
+        entry = dict(
+            a.model_dump(mode="json", exclude_none=True),
+            provider=provider,
+            id=shot.asset,
+            query=shot.asset,
+            kind="archive" if a.kind == "archive" else "illustration",
+            origin=a.kind,
+            offset=shot.offset,
+            render_sha256=digest(path),
+        )
+        if a.media == "video":
+            entry.update(info)
+        else:
+            with Image.open(path) as im:
+                entry.update(width=im.width, height=im.height)
+        media.append((path, entry))
+    return media
+
+
+def film(ep, work, media):
+    takes = produce(narration(ep), work, natural=True)
+    edit, tl, stats = synchronize(ep, takes, work)
+    logging.info("Synchronisation %s", stats)
+    for (_, item), shot in zip(media, tl, strict=True):
+        if item["media"] == "video":
+            require(
+                item["offset"] + shot["frames"] / FPS <= item["duration"],
+                "archive vidéo trop courte",
+            )
+    soundtrack = (
+        score
+        if ep.music_lift is None
+        else partial(graphics.music, lift_at=ep.music_lift)
+    )
+    mix(tl, work, True, soundtrack=soundtrack)
+    render(edit, tl, media, work, decorate=graphics.decorate)
+    return tl, stats

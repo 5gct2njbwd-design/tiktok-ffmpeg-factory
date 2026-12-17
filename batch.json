@@ -1,35 +1,378 @@
 {
   "videos": [
     {
-      "id": "demo-01",
-      "title": "Le mystère de la ville engloutie",
-      "voiceover": "Imagine une ville entière qui disparaît sous les eaux. Pendant des décennies, ses rues restent cachées, comme figées dans le temps. Puis un jour, le niveau de l'eau baisse et les premières traces réapparaissent. Des murs, des escaliers, des objets du quotidien : tout semble raconter la vie de ceux qui étaient là avant. Mais attention, cette vidéo est une mise en scène illustrative. Les images servent à créer une ambiance, pas à documenter un lieu précis. Alors, si tu pouvais explorer une ville engloutie, tu commencerais par quoi ?",
+      "id": "mars-2021",
+      "title": "Mars, onze minutes de décalage",
+      "date": "2021-02-18",
+      "music": true,
+      "sources": [
+        "https://www.jpl.nasa.gov/news/press_kits/mars_2020/landing/mission/",
+        "https://www.nasa.gov/news-release/touchdown-nasas-mars-perseverance-rover-safely-lands-on-red-planet/",
+        "https://www.jpl.nasa.gov/news/nasas-mars-perseverance-rover-provides-front-row-seat-to-landing-first-audio-recording-of-red-planet/"
+      ],
+      "assets": {
+        "descente": {
+          "nasa_id": "JPL-20210222-M2020f-0001-Perseverance Rover’s Descent and Touchdown on Mars",
+          "media": "video",
+          "kind": "archive",
+          "credit": "Courtesy NASA/JPL-Caltech"
+        },
+        "simulation": {
+          "nasa_id": "JPL-20201221-M2020f-0002-EDL Full Version w SFX",
+          "media": "video",
+          "kind": "illustration",
+          "credit": "Courtesy NASA/JPL-Caltech"
+        },
+        "controle": {
+          "nasa_id": "JPL-20210218-M2020f-0003-Perseverance Landing Wrap v2",
+          "media": "video",
+          "kind": "archive",
+          "credit": "Courtesy NASA/JPL-Caltech"
+        },
+        "grue": {
+          "nasa_id": "PIA24428",
+          "media": "image",
+          "kind": "archive",
+          "credit": "Courtesy NASA/JPL-Caltech"
+        },
+        "roue": {
+          "nasa_id": "PIA24429",
+          "media": "image",
+          "kind": "archive",
+          "credit": "Courtesy NASA/JPL-Caltech"
+        },
+        "sol": {
+          "nasa_id": "PIA24430",
+          "media": "image",
+          "kind": "archive",
+          "credit": "Courtesy NASA/JPL-Caltech"
+        },
+        "panorama": {
+          "nasa_id": "PIA24422",
+          "media": "image",
+          "kind": "archive",
+          "credit": "Courtesy NASA/JPL-Caltech"
+        }
+      },
       "scenes": [
         {
-          "visual_query": "underwater ancient ruins city diving cinematic",
-          "caption": "Une ville sous l'eau ?"
+          "text": "La NASA allait vivre sept minutes de terreur.",
+          "accent": "terreur",
+          "visual_query": "Perseverance touchdown dust",
+          "asset": "descente",
+          "start": 180.8,
+          "focus": [
+            0.252,
+            0.744,
+            2.14
+          ],
+          "panel": true
         },
         {
-          "visual_query": "underwater stone street ruins diver",
-          "caption": "Des rues oubliées"
+          "text": "Et personne sur Terre ne pouvait intervenir.",
+          "accent": "personne",
+          "visual_query": "JPL mission control room",
+          "asset": "controle",
+          "start": 5.2,
+          "focus": [
+            0.54,
+            0.5,
+            1.02
+          ],
+          "pause": 0.28
         },
         {
-          "visual_query": "underwater abandoned building architecture",
-          "caption": "Le temps s'est arrêté"
+          "text": "La raison tient à la distance entre Mars et la Terre.",
+          "accent": "Mars",
+          "visual_query": "Mars globe",
+          "asset": "simulation",
+          "start": 28.7,
+          "focus": [
+            0.428,
+            0.5,
+            1.0
+          ]
         },
         {
-          "visual_query": "underwater archaeology artifacts close up",
-          "caption": "Des traces du passé"
+          "text": "Un signal radio met plus de onze minutes à la parcourir.",
+          "accent": "onze",
+          "visual_query": "Mars spacecraft orbit",
+          "asset": "simulation",
+          "start": 38,
+          "focus": [
+            0.46,
+            0.5,
+            1.02
+          ],
+          "break_after": 4
         },
         {
-          "visual_query": "diver exploring underwater ruins wide shot",
-          "caption": "Que découvrirais-tu ?"
+          "text": "Or, la descente ne dure que sept minutes.",
+          "accent": "sept",
+          "visual_query": "meteor Mars sky",
+          "asset": "simulation",
+          "start": 47,
+          "focus": [
+            0.42,
+            0.5,
+            1.0
+          ]
         },
         {
-          "visual_query": "deep blue ocean sun rays underwater",
-          "caption": "Et toi, tu explorerais ?"
+          "text": "Quand les ingénieurs reçoivent le signal du début de la descente,",
+          "accent": "ingénieurs",
+          "visual_query": "engineer control desk headset",
+          "asset": "controle",
+          "start": 28.25,
+          "focus": [
+            0.545,
+            0.5,
+            1.04
+          ],
+          "pause": 0
+        },
+        {
+          "text": "Persévérance est donc déjà au sol.",
+          "accent": "déjà",
+          "visual_query": "JPL ground control engineer",
+          "asset": "controle",
+          "start": 15.7,
+          "focus": [
+            0.53,
+            0.5,
+            1.02
+          ],
+          "pause": 0.32
+        },
+        {
+          "text": "Mais dans quel état ?",
+          "accent": "état",
+          "visual_query": "Mars descent capsule",
+          "asset": "simulation",
+          "start": 63.6,
+          "focus": [
+            0.538,
+            0.5,
+            1.0
+          ],
+          "pause": 0.48
+        },
+        {
+          "text": "Un parachute se déploie au-dessus de Persévérance.",
+          "accent": "parachute",
+          "visual_query": "Mars parachute inflation onboard",
+          "asset": "descente",
+          "start": 16.48,
+          "focus": [
+            0.224,
+            0.5,
+            1.43
+          ],
+          "panel": true
+        },
+        {
+          "text": "Plus de vingt mètres de diamètre. Et pourtant, ça ne suffit pas.",
+          "accent": "mètres",
+          "visual_query": "parachute canopy",
+          "asset": "descente",
+          "start": 20,
+          "focus": [
+            0.232,
+            0.52,
+            1.45
+          ],
+          "panel": true
+        },
+        {
+          "text": "Le bouclier thermique se détache à son tour.",
+          "accent": "bouclier",
+          "visual_query": "heat shield separation",
+          "asset": "descente",
+          "start": 33.2,
+          "focus": [
+            0.486,
+            0.46,
+            1.48
+          ],
+          "panel": true
+        },
+        {
+          "text": "En dessous, des rochers menacent les roues du robot.",
+          "accent": "rochers",
+          "visual_query": "Jezero crater aerial",
+          "asset": "descente",
+          "start": 99,
+          "focus": [
+            0.64,
+            0.48,
+            1.37
+          ],
+          "panel": true
+        },
+        {
+          "text": "Sa caméra compare le terrain à une carte.",
+          "accent": "carte",
+          "visual_query": "Jezero relief",
+          "asset": "descente",
+          "start": 130.3,
+          "focus": [
+            0.66,
+            0.47,
+            1.37
+          ],
+          "panel": true
+        },
+        {
+          "text": "En quelques secondes, il choisit seul où se poser.",
+          "accent": "seul",
+          "visual_query": "rover landing site",
+          "asset": "descente",
+          "start": 145,
+          "focus": [
+            0.435,
+            0.48,
+            1.4
+          ],
+          "panel": true
+        },
+        {
+          "text": "Et là, il se sépare de son parachute.",
+          "accent": "parachute",
+          "visual_query": "Mars backshell separation",
+          "asset": "simulation",
+          "start": 90,
+          "focus": [
+            0.46,
+            0.5,
+            1
+          ]
+        },
+        {
+          "text": "Désormais, huit moteurs freinent sa chute.",
+          "accent": "huit",
+          "visual_query": "thrusters Mars descent",
+          "asset": "simulation",
+          "start": 96.7,
+          "focus": [
+            0.52,
+            0.5,
+            1.02
+          ]
+        },
+        {
+          "text": "Comment descendre le robot sans poser les moteurs avec lui ?",
+          "accent": "moteurs",
+          "visual_query": "sky crane Mars",
+          "asset": "simulation",
+          "start": 126.4,
+          "focus": [
+            0.48,
+            0.5,
+            1.02
+          ],
+          "pause": 0.22,
+          "break_after": 4
+        },
+        {
+          "text": "Une grue volante le suspend à trois câbles.",
+          "accent": "câbles",
+          "visual_query": "rover lowered by cables",
+          "asset": "descente",
+          "start": 173,
+          "focus": [
+            0.248,
+            0.248,
+            2.25
+          ],
+          "panel": true
+        },
+        {
+          "text": "Cette photo saisit les derniers mètres de la descente.",
+          "accent": "mètres",
+          "visual_query": "Perseverance hanging",
+          "asset": "grue",
+          "focus": [
+            0.51,
+            0.5,
+            1.0
+          ],
+          "break_after": 3
+        },
+        {
+          "text": "Au contact du sol, les câbles sont coupés.",
+          "accent": "coupés",
+          "visual_query": "Jezero rover wheel",
+          "asset": "roue",
+          "focus": [
+            0.295,
+            0.5,
+            1.0
+          ]
+        },
+        {
+          "text": "La grue s’éloigne pour retomber à bonne distance.",
+          "accent": "éloigne",
+          "visual_query": "sky crane flyaway",
+          "asset": "simulation",
+          "start": 133.86,
+          "focus": [
+            0.392,
+            0.23,
+            1.23
+          ]
+        },
+        {
+          "text": "En Californie, le signal arrive enfin.",
+          "accent": "enfin",
+          "visual_query": "JPL controllers celebrate",
+          "asset": "controle",
+          "start": 37.95,
+          "focus": [
+            0.463,
+            0.5,
+            1.05
+          ],
+          "pause": 0.25
+        },
+        {
+          "text": "Une première image confirme que Persévérance a survécu.",
+          "accent": "image",
+          "visual_query": "Perseverance first photo screens",
+          "asset": "controle",
+          "start": 52,
+          "focus": [
+            0.48,
+            0.5,
+            1.02
+          ],
+          "break_after": 4
+        },
+        {
+          "text": "Il y a des milliards d’années, ce cratère abritait un lac.",
+          "accent": "lac",
+          "visual_query": "Jezero panorama Navcams",
+          "asset": "panorama",
+          "focus": [
+            0.683,
+            0.396,
+            1.57
+          ],
+          "panel": true
+        },
+        {
+          "text": "Et si ses roches avaient gardé des traces de vie ?",
+          "accent": "vie",
+          "visual_query": "Jezero first color",
+          "asset": "sol",
+          "focus": [
+            0.46,
+            0.5,
+            1.0
+          ],
+          "pause": 0.55
         }
-      ]
+      ],
+      "narrator": "D"
     }
   ]
 }

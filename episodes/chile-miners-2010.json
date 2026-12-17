@@ -1,0 +1,731 @@
+{
+  "version": 3,
+  "id": "chile-miners-2010",
+  "title": "Les 33 mineurs chiliens",
+  "date": "2010-10-13",
+  "description": "Le 5 août 2010, une mine s’effondre au Chili. Dix-sept jours plus tard, une sonde remonte avec un billet. Voici comment les 33 mineurs ont retrouvé la surface après 69 jours sous terre.",
+  "cover_title": "LES 33",
+  "cover_shot": 19,
+  "facts": [
+    {
+      "claim": "San José, effondrement le 5 août, profondeur proche de 700 m, capsule et sauvetage le 13 octobre.",
+      "url": "https://www.britannica.com/event/Chile-mine-rescue-of-2010",
+      "verified": true
+    },
+    {
+      "claim": "Rationnement et billet de vie après dix-sept jours.",
+      "url": "https://www.bbc.co.uk/news/world-latin-america-11054376",
+      "verified": true
+    },
+    {
+      "claim": "Les 33 hommes secourus au bout de 69 jours.",
+      "url": "https://www.bbc.co.uk/news/world-latin-america-11539784",
+      "verified": true
+    }
+  ],
+  "speed": 1.11,
+  "music_lift": 17,
+  "paragraphs": [
+    {
+      "text": "Pendant dix-sept jours, le monde ignore si ces trente-trois hommes sont encore en vie.",
+      "pause": 0.11
+    },
+    {
+      "text": "Le cinq août deux mille dix, au Chili, une mine s’effondre brutalement. Trente-trois mineurs se retrouvent piégés à près de sept cents mètres sous terre.",
+      "pause": 0.08,
+      "display": [
+        {
+          "start": 1,
+          "count": 1,
+          "word": "5"
+        },
+        {
+          "start": 3,
+          "count": 3,
+          "word": "2010,"
+        }
+      ]
+    },
+    {
+      "text": "Impossible de remonter.",
+      "pause": 0.23
+    },
+    {
+      "text": "Dans leur refuge, les réserves de nourriture sont dérisoires. Pour survivre, ils rationnent chaque bouchée.",
+      "pause": 0.09
+    },
+    {
+      "text": "À la surface, les secours multiplient les forages. Mais les jours passent, et aucun signe de vie.",
+      "pause": 0.16
+    },
+    {
+      "text": "Jusqu’au dix-septième jour.",
+      "pause": 0.13
+    },
+    {
+      "text": "Une sonde remonte avec un petit morceau de papier accroché à son extrémité.",
+      "pause": 0.09
+    },
+    {
+      "text": "Sept mots écrits en espagnol,",
+      "pause": 0.38,
+      "display": [
+        {
+          "start": 4,
+          "count": 1,
+          "word": "espagnol :"
+        }
+      ]
+    },
+    {
+      "text": "Nous sommes bien dans le refuge, les trente-trois.",
+      "pause": 0.16,
+      "display": [
+        {
+          "start": 0,
+          "count": 1,
+          "word": "« Nous"
+        },
+        {
+          "start": 7,
+          "count": 1,
+          "word": "33. »"
+        }
+      ]
+    },
+    {
+      "text": "Contre toute attente, ils sont tous vivants.",
+      "pause": 0.11
+    },
+    {
+      "text": "Mais le plus difficile reste à faire.",
+      "pause": 0.25
+    },
+    {
+      "text": "Les ingénieurs doivent creuser un tunnel suffisamment large pour remonter un homme à la fois, dans une étroite capsule métallique.",
+      "pause": 0.08
+    },
+    {
+      "text": "Pendant des semaines, les mineurs attendent dans les profondeurs.",
+      "pause": 0.07
+    },
+    {
+      "text": "Puis, dans la nuit du douze au treize octobre, le premier homme retrouve la surface.",
+      "pause": 0.07,
+      "display": [
+        {
+          "start": 5,
+          "count": 1,
+          "word": "12"
+        },
+        {
+          "start": 7,
+          "count": 1,
+          "word": "13"
+        }
+      ]
+    },
+    {
+      "text": "Le monde entier assiste au sauvetage.",
+      "pause": 0.09,
+      "seed": 75
+    },
+    {
+      "text": "Après soixante-neuf jours sous terre, les trente-trois mineurs sont enfin libres.",
+      "pause": 0.12
+    },
+    {
+      "text": "Pas un seul ne manque à l’appel.",
+      "pause": 0.23
+    }
+  ],
+  "assets": {
+    "200": {
+      "provider": "NASA Earth Observatory",
+      "credit": "NASA Earth Observatory · Jesse Allen & Robert Simmon",
+      "page": "https://commons.wikimedia.org/wiki/File:San_Jose_Mine%2C_Chile.jpg",
+      "license": "Public domain",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "sha256": "0dc0f6e592cc9d249a4c6cc0f8e05da5ff36a170435b2882e3847cef16323db8",
+      "file": "chile/images/200.jpg",
+      "kind": "archive",
+      "rights_checked": true
+    },
+    "215": {
+      "provider": "Gobierno de Chile",
+      "credit": "Gobierno de Chile",
+      "page": "https://commons.wikimedia.org/wiki/File:Mina_San_Jos%C3%A9_-_Mass_at_Campamento_Esperanza_-_Gobierno_de_Chile.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "sha256": "4feff5ceddab53bc605635f66e435e7679f1062088a2712747c0514f1b93758e",
+      "file": "chile/images/215.jpg",
+      "kind": "archive",
+      "rights_checked": true
+    },
+    "201": {
+      "provider": "Gobierno de Chile",
+      "credit": "Gobierno de Chile · José Manuel de la Maza",
+      "page": "https://commons.wikimedia.org/wiki/File:Mina_San_Jos%C3%A9_-Pi%C3%B1era_con_mensaje_de_mineros_atrapados.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "sha256": "fb1c17262953dd66fb509e95b0bf99b559e3dcb51c0920edf9b48d6a465b56f6",
+      "file": "chile/images/201.jpg",
+      "kind": "archive",
+      "rights_checked": true
+    },
+    "10": {
+      "provider": "Gobierno de Chile",
+      "credit": "Gobierno de Chile",
+      "page": "https://commons.wikimedia.org/wiki/File:12.10.2010_Revisi%C3%B3n_del_plan_de_rescate_%285076776968%29.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "sha256": "b747a67af1661b13093884ec4c4617fc829cbaa696ee3d6c031d6c905ac276c3",
+      "file": "chile/images/10.jpg",
+      "kind": "archive",
+      "rights_checked": true
+    },
+    "5": {
+      "provider": "Gobierno de Chile",
+      "credit": "Gobierno de Chile",
+      "page": "https://commons.wikimedia.org/wiki/File:12.10.10_Primera_prueba_de_la_c%C3%A1psula.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "sha256": "e8e595194f10325153bb8494bec31dbe57a35d888c3db7f11bb066b162742533",
+      "file": "chile/images/5.jpg",
+      "kind": "archive",
+      "rights_checked": true
+    },
+    "2": {
+      "provider": "Gobierno de Chile",
+      "credit": "Gobierno de Chile",
+      "page": "https://commons.wikimedia.org/wiki/File:12.10.10_Descenso_del_primer_rescatista_%285076808127%29.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "sha256": "73205e8fb4a120d423a96ed6614664bbfa948e34c79b4924230cb0880a629afd",
+      "file": "chile/images/2.jpg",
+      "kind": "archive",
+      "rights_checked": true
+    },
+    "21": {
+      "provider": "Gobierno de Chile",
+      "credit": "Gobierno de Chile",
+      "page": "https://commons.wikimedia.org/wiki/File:13.10.10_Florencio_%C3%81valos_%285077420228%29.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "sha256": "8bd344dc5dafab518e99af2078200fb92ac124cff65bfce22dc004d9965bed82",
+      "file": "chile/images/21.jpg",
+      "kind": "archive",
+      "rights_checked": true
+    },
+    "28": {
+      "provider": "Gobierno de Chile",
+      "credit": "Gobierno de Chile",
+      "page": "https://commons.wikimedia.org/wiki/File:13.10.10_Osman_Araya.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "sha256": "2240810297f1e5b8c4fa7b0883dc406e9259d3329ec5e02359d52901b36c5c8f",
+      "file": "chile/images/28.jpg",
+      "kind": "archive",
+      "rights_checked": true
+    },
+    "216": {
+      "provider": "Gobierno de Chile",
+      "credit": "Gobierno de Chile",
+      "page": "https://commons.wikimedia.org/wiki/File:Mina_San_Jos%C3%A9_-_Mario_G%C3%B3mez_Rescue_-_Gobierno_de_Chile.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "sha256": "baae74465064550955f3197cdd32b936b4442c0c9cd602603ac1b2b1f4902e3c",
+      "file": "chile/images/216.jpg",
+      "kind": "archive",
+      "rights_checked": true
+    },
+    "205": {
+      "provider": "Gobierno de Chile",
+      "credit": "Gobierno de Chile",
+      "page": "https://commons.wikimedia.org/wiki/File:Mina_San_Jos%C3%A9_-_Luis_Urz%C3%BAa_-_Gobierno_de_Chile.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "sha256": "65ff2db1275c4cadde57a013c9c9e4183afba66dd1eb10c9a9b42a7305fe1b00",
+      "file": "chile/images/205.jpg",
+      "kind": "archive",
+      "rights_checked": true
+    },
+    "7": {
+      "provider": "Gobierno de Chile",
+      "credit": "Gobierno de Chile",
+      "page": "https://commons.wikimedia.org/wiki/File:12.10.2010_Rescatistas.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "sha256": "01f432f2ab80e4b2f4d1618a3fd8cabbff4ac61212bd03f3eccf31fb3380e985",
+      "file": "chile/images/7.jpg",
+      "kind": "archive",
+      "rights_checked": true
+    },
+    "note": {
+      "provider": "Gobierno de Chile",
+      "credit": "Gobierno de Chile · José Manuel de la Maza",
+      "page": "https://commons.wikimedia.org/wiki/File:Mina_San_Jos%C3%A9_-Pi%C3%B1era_con_mensaje_de_mineros_atrapados.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "sha256": "fb1c17262953dd66fb509e95b0bf99b559e3dcb51c0920edf9b48d6a465b56f6",
+      "file": "chile/images/201.jpg",
+      "kind": "archive",
+      "rights_checked": true,
+      "crop": [
+        1010,
+        0,
+        1430,
+        485
+      ],
+      "inset": true
+    },
+    "tunnel": {
+      "file": "chile/images/underground.png",
+      "sha256": "49538dca7f3a1e00a5140e3e1274570155ea9d96c88fa8008f0cd3e028ee5db0",
+      "kind": "reconstruction",
+      "credit": "Les Marges de l’Histoire · OpenAI ImageGen",
+      "crop": [
+        5,
+        0,
+        439,
+        887
+      ],
+      "rights_checked": true,
+      "license": "Original"
+    },
+    "portrait": {
+      "file": "chile/images/underground.png",
+      "sha256": "49538dca7f3a1e00a5140e3e1274570155ea9d96c88fa8008f0cd3e028ee5db0",
+      "kind": "reconstruction",
+      "credit": "Les Marges de l’Histoire · OpenAI ImageGen",
+      "crop": [
+        449,
+        0,
+        882,
+        887
+      ],
+      "rights_checked": true,
+      "license": "Original"
+    },
+    "fall": {
+      "file": "chile/images/underground.png",
+      "sha256": "49538dca7f3a1e00a5140e3e1274570155ea9d96c88fa8008f0cd3e028ee5db0",
+      "kind": "reconstruction",
+      "credit": "Les Marges de l’Histoire · OpenAI ImageGen",
+      "crop": [
+        892,
+        0,
+        1325,
+        887
+      ],
+      "rights_checked": true,
+      "license": "Original"
+    },
+    "food": {
+      "file": "chile/images/underground.png",
+      "sha256": "49538dca7f3a1e00a5140e3e1274570155ea9d96c88fa8008f0cd3e028ee5db0",
+      "kind": "reconstruction",
+      "credit": "Les Marges de l’Histoire · OpenAI ImageGen",
+      "crop": [
+        1335,
+        0,
+        1769,
+        887
+      ],
+      "rights_checked": true,
+      "license": "Original"
+    },
+    "refuge": {
+      "file": "chile/images/rescue.png",
+      "sha256": "cbd775a619944ab840243b894581d0e8d40bbeb635149d9b2d53331e3832a3af",
+      "kind": "reconstruction",
+      "credit": "Les Marges de l’Histoire · OpenAI ImageGen",
+      "crop": [
+        5,
+        0,
+        439,
+        887
+      ],
+      "rights_checked": true,
+      "license": "Original"
+    },
+    "rig": {
+      "file": "chile/images/rescue.png",
+      "sha256": "cbd775a619944ab840243b894581d0e8d40bbeb635149d9b2d53331e3832a3af",
+      "kind": "reconstruction",
+      "credit": "Les Marges de l’Histoire · OpenAI ImageGen",
+      "crop": [
+        449,
+        0,
+        882,
+        887
+      ],
+      "rights_checked": true,
+      "license": "Original"
+    },
+    "probe": {
+      "file": "chile/images/rescue.png",
+      "sha256": "cbd775a619944ab840243b894581d0e8d40bbeb635149d9b2d53331e3832a3af",
+      "kind": "reconstruction",
+      "credit": "Les Marges de l’Histoire · OpenAI ImageGen",
+      "crop": [
+        892,
+        0,
+        1325,
+        887
+      ],
+      "rights_checked": true,
+      "license": "Original"
+    },
+    "waiting": {
+      "file": "chile/images/rescue.png",
+      "sha256": "cbd775a619944ab840243b894581d0e8d40bbeb635149d9b2d53331e3832a3af",
+      "kind": "reconstruction",
+      "credit": "Les Marges de l’Histoire · OpenAI ImageGen",
+      "crop": [
+        1335,
+        0,
+        1769,
+        887
+      ],
+      "rights_checked": true,
+      "license": "Original"
+    },
+    "depth": {
+      "kind": "diagram",
+      "credit": "Les Marges de l’Histoire",
+      "license": "Original",
+      "diagram": "depth",
+      "heading": "SAN JOSÉ",
+      "depth": "≈ 700 m",
+      "rights_checked": true
+    },
+    "shaft": {
+      "kind": "diagram",
+      "credit": "Les Marges de l’Histoire",
+      "license": "Original",
+      "diagram": "shaft",
+      "heading": "SAN JOSÉ",
+      "depth": "≈ 700 m",
+      "rights_checked": true
+    }
+  },
+  "shots": [
+    {
+      "start": [
+        0,
+        0
+      ],
+      "accent": "dix-sept",
+      "asset": "tunnel",
+      "focus": [
+        0.5,
+        0.5,
+        1
+      ],
+      "split": 3
+    },
+    {
+      "start": [
+        0,
+        6
+      ],
+      "accent": "vie",
+      "asset": "portrait",
+      "focus": [
+        0.5,
+        0.5,
+        1
+      ],
+      "split": 4
+    },
+    {
+      "start": [
+        1,
+        0
+      ],
+      "accent": "Chili",
+      "asset": "200",
+      "focus": [
+        0.51,
+        0.5,
+        1
+      ],
+      "split": 4,
+      "label": "MINE SAN JOSÉ",
+      "label_y": 840,
+      "label_size": 63
+    },
+    {
+      "start": [
+        1,
+        8
+      ],
+      "accent": "piégés",
+      "asset": "fall",
+      "focus": [
+        0.5,
+        0.5,
+        1
+      ],
+      "split": 4
+    },
+    {
+      "start": [
+        1,
+        17
+      ],
+      "accent": "remonter",
+      "asset": "depth",
+      "focus": [
+        0.5,
+        0.5,
+        1
+      ],
+      "split": 8
+    },
+    {
+      "start": [
+        3,
+        0
+      ],
+      "accent": "dérisoires",
+      "asset": "refuge",
+      "focus": [
+        0.5,
+        0.5,
+        1
+      ],
+      "split": 3
+    },
+    {
+      "start": [
+        3,
+        9
+      ],
+      "accent": "bouchée",
+      "asset": "food",
+      "focus": [
+        0.5,
+        0.5,
+        1
+      ],
+      "split": 2
+    },
+    {
+      "start": [
+        4,
+        0
+      ],
+      "accent": "forages",
+      "asset": "rig",
+      "focus": [
+        0.5,
+        0.5,
+        1
+      ],
+      "split": 3
+    },
+    {
+      "start": [
+        4,
+        8
+      ],
+      "accent": "dix-septième",
+      "asset": "215",
+      "focus": [
+        0.71,
+        0.5,
+        1
+      ],
+      "split": 9
+    },
+    {
+      "start": [
+        6,
+        0
+      ],
+      "accent": "papier",
+      "asset": "probe",
+      "focus": [
+        0.5,
+        0.5,
+        1
+      ],
+      "split": 3
+    },
+    {
+      "start": [
+        6,
+        9
+      ],
+      "accent": "espagnol",
+      "asset": "201",
+      "focus": [
+        0.53,
+        0.5,
+        1
+      ],
+      "split": 4
+    },
+    {
+      "start": [
+        8,
+        0
+      ],
+      "accent": "33",
+      "asset": "note",
+      "focus": [
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "start": [
+        9,
+        0
+      ],
+      "accent": "vivants",
+      "asset": "7",
+      "focus": [
+        0.47,
+        0.5,
+        1
+      ],
+      "split": 3,
+      "label": "LES SECOURS"
+    },
+    {
+      "start": [
+        10,
+        0
+      ],
+      "accent": "difficile",
+      "asset": "10",
+      "focus": [
+        0.57,
+        0.5,
+        1
+      ]
+    },
+    {
+      "start": [
+        11,
+        0
+      ],
+      "accent": "tunnel",
+      "asset": "shaft",
+      "focus": [
+        0.5,
+        0.5,
+        1
+      ],
+      "split": 4
+    },
+    {
+      "start": [
+        11,
+        8
+      ],
+      "accent": "capsule",
+      "asset": "5",
+      "focus": [
+        0.33,
+        0.5,
+        1
+      ],
+      "split": 7
+    },
+    {
+      "start": [
+        12,
+        0
+      ],
+      "accent": "profondeurs",
+      "asset": "waiting",
+      "focus": [
+        0.5,
+        0.5,
+        1
+      ],
+      "split": 3
+    },
+    {
+      "start": [
+        13,
+        0
+      ],
+      "accent": "octobre",
+      "asset": "2",
+      "focus": [
+        0.26,
+        0.5,
+        1
+      ],
+      "split": 4
+    },
+    {
+      "start": [
+        13,
+        9
+      ],
+      "accent": "surface",
+      "asset": "21",
+      "focus": [
+        0.47,
+        0.5,
+        1
+      ],
+      "split": 3
+    },
+    {
+      "start": [
+        14,
+        0
+      ],
+      "accent": "monde",
+      "asset": "28",
+      "focus": [
+        0.53,
+        0.5,
+        1
+      ]
+    },
+    {
+      "start": [
+        15,
+        0
+      ],
+      "accent": "jours",
+      "asset": "216",
+      "focus": [
+        0.55,
+        0.5,
+        1
+      ]
+    },
+    {
+      "start": [
+        15,
+        5
+      ],
+      "accent": "libres",
+      "asset": "205",
+      "focus": [
+        0.395,
+        0.5,
+        1
+      ],
+      "split": 6,
+      "closing": [
+        "69 JOURS",
+        "33 MINEURS",
+        "33 SURVIVANTS"
+      ]
+    }
+  ],
+  "cover_bridge": "MINEURS",
+  "cover_impact": "DU CHILI",
+  "cover_footer": "13 OCTOBRE 2010"
+}
