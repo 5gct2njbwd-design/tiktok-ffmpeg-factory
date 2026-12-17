@@ -120,7 +120,7 @@ jobs:
         with:
           name: film-${{ matrix.id }}-${{ github.run_id }}-${{ github.run_attempt }}
           path: output/batch/
-          retention-days: 7
+          retention-days: ${{ vars.FACTORY_ARCHIVE == 'true' && 90 || 7 }}
           if-no-files-found: error
           compression-level: 0
       - uses: actions/upload-artifact@v4
