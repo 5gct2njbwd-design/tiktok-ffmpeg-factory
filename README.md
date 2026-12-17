@@ -2,7 +2,7 @@
 
 Un fichier JSON suffit pour produire un lot de 1 à 30 épisodes, avec au plus trois rendus simultanés. Chaque film conserve le moteur V3 de phase 1 et ses contrôles. Aucune publication automatique. Google Drive reste facultatif.
 
-[Spécification](V3_SPEC.md) · [Consigne ChatGPT](inbox/CHATGPT.md) · [Schéma du lot](inbox/schema.json) · [Exemple complet](episodes/chile-miners-2010.json) · [Connecter Drive](DRIVE.md) · [Audit](AUDIT-V3.md) · [Modes V2](README-V2.md)
+[Spécification](V3_SPEC.md) · [Mesures 1, 3 et 5](MESURES.md) · [Consigne ChatGPT](inbox/CHATGPT.md) · [Schéma du lot](inbox/schema.json) · [Exemple complet](episodes/chile-miners-2010.json) · [Connecter Drive](DRIVE.md) · [Audit](AUDIT-V3.md) · [Modes V2](README-V2.md)
 
 ## Depuis Safari sur iPhone
 
