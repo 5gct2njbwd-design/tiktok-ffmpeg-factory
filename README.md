@@ -1,53 +1,48 @@
-# TikTok FFmpeg Cloud Factory
+# Les Marges de l’Histoire · V3, phase 1
 
-Production cloud depuis un iPhone : Claude prépare `batch.json`, GitHub Actions lance Piper + Pexels + FFmpeg, puis fournit les MP4 en téléchargement.
+Un manifeste JSON pilote un épisode. Le moteur produit le film, sa couverture Cinematic Edition V2, un aperçu de grille, une planche de contrôle, la description, les sources et les mesures. Le mode `episode` ne demande ni secret ni abonnement. Il ne publie rien.
 
-## Prérequis
-- Un compte GitHub gratuit et un dépôt **privé**.
-- Une clé API Pexels gratuite : https://www.pexels.com/api/
-- Le secret GitHub `PEXELS_API_KEY`.
-- Pas de PC local requis. Le dépôt se pilote depuis Safari / l'application GitHub.
+[Spécification officielle](V3_SPEC.md) · [Audit du moteur](AUDIT-V3.md) · [Manifeste complet des 33 mineurs](episodes/chile-miners-2010.json) · [Modes V2 conservés](README-V2.md)
 
-## Mise en route
-1. Crée un dépôt GitHub privé nommé `tiktok-ffmpeg-factory`.
-2. Téléverse tous les fichiers de ce pack en conservant leur arborescence.
-3. Dans le dépôt : Settings → Secrets and variables → Actions → New repository secret.
-   - Name : `PEXELS_API_KEY`
-   - Secret : ta clé Pexels.
-4. Ouvre l'onglet Actions, sélectionne **Build TikTok videos**, puis **Run workflow**.
-5. Le workflow lit `batch.json`, fabrique les vidéos et publie un artifact ZIP téléchargeable dans le résultat du workflow.
-6. Sur iPhone, ouvre le run terminé et télécharge `tiktok-videos`.
+## Depuis Safari sur iPhone
 
-## Modifier le contenu depuis le téléphone
-Édite `batch.json` dans GitHub (bouton crayon), remplace les exemples par les scripts validés par Claude, puis commit. Relance le workflow.
+1. Se connecter à [GitHub Actions](https://github.com/5gct2njbwd-design/tiktok-ffmpeg-factory/actions/workflows/build.yml), ouvrir **Build TikTok videos**, puis **Run workflow**. Demander la version pour ordinateur si nécessaire.
+2. Choisir impérativement la branche **v3-factory**. Si GitHub affiche les champs, choisir **episode**, laisser Coverr décoché et donner le nom du manifeste sans extension, par exemple `chile-miners-2010`. La voix A–E ne concerne que les auditions V2.
+3. Si le formulaire de la branche par défaut n’affiche aucun champ ou si le nom reste vide, le mode V3 lit `episodes/current.json` lorsqu’il existe. En son absence, il rend le pilote chilien. Vérifier la branche et lancer.
+4. Dans l’exécution terminée, toucher **episode-v3-…** pour télécharger le ZIP complet ou **controle-v3-…** pour les fichiers légers. Les deux expirent après 14 jours. Dans **Fichiers → Téléchargements**, toucher le ZIP, puis le MP4 et **Partager → Enregistrer la vidéo**.
+5. Contrôler le son, la planche et la grille avant diffusion. Conserver les crédits et les mentions de licence, y compris pour la couverture. Le dépôt et ses journaux sont publics. Ne pas ajouter de médias privés, de clés ou d’archives sans droits.
 
-## Format batch.json
-Chaque vidéo contient :
-- `id` : identifiant court, sans espace.
-- `title` : titre interne.
-- `voiceover` : narration française complète.
-- `scenes` : 6 à 10 scènes, chacune avec `visual_query` en anglais (meilleure recherche Pexels) et `caption` (texte court facultatif).
+## Préparer un autre épisode sans changer le code
 
-Voir le fichier `batch.json` pour un exemple fonctionnel.
+Dupliquer le manifeste d’exemple dans `episodes/current.json` ou `episodes/<nom>.json` sur **v3-factory**. Conserver l’exemple pour les tests. Déposer les médias autorisés dans le dépôt et utiliser des chemins relatifs à sa racine. Un manifeste contient toutes les décisions de production. Il ne s’appuie ni sur le script Python du Chili ni sur le lot Mars.
 
-## Paramètres de rendu
-- Vertical 1080x1920, H.264 / AAC, MP4.
-- Voix Piper française `fr_FR-siwis-medium`.
-- Vidéos stock Pexels téléchargées automatiquement.
-- Sous-titres français générés automatiquement à partir de la narration.
-- Les clips sont recadrés et accélérés / ralentis pour couvrir chaque scène.
-- Si une recherche Pexels échoue, le moteur crée une carte visuelle de secours à partir d'un fond uni et du texte de scène.
+- **Identité** — `version` vaut 3. Choisir un `id` court en minuscules sans espaces, un `title`, une `date` ISO et une `description`. L’identifiant détermine les noms en sortie.
+- **Faits** — pour chaque affirmation importante, renseigner dans `facts` une formulation vérifiée, une URL et `verified: true` après lecture de la source. Une recherche d’image ne constitue pas une source factuelle.
+- **Voix** — chaque objet de `paragraphs` contient le `text` prononcé en français, les nombres en lettres, éventuellement une `pause` finale en secondes de 0 à 1 et une graine `seed` reproductible. La vitesse globale `speed` va de 1,10 à 1,15. Viser initialement 185 à 210 mots. La durée et le débit mesurés décident de l’acceptation. Le moteur ne réécrit pas le texte et n’accélère aucun segment pour le faire tenir.
+- **Typographie** — `display` permet de représenter plusieurs mots parlés par un seul groupe visuel. Par exemple `{"start":3,"count":3,"word":"2010,"}` affiche « 2010, » à la place de « deux mille dix, ». Utiliser ces remplacements dans l’ordre et sans chevauchement.
+- **Visuels** — les clés de `assets` nomment des fichiers `image` ou `video` déjà sélectionnés. Fournir `file`, `sha256` obtenu avec `sha256sum chemin`, `credit`, `license`, `kind` et `rights_checked: true`. Une archive exige `provider`, `page` et `license_url`. Les valeurs admises figurent dans [le validateur](v3/manifest.py). Utiliser `reconstruction` pour une reconstitution IA, `illustration` pour une autre illustration et `diagram` pour les schémas de profondeur ou de puits. Le moteur affiche leur statut. Les vérifications automatiques portent sur les déclarations, les formats et les empreintes. L’examen des droits et des faits reste éditorial.
+- **Montage** — tous les indices commencent à zéro. `shots[].start` désigne [paragraphe, mot prononcé] avant les substitutions. Commencer à [0,0], dans l’ordre, et viser 2 à 5 s par plan. Renseigner `asset`, `accent` et éventuellement `split` (nombre de groupes affichés avant le second sous-titre), `focus` [x, y, zoom] et `offset` en secondes pour une vidéo. `music_lift` choisit le plan du changement musical. Sans lui, la piste originale V2 reste continue.
+- **Couverture** — `cover_shot` choisit le plan de fond. Préférer une photo d’archive dont le sujet reste visible dans la partie haute. Renseigner `cover_title`, éventuellement `cover_bridge`, puis `cover_impact` et `cover_footer` avec la date à afficher. La description reste séparée.
 
-## Coût et limites
-- FFmpeg et Piper sont gratuits / open source.
-- Pexels API est gratuite sous réserve de ses limites et conditions.
-- GitHub Actions a des quotas gratuits, variables selon le type de dépôt et l'offre. Le rendu de 60 vidéos doit être mesuré; ce pack ne promet pas que tous les lots tiendront dans le quota gratuit.
-- La génération de la voix dépend du téléchargement du modèle Piper. Les fichiers de modèle ne sont pas redistribués dans ce dépôt.
-- La clé Pexels ne doit jamais être écrite dans `batch.json`, dans le code ou dans un fichier public.
-- Vérifie les droits et la pertinence de chaque média, et ne présente jamais une vidéo stock comme une preuve documentaire d'un fait.
+## Exécuter et contrôler
 
-## Dépannage
-- `PEXELS_API_KEY missing` : ajouter le secret exactement sous ce nom.
-- `No scenes` : chaque vidéo doit contenir au moins une scène.
-- `Piper failed` : relancer le workflow; si l'URL du modèle change, vérifier la page officielle du modèle Piper.
-- Les rendus sont dans `output/` puis dans l'artifact `tiktok-videos`.
+Avec Python 3.12, FFmpeg, ffprobe et les polices Open Sans disponibles sous Linux, depuis la racine du dépôt, dans un environnement virtuel actif, exécuter les commandes suivantes.
+
+```bash
+python -m pip install -r requirements.txt
+python -m unittest discover -s tests -v
+python -m v3 episodes/chile-miners-2010.json --check
+python -m v3 episodes/chile-miners-2010.json
+```
+
+Le prévol contrôle le manifeste, les médias et le cadrage sans synthèse. Le rendu télécharge les poids gratuits de Supertonic 3 et Vosk au premier passage, vérifie leurs empreintes et travaille sur CPU. Pour lancer la même production sur GitHub, utiliser `gh workflow run build.yml --ref v3-factory -f mode=episode -f video_id=chile-miners-2010`.
+
+Dans `output/v3/`, le préfixe est l’identifiant du film. Le MP4 vertical et le JPG de contrôle sont accompagnés de `-cover.jpg` (1080 × 1920), `-profile.jpg` (1080 × 1440), `-description.txt`, `-sources.txt` et `-qa.json`. Le rapport reproduit le manifeste, les repères, les sources et les contrôles du fichier encodé.
+
+Le moteur refuse un film hors de 61–75 s ou de 170–185 mots/min, une coupe sans repère exploitable, une image manquante, des sous-titres incohérents ou un échec des contrôles audio et vidéo. En cas d’échec, consulter l’étape concernée, ajuster le manifeste et relancer. La liste `quality.unmatched` indique les mots que Vosk n’a pas datés. L’écart d’ancrage mesure l’arrondi aux images, pas la précision linguistique du modèle.
+
+## Polices et compatibilité
+
+Les deux polices [Noto Sans Display ExtraCondensed Black Italic](https://github.com/notofonts/noto-fonts/blob/main/hinted/ttf/NotoSansDisplay/NotoSansDisplay-ExtraCondensedBlackItalic.ttf) et [Noto Sans Bold](https://github.com/notofonts/noto-fonts/blob/main/hinted/ttf/NotoSans/NotoSans-Bold.ttf) proviennent du dépôt officiel Noto. Elles sont installées avec le template, [sous SIL OFL](template-lmdh-v2/fonts/LICENSE). Le moteur vérifie leur SHA-256 avant chaque couverture. Le script fourni conserve ses éléments graphiques et recadre séparément la marque et le titre dans la zone centrale de 860 × 1150 pixels.
+
+Les modes historiques `audition`, `original` et `production` restent disponibles. Le mode `original` dépend de l’ancienne archive temporaire GitHub. Les anciennes commandes de production V2 utilisent `render.py`. Le mode V3 est indépendant de la planification V2 et des secrets Coverr.
