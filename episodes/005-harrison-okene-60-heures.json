@@ -1,0 +1,545 @@
+{
+  "version": 3,
+  "id": "005-harrison-okene-60-heures",
+  "title": "005 · Harrison Okene — 60 HEURES SOUS L’EAU",
+  "date": "2013-05-28",
+  "description": "Un plongeur est envoyé chercher des corps au fond de l’Atlantique. La main qu’il attrape se referme sur la sienne. L’histoire vraie de Harrison Okene. Reconstitutions et voix IA. #LesMargesDeLHistoire #HistoireVraie #HarrisonOkene #Survie #Ocean",
+  "cover_title": "60 HEURES",
+  "cover_bridge": "SOUS",
+  "cover_impact": "L’EAU",
+  "cover_footer": "28 MAI 2013",
+  "cover_shot": 8,
+  "editorial": {
+    "topic": "Survie sous-marine",
+    "structure": "Ouverture in medias res, faux espoir, retournement final",
+    "hook": "Le masque du plongeur et les mains agrippées font immédiatement vivre la découverte impossible.",
+    "experiment": "Narration documentaire à boucle et contrepoint final",
+    "beats": [
+      1,
+      3,
+      5,
+      7,
+      9,
+      12,
+      14,
+      15,
+      17,
+      19,
+      20,
+      22
+    ]
+  },
+  "facts": [
+    {
+      "claim": "Naufrage du Jascon-4 le 26 mai 2013 au large du Nigeria, profondeur de trente mètres, seul survivant des douze hommes ; radeau improvisé et sauvetage le 28 mai après plus de soixante heures.",
+      "url": "https://www.voanews.com/amp/nigerian-cool-survives-shipwreck-two-days-in-undersea-air-bubble/1680209.html",
+      "verified": true
+    },
+    {
+      "claim": "Les plongeurs cherchaient des corps, l’homme a saisi la main du plongeur. Il récitait une prière envoyée par sa femme.",
+      "url": "https://toronto.citynews.ca/2013/12/03/man-survives-60-hours-at-bottom-of-atlantic-rescued-after-finding-air-pocket-in-tugboat/",
+      "verified": true
+    },
+    {
+      "claim": "Deux lampes épuisées, première tentative de rejoindre le plongeur échouée, retour du plongeur et prise de sa main ; il avait ensuite juré de ne plus repartir en mer.",
+      "url": "https://www.inquirer.com/philly/news/nation_world/20131212_Nigerian_survivor_almost_missed_rescue_diver.html",
+      "verified": true
+    },
+    {
+      "claim": "Dans son entretien de 2023, Harrison Okene explique être devenu plongeur professionnel.",
+      "url": "https://www.theguardian.com/lifeandstyle/2023/sep/26/i-survived-three-days-in-a-capsized-boat-on-the-ocean-floor-praying-in-my-air-bubble",
+      "verified": true
+    }
+  ],
+  "speed": 1.11,
+  "music_lift": 17,
+  "paragraphs": [
+    {
+      "text": "Ce plongeur croit avoir trouvé un mort. Mais une main se referme sur la sienne. Trente mètres sous l’eau, quelqu’un est encore vivant.",
+      "pause": 0.12,
+      "display": [
+        {
+          "start": 15,
+          "count": 1,
+          "word": "30"
+        }
+      ]
+    },
+    {
+      "text": "En mai deux mille treize, au large du Nigeria, un remorqueur chavire avec douze hommes à bord.",
+      "pause": 0.12,
+      "display": [
+        {
+          "start": 2,
+          "count": 3,
+          "word": "2013,"
+        },
+        {
+          "start": 13,
+          "count": 1,
+          "word": "12"
+        }
+      ]
+    },
+    {
+      "text": "Le cuisinier, Harrison Okene, est projeté dans l’obscurité. Il trouve refuge dans une petite pièce, déjà presque inondée. Une poche d’air reste prisonnière au-dessus de sa tête. C’est tout ce qui le sépare de la mort.",
+      "pause": 0.12
+    },
+    {
+      "text": "Dans le froid, il improvise un radeau de fortune. Ses deux lampes s’éteignent. Il reste dans le noir. Pour tenir, il récite une prière envoyée par sa femme.",
+      "pause": 0.12
+    },
+    {
+      "text": "À la surface, personne ne s’attend plus à retrouver de survivants. Les plongeurs descendent chercher les corps.",
+      "pause": 0.12
+    },
+    {
+      "text": "Au fond, le cuisinier entend des coups. Une lumière apparaît. Mais elle disparaît aussitôt. Il nage dans le noir. En vain. Il rebrousse chemin.",
+      "pause": 0.12
+    },
+    {
+      "text": "Quand le plongeur revient, il parvient à saisir sa main. Mais le sortir de l’épave ne suffit pas. Une remontée trop rapide pourrait maintenant le tuer.",
+      "pause": 0.12
+    },
+    {
+      "text": "Après plus de soixante heures sous l’eau, il est le seul survivant. Il jure de ne plus jamais retourner en mer. Dix ans plus tard, il est lui-même plongeur professionnel.",
+      "pause": 0.12,
+      "display": [
+        {
+          "start": 3,
+          "count": 1,
+          "word": "60"
+        },
+        {
+          "start": 21,
+          "count": 1,
+          "word": "10"
+        }
+      ]
+    }
+  ],
+  "assets": {
+    "p0": {
+      "file": "illustrations/0cbf98e142eef18682e9a510ee242843fc75eec198e0e6ae36041494e791b5dc.png",
+      "sha256": "0cbf98e142eef18682e9a510ee242843fc75eec198e0e6ae36041494e791b5dc",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p1": {
+      "file": "illustrations/be039752fddfa21e35096a9581ff6d2d5bc84136c5aba5fd6749fefd9e4ead7c.png",
+      "sha256": "be039752fddfa21e35096a9581ff6d2d5bc84136c5aba5fd6749fefd9e4ead7c",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p2": {
+      "file": "illustrations/cf002d619ceb3e7435d2e09cd9fcac30a0dcbe9e6170e67a47bb457da6f4c28e.png",
+      "sha256": "cf002d619ceb3e7435d2e09cd9fcac30a0dcbe9e6170e67a47bb457da6f4c28e",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p3": {
+      "file": "illustrations/94502649863c6169cf5055a8504f6080f0f6bdf794eb9fa352ce585022b58f7f.png",
+      "sha256": "94502649863c6169cf5055a8504f6080f0f6bdf794eb9fa352ce585022b58f7f",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p4": {
+      "file": "illustrations/fedc8ef39d5838ac31d004bd0dda41bb7d14ff30adb9a35d9cd4c8be2ce77427.png",
+      "sha256": "fedc8ef39d5838ac31d004bd0dda41bb7d14ff30adb9a35d9cd4c8be2ce77427",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p5": {
+      "file": "illustrations/9d0482018fee07ccd54a4c5ca47de5e6976e93ed61dfe2e56c025015abca8e6e.png",
+      "sha256": "9d0482018fee07ccd54a4c5ca47de5e6976e93ed61dfe2e56c025015abca8e6e",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p6": {
+      "file": "illustrations/785b03a97e5f23638fb455bbe5c1d7d3ff1b20684c98841e7137ee4c0aeacdcf.png",
+      "sha256": "785b03a97e5f23638fb455bbe5c1d7d3ff1b20684c98841e7137ee4c0aeacdcf",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p7": {
+      "file": "illustrations/0020d5b8022c42904b0067ca1441e12312ca562b91c203cddcaf2e707b113b10.png",
+      "sha256": "0020d5b8022c42904b0067ca1441e12312ca562b91c203cddcaf2e707b113b10",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p8": {
+      "file": "illustrations/26e7749623fd28fec65daa8c71d1c187ea38050edde9208de75da917a65d6ac5.png",
+      "sha256": "26e7749623fd28fec65daa8c71d1c187ea38050edde9208de75da917a65d6ac5",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p9": {
+      "file": "illustrations/a2fb702cdd3092b3b15dbf7412a306c7beeba4bb871596e55b9e9cf40d4f1a32.png",
+      "sha256": "a2fb702cdd3092b3b15dbf7412a306c7beeba4bb871596e55b9e9cf40d4f1a32",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p10": {
+      "file": "illustrations/f63fc47565e439b95379cca40218e69ed468a4838dc7526874364bf6fce2e260.png",
+      "sha256": "f63fc47565e439b95379cca40218e69ed468a4838dc7526874364bf6fce2e260",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p11": {
+      "file": "illustrations/69a00e2c1514135cacfcde8f16fbc44c8f09690ae5a820490b6973cc1858d566.png",
+      "sha256": "69a00e2c1514135cacfcde8f16fbc44c8f09690ae5a820490b6973cc1858d566",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p12": {
+      "file": "illustrations/f227a535d55b2f4ad8dfe578b05232e9b08b1f25bf652b129f7956266cb374d0.png",
+      "sha256": "f227a535d55b2f4ad8dfe578b05232e9b08b1f25bf652b129f7956266cb374d0",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true,
+      "crop": [
+        0,
+        0,
+        1051,
+        815
+      ]
+    },
+    "p13": {
+      "file": "illustrations/6d45f9236b0822dba067f9ba06d4487b057410b80ab10100fce2670d73b4a437.png",
+      "sha256": "6d45f9236b0822dba067f9ba06d4487b057410b80ab10100fce2670d73b4a437",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p14": {
+      "file": "illustrations/0e7f73528a1cc04607f8e5c4a0070504e97a75757bd375d4393640f81afe1d6a.png",
+      "sha256": "0e7f73528a1cc04607f8e5c4a0070504e97a75757bd375d4393640f81afe1d6a",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p15": {
+      "file": "illustrations/f1f8a3750cc6bd94a01714c42aa8b0367121deb6bb31ab1363cc355c905d383a.png",
+      "sha256": "f1f8a3750cc6bd94a01714c42aa8b0367121deb6bb31ab1363cc355c905d383a",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p16": {
+      "file": "illustrations/54a5299e55ed339e099a0a5d6a5eca64db9e21391a4969372530c4b7325f257b.png",
+      "sha256": "54a5299e55ed339e099a0a5d6a5eca64db9e21391a4969372530c4b7325f257b",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p17": {
+      "file": "illustrations/45e135ddabe85048f488644bc3ab45a9ca1733f393540884c619a8b345163748.png",
+      "sha256": "45e135ddabe85048f488644bc3ab45a9ca1733f393540884c619a8b345163748",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p18": {
+      "file": "illustrations/ef3b82aec16a603380881d0deb4258f6909816b10fec049d0cc45d87d6ec3e14.png",
+      "sha256": "ef3b82aec16a603380881d0deb4258f6909816b10fec049d0cc45d87d6ec3e14",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p19": {
+      "file": "illustrations/0feefddb1e4882fa9ea5f7eb242f1bf4b0a84377218b8003e2e2a9f92c2669aa.png",
+      "sha256": "0feefddb1e4882fa9ea5f7eb242f1bf4b0a84377218b8003e2e2a9f92c2669aa",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p20": {
+      "file": "illustrations/34a053e8b4c3bb990d6b049c1b1c7b1977ba70e40479d1fd0192b74ab86dde87.png",
+      "sha256": "34a053e8b4c3bb990d6b049c1b1c7b1977ba70e40479d1fd0192b74ab86dde87",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p21": {
+      "file": "illustrations/49fef52e98e3819ba5f3eb111128af822e5efbf009e309d6a44f9ffefdcb6649.png",
+      "sha256": "49fef52e98e3819ba5f3eb111128af822e5efbf009e309d6a44f9ffefdcb6649",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p22": {
+      "file": "illustrations/840b0c0e775d57232d2f06c097ffbc64f703214d76189422dd5a3614b6bc44cb.png",
+      "sha256": "840b0c0e775d57232d2f06c097ffbc64f703214d76189422dd5a3614b6bc44cb",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    }
+  },
+  "shots": [
+    {
+      "asset": "p0",
+      "start": [
+        0,
+        0
+      ],
+      "accent": "mort"
+    },
+    {
+      "asset": "p1",
+      "start": [
+        0,
+        7
+      ],
+      "accent": "main"
+    },
+    {
+      "asset": "p2",
+      "start": [
+        0,
+        15
+      ],
+      "accent": "vivant"
+    },
+    {
+      "asset": "p3",
+      "start": [
+        1,
+        0
+      ],
+      "accent": "Nigeria"
+    },
+    {
+      "asset": "p4",
+      "start": [
+        1,
+        9
+      ],
+      "accent": "chavire"
+    },
+    {
+      "asset": "p5",
+      "start": [
+        2,
+        0
+      ],
+      "accent": "cuisinier"
+    },
+    {
+      "asset": "p6",
+      "start": [
+        2,
+        8
+      ],
+      "accent": "inondée"
+    },
+    {
+      "asset": "p7",
+      "start": [
+        2,
+        18
+      ],
+      "accent": "poche"
+    },
+    {
+      "asset": "p8",
+      "start": [
+        2,
+        27
+      ],
+      "accent": "mort"
+    },
+    {
+      "asset": "p9",
+      "start": [
+        3,
+        0
+      ],
+      "accent": "radeau"
+    },
+    {
+      "asset": "p10",
+      "start": [
+        3,
+        9
+      ],
+      "accent": "noir"
+    },
+    {
+      "asset": "p11",
+      "start": [
+        3,
+        18
+      ],
+      "accent": "prière"
+    },
+    {
+      "asset": "p12",
+      "start": [
+        4,
+        0
+      ],
+      "accent": "survivants"
+    },
+    {
+      "asset": "p13",
+      "start": [
+        4,
+        11
+      ],
+      "accent": "corps"
+    },
+    {
+      "asset": "p14",
+      "start": [
+        5,
+        0
+      ],
+      "accent": "coups"
+    },
+    {
+      "asset": "p15",
+      "start": [
+        5,
+        7
+      ],
+      "accent": "lumière"
+    },
+    {
+      "asset": "p16",
+      "start": [
+        5,
+        14
+      ],
+      "accent": "vain"
+    },
+    {
+      "asset": "p17",
+      "start": [
+        6,
+        0
+      ],
+      "accent": "main"
+    },
+    {
+      "asset": "p18",
+      "start": [
+        6,
+        10
+      ],
+      "accent": "épave"
+    },
+    {
+      "asset": "p19",
+      "start": [
+        6,
+        18
+      ],
+      "accent": "tuer"
+    },
+    {
+      "asset": "p20",
+      "start": [
+        7,
+        0
+      ],
+      "accent": "survivant"
+    },
+    {
+      "asset": "p21",
+      "start": [
+        7,
+        12
+      ],
+      "accent": "jamais"
+    },
+    {
+      "asset": "p22",
+      "start": [
+        7,
+        21
+      ],
+      "accent": "plongeur"
+    }
+  ]
+}
