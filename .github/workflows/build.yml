@@ -9,8 +9,13 @@ on:
       mode:
         description: "Lot, épisode V3, mesure ou modes historiques"
         type: choice
-        options: [auto, batch, episode, benchmark, audition, original, production]
+        options: [auto, batch, episode, benchmark, audition, audition_cloud, original, production]
         default: auto
+      cloud_provider:
+        description: "Audition cloud uniquement (deux appels API)"
+        type: choice
+        options: [gemini, elevenlabs]
+        default: gemini
       only_id:
         description: "Relancer seulement cet ID dans le lot"
         type: string
@@ -269,6 +274,30 @@ jobs:
           compression-level: 0
           if-no-files-found: error
           retention-days: 14
+
+  audition_cloud:
+    if: github.ref == 'refs/heads/v3-factory' && github.event_name == 'workflow_dispatch' && inputs.mode == 'audition_cloud' && !inputs.test_coverr
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends ffmpeg
+      - run: python3 -m unittest discover -s tests -p test_cloud_voice.py -v
+      - name: Deux prises audio (sans publication)
+        env:
+          CLOUD_PROVIDER: ${{ inputs.cloud_provider || 'gemini' }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          ELEVENLABS_VOICE_ID: ${{ vars.ELEVENLABS_VOICE_ID }}
+        run: python3 audition/cloud_voice.py --provider "$CLOUD_PROVIDER" --execute
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: audition-cloud-${{ github.run_id }}
+          path: output/voice-cloud/
+          retention-days: 7
 
   original:
     if: inputs.mode == 'original'
