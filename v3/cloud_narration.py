@@ -1,12 +1,13 @@
 """One continuous Charon take. Never switch voices or retry an API automatically."""
 from contextlib import nullcontext
 import json
+import hashlib
 import os
 from pathlib import Path
 
 import numpy as np
 
-from audition.cloud_voice import GEMINI_MODEL, CINEMATIC_STYLE, gemini
+from audition.cloud_voice import GEMINI_MODEL, STYLE, CINEMATIC_STYLE, gemini
 from audition.generate import ROOT, prepare, tokens
 from common import ff
 from narration import RATE
@@ -14,6 +15,14 @@ from voice_d import align_words, trimmed
 
 NARRATOR = "Gemini 3.8 Flash TTS · Charon"
 CREDIT = "Voix de synthèse IA · Google Gemini 3.8 Flash TTS · Charon · https://ai.google.dev/gemini-api/docs/speech-generation"
+
+
+def cache_path(video):
+    text = "\n\n".join(p["text"] for p in video["scenes"])
+    style = CINEMATIC_STYLE if video.get("version") == 4 else STYLE
+    fingerprint = hashlib.sha256(json.dumps([GEMINI_MODEL,"Charon",style,text],
+                                            ensure_ascii=False).encode()).hexdigest()
+    return Path(".cache/charon") / (fingerprint + ".wav")
 
 
 def produce(video, work, *, source=None):

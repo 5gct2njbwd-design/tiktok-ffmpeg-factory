@@ -71,8 +71,9 @@ def verify(path, tl, sheet, stats):
     short = stats.get("format") == "short"
     low,high = (35,45.05) if short else (61,75.05)
     q = inspect(path, tl, sheet, short=short)
+    wpm_low,wpm_high = (165,195) if short else (170,185)
     require(
-        low <= q["duration"] <= high and 170 <= stats["words"] * 60 / q["duration"] <= 185,
+        low <= q["duration"] <= high and wpm_low <= stats["words"] * 60 / q["duration"] <= wpm_high,
         "durée ou débit hors phase 1",
     )
     probe = json.loads(

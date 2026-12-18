@@ -118,11 +118,23 @@ jobs:
           key: approved-media-v1-${{ matrix.id }}-${{ hashFiles('episodes/*.json', 'inbox/current.json') }}
           restore-keys: approved-media-v1-${{ matrix.id }}-
           path: .cache/approved
+      - uses: actions/cache/restore@v4
+        id: charon-cache
+        if: inputs.mode != 'benchmark'
+        with:
+          path: .cache/charon
+          key: charon-v1-${{ matrix.id }}-${{ hashFiles('episodes/*.json', 'audition/cloud_voice.py') }}
       - name: Production isolée
         env:
+          FACTORY_CACHE_VOICE: ${{ inputs.mode != 'benchmark' && '1' || '0' }}
           FACTORY_VOICE_PROVIDER: ${{ inputs.mode == 'benchmark' && 'supertonic' || vars.FACTORY_VOICE_PROVIDER || 'gemini' }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python -m v3.batch worker
+      - uses: actions/cache/save@v4
+        if: always() && !cancelled() && inputs.mode != 'benchmark' && steps.charon-cache.outputs.cache-hit != 'true' && hashFiles('.cache/charon/*.wav') != ''
+        with:
+          path: .cache/charon
+          key: ${{ steps.charon-cache.outputs.cache-primary-key }}
       - uses: actions/upload-artifact@v4
         if: success() && inputs.mode != 'benchmark'
         with:

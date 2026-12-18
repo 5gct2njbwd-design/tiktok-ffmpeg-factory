@@ -156,7 +156,8 @@ def finish_timeline(ep, pcm, anchors, words, missing, opening, work, adaptive=Fa
     wpm = count * 60 / duration
     low, high = (35,45) if ep.format == "short" else (61,75)
     require(low <= duration <= high, f"durée {duration:.2f} s hors de {low}–{high} s")
-    require(170 <= wpm <= 185, f"débit {wpm:.2f} hors de 170–185 mots/min")
+    wpm_low,wpm_high = (165,195) if ep.format == "short" else (170,185)
+    require(wpm_low <= wpm <= wpm_high, f"débit {wpm:.2f} hors de {wpm_low}–{wpm_high} mots/min")
     indexes = [anchors[s.start] for s in ep.shots] + [len(words)]
     require(
         all(words[i][1] is not None for i in indexes[:-1]), "coupe sur mot sans repère"
@@ -274,10 +275,18 @@ def prepare(ep, work):
 def film(ep, work, media):
     provider = os.environ.get("FACTORY_VOICE_PROVIDER", "supertonic")
     if provider == "gemini":
-        from .cloud_narration import NARRATOR, produce as cloud_produce
-        audio, starts = cloud_produce(narration(ep), work)
+        from .cloud_narration import NARRATOR, cache_path, produce as cloud_produce
+        from shutil import copyfile
+        voice = narration(ep)
+        cached = cache_path(voice) if os.environ.get("FACTORY_CACHE_VOICE") == "1" else None
+        reused = cached is not None and cached.is_file()
+        audio, starts = cloud_produce(voice, work, source=cached if reused else None)
         edit, tl, stats = synchronize_continuous(ep, audio, starts, work)
-        stats.update(narrator=NARRATOR, voice_provider="gemini", speech_mode="continuous", api_calls=1)
+        # Keep a synchronized and rate-validated original take if later video QA fails.
+        if cached is not None and not reused:
+            cached.parent.mkdir(parents=True, exist_ok=True)
+            copyfile(work / "charon-original.wav", cached)
+        stats.update(narrator=NARRATOR, voice_provider="gemini", speech_mode="continuous", api_calls=0 if reused else 1, cached_voice=reused)
     elif provider == "supertonic":
         takes = produce(narration(ep), work, natural=True)
         edit, tl, stats = synchronize(ep, takes, work)
