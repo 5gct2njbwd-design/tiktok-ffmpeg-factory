@@ -229,6 +229,122 @@
       "title": "Asset",
       "type": "object"
     },
+    "Direction": {
+      "additionalProperties": false,
+      "properties": {
+        "camera": {
+          "default": "push",
+          "enum": [
+            "push",
+            "pull",
+            "pan_left",
+            "pan_right",
+            "rise",
+            "drift",
+            "parallax"
+          ],
+          "title": "Camera",
+          "type": "string"
+        },
+        "atmosphere": {
+          "default": "none",
+          "enum": [
+            "none",
+            "rain",
+            "dust",
+            "bubbles",
+            "light"
+          ],
+          "title": "Atmosphere",
+          "type": "string"
+        },
+        "transition": {
+          "default": "cut",
+          "enum": [
+            "cut",
+            "dissolve"
+          ],
+          "title": "Transition",
+          "type": "string"
+        },
+        "sound": {
+          "default": "none",
+          "enum": [
+            "none",
+            "wind",
+            "water",
+            "impact",
+            "reveal",
+            "silence"
+          ],
+          "title": "Sound",
+          "type": "string"
+        },
+        "strength": {
+          "default": 0.35,
+          "maximum": 0.65,
+          "minimum": 0.15,
+          "title": "Strength",
+          "type": "number"
+        },
+        "reason": {
+          "pattern": "\\S",
+          "title": "Reason",
+          "type": "string"
+        },
+        "foreground": {
+          "default": [],
+          "items": {
+            "maxItems": 2,
+            "minItems": 2,
+            "prefixItems": [
+              {
+                "maximum": 1,
+                "minimum": 0,
+                "type": "number"
+              },
+              {
+                "maximum": 1,
+                "minimum": 0,
+                "type": "number"
+              }
+            ],
+            "type": "array"
+          },
+          "maxItems": 32,
+          "title": "Foreground",
+          "type": "array"
+        },
+        "route": {
+          "default": [],
+          "items": {
+            "maxItems": 2,
+            "minItems": 2,
+            "prefixItems": [
+              {
+                "maximum": 1,
+                "minimum": 0,
+                "type": "number"
+              },
+              {
+                "maximum": 1,
+                "minimum": 0,
+                "type": "number"
+              }
+            ],
+            "type": "array"
+          },
+          "maxItems": 24,
+          "title": "Route",
+          "type": "array"
+        }
+      },
+      "required": [
+        "reason"
+      ],
+      "title": "Direction",
+      "type": "object"
+    },
     "Display": {
       "additionalProperties": false,
       "properties": {
@@ -490,6 +606,17 @@
           "maxItems": 3,
           "title": "Closing",
           "type": "array"
+        },
+        "direction": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Direction"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
         }
       },
       "required": [
@@ -515,9 +642,21 @@
           "default": null
         },
         "version": {
-          "const": 3,
+          "enum": [
+            3,
+            4
+          ],
           "title": "Version",
           "type": "integer"
+        },
+        "format": {
+          "default": "long",
+          "enum": [
+            "long",
+            "short"
+          ],
+          "title": "Format",
+          "type": "string"
         },
         "id": {
           "pattern": "^[a-z0-9][a-z0-9_-]{0,63}$",

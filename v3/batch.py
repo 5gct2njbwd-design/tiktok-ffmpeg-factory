@@ -185,6 +185,10 @@ def worker(entry, benchmark=0):
             )
             metrics["bytes"] = sum((bundle / k).stat().st_size for k in checks)
             metrics["video_sha256"] = checks[f"video/{key}.mp4"]
+            if entry.get("version") == 4:
+                # STORE artifact overhead + checksum receipt, conservative 100 KB reserve.
+                if metrics["bytes"] + (bundle/"checksums.json").stat().st_size + 100_000 >= 49_000_000:
+                    raise ValueError("Bundle V4 trop lourd pour Drive : sortie non publiée")
             bundle.rename(target)
             metrics["status"] = "success"
     finally:

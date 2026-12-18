@@ -115,7 +115,8 @@ def cues(t, accent, break_after=None):
                 (
                     abs(at - t["frames"] / 2)
                     + penalty
-                    - 14 * words[i - 1].endswith(","),
+                    - 14 * words[i - 1].endswith(",")
+                    - 45 * words[i - 1].endswith((".", "!", "?", ";", ":")),
                     i,
                 )
             )
@@ -247,12 +248,14 @@ def header(record):
     return layer(img)
 
 
-def shade():
+def shade(cinematic=False):
     rows = np.interp(
         np.arange(H),
         [0, 190, 320, 550, 850, 1130, 1340, 1620, H],
         [0.29, 0.34, 0.52, 1, 1, 0.77, 0.48, 0.68, 0.48],
     )
+    if cinematic:
+        rows = np.maximum(rows, np.interp(np.arange(H), [0, 320, 550, 1130, 1340, H], [.40, .65, 1, .83, .55, .50]))
     return np.broadcast_to(np.uint8(255 * rows)[:, None, None], (H, W, 3)).copy()
 
 
@@ -323,6 +326,9 @@ def frames(path, record, count):
 
 def render(video, timeline, sources, work, *, decorate=None):
     total = sum(t["frames"] for t in timeline)
+    cinematic = video.get("cinematic", False)
+    if cinematic:
+        import cinematic as cinema
     cmd = [
         "ffmpeg",
         "-v",
@@ -350,9 +356,9 @@ def render(video, timeline, sources, work, *, decorate=None):
         "-crf",
         "18",
         "-maxrate",
-        "20M",
+        "4.4M" if cinematic else "20M",
         "-bufsize",
-        "32M",
+        "2M" if cinematic else "32M",
         "-pix_fmt",
         "yuv420p",
         "-profile:v",
@@ -371,7 +377,7 @@ def render(video, timeline, sources, work, *, decorate=None):
         "+faststart",
         str(work / "film.mp4"),
     ]
-    mask = shade()
+    mask = shade(cinematic)
     prev = None
     with subprocess.Popen(cmd, stdin=subprocess.PIPE) as encoder:
         try:
@@ -390,6 +396,11 @@ def render(video, timeline, sources, work, *, decorate=None):
                     if prev is not None and record["kind"] == sources[i - 1][1]["kind"]
                     else 0
                 )
+                direction = scene.get("direction") if cinematic else None
+                foreground = None
+                if direction:
+                    transition = 5 if prev is not None and direction["transition"] == "dissolve" and record["kind"] == sources[i-1][1]["kind"] else 0
+                    t["direction"] = direction
                 t["dissolve_frames"] = transition
                 for j, img in enumerate(frames(path, record, n)):
                     if j == 0:
@@ -400,9 +411,14 @@ def render(video, timeline, sources, work, *, decorate=None):
                             t["focus"][2],
                             scene.get("panel", False),
                         )
-                    frame = crop(
-                        img, t["focus"], j / (n - 1), i, scene.get("panel", False)
-                    )
+                    if direction:
+                        if j == 0:
+                            foreground = cinema.prepare_foreground(img, direction)
+                        frame = cinema.camera(img, t["focus"], j / (n-1), direction, foreground=foreground)
+                        cinema.ambience(frame,direction,j,n,i)
+                        cinema.route(frame,direction,j,n)
+                    else:
+                        frame = crop(img, t["focus"], j / (n - 1), i, scene.get("panel", False))
                     if j == n // 2 and cv.resize(frame, (64, 108)).std() < 4:
                         raise ValueError(f"Plan {i + 1} uniforme")
                     if j < transition:

@@ -6,7 +6,7 @@ from pathlib import Path
 
 import numpy as np
 
-from audition.cloud_voice import GEMINI_MODEL, gemini
+from audition.cloud_voice import GEMINI_MODEL, CINEMATIC_STYLE, gemini
 from audition.generate import ROOT, prepare, tokens
 from common import ff
 from narration import RATE
@@ -45,7 +45,7 @@ def produce(video, work, *, source=None):
         if not key:
             raise RuntimeError("GEMINI_API_KEY absent; aucune voix de remplacement automatique")
         source = work / "charon-original.wav"
-        source.write_bytes(gemini(text, "Charon", key))
+        source.write_bytes(gemini(text, "Charon", key, style=CINEMATIC_STYLE) if video.get("version") == 4 else gemini(text, "Charon", key))
 
     # No time-stretch, pitch change or artificial paragraph pauses.
     raw = ff("-i", source, "-ar", str(RATE), "-ac", "1", "-f", "f32le", "-")

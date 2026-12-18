@@ -68,9 +68,11 @@ def cover(ep, media, work):
 
 
 def verify(path, tl, sheet, stats):
-    q = inspect(path, tl, sheet)
+    short = stats.get("format") == "short"
+    low,high = (35,45.05) if short else (61,75.05)
+    q = inspect(path, tl, sheet, short=short)
     require(
-        61 <= q["duration"] <= 75 and 170 <= stats["words"] * 60 / q["duration"] <= 185,
+        low <= q["duration"] <= high and 170 <= stats["words"] * 60 / q["duration"] <= 185,
         "durée ou débit hors phase 1",
     )
     probe = json.loads(

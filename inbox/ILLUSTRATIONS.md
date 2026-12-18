@@ -33,3 +33,12 @@ Le [pilote Apollo 8](../episodes/apollo-8-earthrise.json) associe deux création
 ## Vérification du pilote
 
 [Exécution GitHub Actions 50151366727](https://github.com/5gct2njbwd-design/tiktok-ffmpeg-factory/actions/runs/50151366727) déclenchée par le push de `4a94fcc`. Les deux fichiers distants correspondent aux PNG importés et leurs pixels à ceux des originaux. Les plans 1 et 2 ont bien utilisé les créations. Le rendu de 67,27 secondes a produit 22 plans et 42 sous-titres, en H.264 1080 × 1920 à 30 i/s avec audio AAC. Les noms Borman et Lovell n’ont pas reçu de repère Vosk individuel. Aucune coupe ne s’appuie sur ces mots. Le ZIP de 43 872 325 octets est sous le plafond du script Safari. Réception dans le compte Drive privé non vérifiée depuis la session de production.
+
+## Composition V4
+Pour les plans cinématiques, préparer le cadrage autour du sujet et garder de la marge
+pour le mouvement. Les effets atmosphériques sont ajoutés au montage, non gravés
+dans l'image. Pour la parallaxe, indiquer uniquement un contour réellement vérifié
+sur le PNG source et limiter le mouvement ; aucun détourage automatique garanti.
+Les cartes sont des illustrations originales vérifiées, 1080 × 1920 ou autre ratio
+9:16 exact, sans faux détails géographiques. Les archives véritables ne sont pas
+transformées par une atmosphère ou un détourage. Aucun texte généré dans les images.

@@ -16,6 +16,15 @@ STYLE = (
     "Tension contenue, accentuation des révélations, brèves pauses naturelles, "
     "émotion sobre sur la mort et le dénouement. Sans voix publicitaire ni chuchotement."
 )
+CINEMATIC_STYLE = (
+    "Narrateur masculin français, proche et chaleureux, comme quelqu’un qui raconte une histoire vraie "
+    "à une personne qui lui est chère. Parle dès le premier mot, enchaîne les propositions dans une même "
+    "respiration, porte les phrases jusqu’à leur résolution. Débit naturel autour de 178 mots/minute, "
+    "stable mais vivant. Fais entendre l’étonnement, le doute, puis l’émotion contenue par la mélodie "
+    "et la ponctuation. Une pause brève seulement si elle donne du sens à la révélation. "
+    "N'accélère pas artificiellement, ne débite pas une liste, pas d’emphase publicitaire, "
+    "pas de chuchotement ni de voix caricaturale. Lis uniquement le texte."
+)
 GEMINI_MODEL = "gemini-3.8-flash-tts"
 ELEVEN_MODELS = ("eleven_v4", "eleven_flash_v2_5")
 
@@ -44,12 +53,12 @@ def request(url, headers, payload):
     return data
 
 
-def gemini(text, voice, key):
+def gemini(text, voice, key, *, style=STYLE):
     payload = {
         "model": GEMINI_MODEL,
         "input": [{"type": "user_input", "content": [{
             "type": "text", "text": text,
-            "annotations": [{"type": "speech_metadata", "style": STYLE}]
+            "annotations": [{"type": "speech_metadata", "style": style}]
         }]}],
         "response_format": {"type": "audio"},
         "generation_config": {"speech_config": [{"voice": voice}]}

@@ -17,6 +17,7 @@ from voice_d import produce, word_count
 
 def narration(ep):
     return dict(
+        version=ep.version,
         speed=ep.speed,
         scenes=[
             p.model_dump(exclude_none=True, exclude={"display"}) for p in ep.paragraphs
@@ -153,7 +154,8 @@ def finish_timeline(ep, pcm, anchors, words, missing, opening, work, adaptive=Fa
     duration = total / FPS
     count = word_count(narration(ep))
     wpm = count * 60 / duration
-    require(61 <= duration <= 75, f"durée {duration:.2f} s hors de 61–75 s")
+    low, high = (35,45) if ep.format == "short" else (61,75)
+    require(low <= duration <= high, f"durée {duration:.2f} s hors de {low}–{high} s")
     require(170 <= wpm <= 185, f"débit {wpm:.2f} hors de 170–185 mots/min")
     indexes = [anchors[s.start] for s in ep.shots] + [len(words)]
     require(
@@ -207,9 +209,9 @@ def finish_timeline(ep, pcm, anchors, words, missing, opening, work, adaptive=Fa
         work / "voice.wav", np.pad(pcm, (0, max(0, total * STEP - pos)))[: total * STEP]
     )
     return (
-        dict(scenes=scenes),
+        dict(scenes=scenes, cinematic=ep.version == 4),
         tl,
-        dict(words=count, wpm=round(wpm, 2), unmatched=missing, **opening),
+        dict(words=count, wpm=round(wpm, 2), unmatched=missing, format=ep.format, cinematic_version=ep.version, **opening),
     )
 
 
@@ -263,6 +265,8 @@ def prepare(ep, work):
         else:
             with Image.open(path) as im:
                 entry.update(width=im.width, height=im.height)
+                if shot.direction and shot.direction.route:
+                    require(im.width * 16 == im.height * 9, "carte V4 en 9:16 exact")
         media.append((path, entry))
     return media
 
@@ -291,6 +295,9 @@ def film(ep, work, media):
         if ep.music_lift is None
         else partial(graphics.music, lift_at=ep.music_lift)
     )
+    if ep.version == 4:
+        from cinematic import soundtrack as cinematic_score
+        soundtrack = partial(cinematic_score, scenes=edit["scenes"], lift_at=ep.music_lift)
     mix(tl, work, True, soundtrack=soundtrack)
     render(edit, tl, media, work, decorate=graphics.decorate)
     return tl, stats

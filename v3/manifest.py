@@ -169,6 +169,29 @@ class Asset(Model):
         return p
 
 
+class Direction(Model):
+    camera: Literal["push", "pull", "pan_left", "pan_right", "rise", "drift", "parallax"] = "push"
+    atmosphere: Literal["none", "rain", "dust", "bubbles", "light"] = "none"
+    transition: Literal["cut", "dissolve"] = "cut"
+    sound: Literal["none", "wind", "water", "impact", "reveal", "silence"] = "none"
+    strength: Annotated[float, Field(ge=0.15, le=0.65)] = 0.35
+    reason: Text
+    # Coordinates on the uncropped source; explicitly traced by the editor.
+    foreground: list[tuple[Ratio, Ratio]] = Field(default=[], max_length=32)
+    # Coordinates on the 1080x1920 output, checked against an accurate map.
+    route: list[tuple[Ratio, Ratio]] = Field(default=[], max_length=24)
+
+    @model_validator(mode="after")
+    def check(self):
+        require((len(self.foreground) >= 3) == (self.camera == "parallax")
+                and (not self.foreground or self.camera == "parallax"),
+                "parallaxe : contour explicite du premier plan")
+        require(not self.route or (len(self.route) >= 2 and self.camera == "drift"
+                and self.atmosphere == "none" and all(0.08 <= x <= 0.84 and 0.20 <= y <= 0.57
+                for x,y in self.route)), "itinéraire hors zone sûre")
+        return self
+
+
 class Shot(Model):
     start: tuple[Index, Index]
     asset: Text
@@ -180,6 +203,7 @@ class Shot(Model):
     label_size: int = Field(default=51, ge=20, le=90)
     label_y: int = Field(default=419, ge=310, le=1020)
     closing: list[Text] = Field(default=[], max_length=3)
+    direction: Direction | None = None
 
 
 class Editorial(Model):
@@ -192,7 +216,8 @@ class Editorial(Model):
 
 class Episode(Model):
     editorial: Editorial | None = None
-    version: Literal[3]
+    version: Literal[3, 4]
+    format: Literal["long", "short"] = "long"
     id: str = Field(pattern=r"^[a-z0-9][a-z0-9_-]{0,63}$")
     date: date
     title: Text
@@ -212,6 +237,14 @@ class Episode(Model):
     @model_validator(mode="after")
     def validate_edit(self):
         require(all(f.verified for f in self.facts), "fait non validé")
+        if self.version == 3:
+            require(self.format == "long" and all(s.direction is None for s in self.shots),
+                    "options cinématiques réservées à V4")
+        else:
+            lo, hi = (12, 16) if self.format == "short" else (20, 26)
+            require(self.editorial and lo <= len(self.shots) <= hi, "storyboard V4 incomplet")
+            require(all(s.direction is not None for s in self.shots), "direction V4 absente")
+            require(self.shots[0].direction.transition == "cut", "première image sans fondu")
         require(
             self.cover_shot < len(self.shots)
             and (self.music_lift is None or self.music_lift < len(self.shots)),
@@ -245,6 +278,16 @@ class Episode(Model):
                 s.asset in self.assets and s.start in positions,
                 f"plan {i}: média ou mot absent",
             )
+            if s.direction:
+                a = self.assets[s.asset]
+                require(not (a.kind == "archive" and (s.direction.atmosphere != "none"
+                        or s.direction.camera == "parallax" or s.direction.route)),
+                        "ne pas altérer une archive")
+                require(not s.direction.foreground or (a.media == "image" and not a.crop),
+                        "parallaxe sur image originale non recadrée")
+                require(not s.direction.route or (a.media == "image" and a.kind == "illustration"
+                        and not a.crop and s.focus == (0.5, 0.5, 1)),
+                        "itinéraire sur carte originale non recadrée")
             require(
                 not s.offset or self.assets[s.asset].media == "video",
                 "offset sur une image",
