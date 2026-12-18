@@ -91,10 +91,63 @@ def synchronize_continuous(ep, audio, starts, work):
                 missing.append((i,j))
             words.append((word,t))
         offset += len(para.text.split())
-    return finish_timeline(ep, audio, anchors, words, missing, opening, work)
+    return finish_timeline(ep, audio, anchors, words, missing, opening, work, adaptive=True)
 
 
-def finish_timeline(ep, pcm, anchors, words, missing, opening, work):
+def retime_continuous(ep, words, indexes, total):
+    """Choose adjacent real word boundaries, without changing audio or plan order."""
+    base = indexes[:]
+    def frame(i):
+        return total if i == len(words) else round(words[i][1] / STEP)
+    beats = set(ep.editorial.beats) if ep.editorial else set()
+    states = {(base[0], 0): (0, [base[0]])}
+    for k in range(1, len(base)):
+        orig = base[k]
+        candidates = [orig] if k == len(base)-1 else [
+            j for j in range(max(1,orig-3),min(len(words),orig+4))
+            if words[j][1] is not None and abs(frame(j)-frame(orig)) <= 30
+        ]
+        new = {}
+        for (prev,last_beat),(cost,path) in states.items():
+            for j in candidates:
+                if j <= prev:
+                    continue
+                length = frame(j)-frame(prev)
+                if not 60 <= length <= (90 if k==1 and ep.editorial else 150):
+                    continue
+                if k in beats and (frame(j) > 228 if not last_beat else frame(j)-last_beat>360):
+                    continue
+                if k == len(base)-1 and beats and frame(j)-last_beat>360:
+                    continue
+                shot = ep.shots[k-1]
+                split = (base[k-1]+shot.split-prev) if shot.split else None
+                if shot.split and not 0 < split < j-prev:
+                    continue
+                chunk=words[prev:j]
+                t=dict(frames=length, words=[w for w,_ in chunk],
+                       offsets=[None if n is None else n-frame(prev)*STEP for _,n in chunk])
+                try:
+                    cs=cues(t,shot.accent,split)
+                    if shot.split and len(cs)!=2:
+                        continue
+                    check_cues([{**t,"cues":cs}])
+                except ValueError:
+                    continue
+                delta=abs(j-orig)*30+abs(frame(j)-frame(orig))
+                # Prefer the exact planned boundary; otherwise respect phrase punctuation.
+                if delta and j < len(words) and not words[j-1][0].endswith((".",",","!","?",";")):
+                    delta+=4
+                next_beat=frame(j) if k in beats else last_beat
+                key=(j,next_beat)
+                val=(cost+delta,path+[j])
+                if key not in new or val[0]<new[key][0]:
+                    new[key]=val
+        require(new, f"plan Charon {k}: aucun raccord voisin fiable")
+        states=new
+    return min(states.values(),key=lambda x:x[0])[1]
+
+
+def finish_timeline(ep, pcm, anchors, words, missing, opening, work, adaptive=False):
     pos = len(pcm)
     total = round(pos / STEP)
     duration = total / FPS
@@ -106,6 +159,12 @@ def finish_timeline(ep, pcm, anchors, words, missing, opening, work):
     require(
         all(words[i][1] is not None for i in indexes[:-1]), "coupe sur mot sans repère"
     )
+    original_indexes = indexes[:]
+    if adaptive:
+        indexes = retime_continuous(ep, words, indexes, total)
+        opening["retimed_shots"] = [
+            {"shot":i,"word_shift":b-a} for i,(a,b) in enumerate(zip(original_indexes,indexes)) if a!=b
+        ]
     frames = [round(words[i][1] / STEP) for i in indexes[:-1]] + [total]
     if ep.editorial:
         beats = [frames[i] for i in ep.editorial.beats]
@@ -123,7 +182,8 @@ def finish_timeline(ep, pcm, anchors, words, missing, opening, work):
             words=[w for w, _ in chunk],
             offsets=[None if n is None else n - frame * STEP for _, n in chunk],
         )
-        t["cues"] = cues(t, shot.accent, shot.split)
+        split = (original_indexes[i] + shot.split - indexes[i]) if shot.split else None
+        t["cues"] = cues(t, shot.accent, split)
         require(
             not shot.split or len(t["cues"]) == 2,
             f"coupure de sous-titre trop courte au plan {i}",
@@ -132,7 +192,7 @@ def finish_timeline(ep, pcm, anchors, words, missing, opening, work):
         scenes.append(
             dict(
                 **shot.model_dump(exclude={"start", "split"}),
-                break_after=shot.split,
+                break_after=split,
                 diagram=asset.diagram,
                 depth=asset.depth,
             )
