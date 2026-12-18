@@ -4,6 +4,12 @@ Un fichier JSON suffit pour produire un lot de 1 à 30 épisodes, avec au plus t
 
 [Spécification](V3_SPEC.md) · [Mesures 1, 3 et 5](MESURES.md) · [Consigne ChatGPT](inbox/CHATGPT.md) · [Schéma du lot](inbox/schema.json) · [Exemple complet](episodes/chile-miners-2010.json) · [Connecter Drive](DRIVE.md) · [Audit](AUDIT-V3.md) · [Modes V2](README-V2.md)
 
+## Voix officielle Charon
+
+Les productions GitHub V3 utilisent Gemini 3.8 Flash TTS, voix Charon : une seule génération par épisode, puis alignement Vosk et découpage vidéo sur les mots effectivement prononcés. La variable de dépôt `FACTORY_VOICE_PROVIDER=supertonic` permet un retour manuel à l'ancienne voix ; aucune bascule ou nouvelle synthèse automatique en cas d'erreur API. Les benchmarks et les tests locaux restent sur Supertonic. Le secret Actions `GEMINI_API_KEY` doit correspondre au projet choisi par le propriétaire. Le quota gratuit dépend du compte ; aucune facturation n'est activée par le moteur. Vérifier la diction et les droits d'utilisation avant publication.
+
+Le JSON conserve `speed`, `pause` et `seed` pour la compatibilité Supertonic, mais Charon les ignore : le texte et sa ponctuation commandent la prosodie. La narration est limitée à 1600 caractères, avec un objectif de 185–205 mots, 61–75 secondes et 170–185 mots/minute. Le contrôle qualité signale les coupes déplacées sur des mots voisins réellement repérés et refuse un montage hors limites. En cas d'échec, ajuster le manifeste, ne pas accélérer l'audio.
+
 ## Illustrations originales ChatGPT
 
 [Importer les illustrations depuis une session habilitée](inbox/ILLUSTRATIONS.md) sans téléchargement sur iPhone. Les créations ChatGPT et les archives Commons peuvent coexister dans le même [épisode](episodes/apollo-8-earthrise.json). La sélection du lot déclenche le workflow habituel.

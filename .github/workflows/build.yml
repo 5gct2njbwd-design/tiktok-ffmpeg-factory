@@ -119,6 +119,9 @@ jobs:
           restore-keys: approved-media-v1-${{ matrix.id }}-
           path: .cache/approved
       - name: Production isolée
+        env:
+          FACTORY_VOICE_PROVIDER: ${{ inputs.mode == 'benchmark' && 'supertonic' || vars.FACTORY_VOICE_PROVIDER || 'gemini' }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python -m v3.batch worker
       - uses: actions/upload-artifact@v4
         if: success() && inputs.mode != 'benchmark'
@@ -199,6 +202,8 @@ jobs:
       - name: Produire un épisode validé
         env:
           EPISODE: ${{ inputs.video_id }}
+          FACTORY_VOICE_PROVIDER: ${{ vars.FACTORY_VOICE_PROVIDER || 'gemini' }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
           if [[ -z "$EPISODE" ]]; then
             EPISODE=current

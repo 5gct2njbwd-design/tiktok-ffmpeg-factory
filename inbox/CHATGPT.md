@@ -1,6 +1,6 @@
 # Préparer un lot dans ChatGPT
 
-Dans une conversation ChatGPT avec accès aux sources, joindre ce fichier, [le schéma](schema.json) et [l’exemple complet](../episodes/chile-miners-2010.json). Préciser les sujets, textes imposés et dates. Copier la consigne ci-dessous. Le moteur ne nécessite ni appel à un modèle de langage, ni clé d’API, ni développement par épisode.
+Dans une conversation ChatGPT avec accès aux sources, joindre ce fichier, [le schéma](schema.json) et [l’exemple complet](../episodes/chile-miners-2010.json). Préciser les sujets, textes imposés et dates. Copier la consigne ci-dessous. La préparation ne nécessite aucun secret ni développement par épisode ; la production appelle Charon via le secret GitHub déjà configuré.
 
 > Prépare pour Les Marges de l’Histoire un fichier UTF-8 nommé current.json. Respecte le schéma fourni. Le seul champ racine est episodes, une liste de manifestes complets. Produis du JSON sans commentaires, commandes ni balises Markdown. Ne modifie pas le dépôt. Réutilise les règles de l’exemple, jamais ses références ou crédits pour un autre sujet. Ne livre pas de lot prêt à lancer si une preuve manque. Liste alors les points précis qui restent à vérifier.
 >
@@ -15,6 +15,10 @@ Dans une conversation ChatGPT avec accès aux sources, joindre ce fichier, [le s
 > Renseigne assets avec les seules images et vidéos dont tu as ouvert la fiche de droits et vérifié la pertinence. Privilégie Wikimedia Commons et le champ commons selon l’exemple ci-dessous. Renseigne la licence exacte et l’auteur, sans traduction du crédit. Refuse les restrictions NC, ND ou toute licence absente de la liste. Une reconstitution porte kind reconstruction. Un visuel contextuel non contemporain porte kind illustration. Réserve archive aux véritables documents de l’événement. Les déclarations rights_checked et verified ne passent à true qu’après vérification réelle. Ne demande jamais de secret.
 >
 > Choisis 20 à 26 plans distincts d’environ 2 à 4 secondes. Chaque shot référence une clé asset et un mot accent. Tous les indices démarrent à zéro. start = [indice du paragraphe, indice du mot dans ce paragraphe avant display]. Le premier start vaut [0,0]. Les suivants sont strictement croissants. Chaque plan se termine au début du suivant. Évite de couper sur une ponctuation, un mot fusionné ou un nom propre difficile à reconnaître. Ne génère pas une seconde couche de sous-titres. Laisse split absent si tu n’as pas de coupure sûre. Vérifie que le JSON est complet et que les indices sont valides.
+
+## Narrateur officiel : Charon
+
+La production GitHub utilise une prise continue Gemini 3.8 Flash TTS Charon. Écrire 185–205 mots (maximum 1600 caractères), avec ponctuation naturelle ; les paramètres speed/pause/seed sont conservés pour le secours Supertonic mais ne modifient pas Charon. Viser 61–75 s à 170–185 mots/min, sans accélération locale. Les plans restent ordonnés et ancrés aux mots réellement reconnus ; le moteur peut décaler légèrement les raccords sur des voisins mesurés si nécessaire, sans changer l'ordre des illustrations ni les paroles. Indiquer que la voix est une synthèse IA dans la description ou au moment de publier.
 
 ## Illustrations originales
 
