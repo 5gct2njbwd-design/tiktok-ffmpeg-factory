@@ -225,24 +225,42 @@ def score(timeline, path):
     write_wave(path, bed)
 
 
+def integrated_loudness(path, preprocess=""):
+    """Read LUFS without touching the actual PCM. No chained lookahead filters."""
+    import subprocess
+    import json
+    import math
+    graph = (preprocess+"," if preprocess else "")+"loudnorm=I=-16:LRA=7:TP=-2:print_format=json"
+    p = subprocess.run(["ffmpeg","-v","info","-nostdin","-i",str(path),"-af",graph,"-f","null","-"],
+                       capture_output=True,check=True,timeout=120)
+    data = json.loads(re.search(rb'\{[^{}]*"input_i"[^{}]*\}',p.stderr)[0])
+    level = float(data["input_i"])
+    if not math.isfinite(level):
+        raise ValueError("Piste audio muette")
+    return level
+
+
 def mix(timeline, work, music, *, soundtrack=score, cinematic=False):
     args = ["-i", work / "voice.wav"]
-    graph = "[0:a]highpass=f=68,acompressor=threshold=0.16:ratio=2:attack=10:release=100[vo]"
+    compressor = "highpass=f=68,acompressor=threshold=0.16:ratio=2:attack=10:release=100"
+    graph = "[0:a]"+compressor+"[vo]"
     if music:
         soundtrack(timeline, work / "music.wav")
         args += ["-i", work / "music.wav"]
         if cinematic:
-            # Normalize separate stems so the score remains audible even on a phone.
-            # Voice is ~10 LU above the bed; the final limiter preserves headroom.
-            graph += ";[vo]loudnorm=I=-16:LRA=7:TP=-3[v];[1:a]loudnorm=I=-26:LRA=7:TP=-8[bed];[v][bed]amix=inputs=2:normalize=0:duration=first[mix]"
+            vg = -16 - integrated_loudness(work / "voice.wav", compressor)
+            bg = -26 - integrated_loudness(work / "music.wav")
+            graph += f";[vo]volume={vg:.3f}dB[v];[1:a]volume={bg:.3f}dB[bed];[v][bed]amix=inputs=2:normalize=0:duration=first[mix]"
         else:
             graph += ";[1:a]volume=0.085[bed];[vo][bed]amix=inputs=2:normalize=0:duration=first[mix]"
-    graph += (
-        ";[mix]" if music else ";[vo]"
-    ) + "loudnorm=I=-16:LRA=7:TP=-2,aresample=48000"
     if cinematic:
-        # loudnorm buffers partial blocks; force exact video sample count.
-        samples = sum(shot["frames"] for shot in timeline) * (48000 // FPS)
-        graph += f",apad,atrim=end_sample={samples},asetpts=N/SR/TB"
-    graph += "[a]"
-    ff(*args, "-filter_complex", graph, "-map", "[a]", work / "mix.wav")
+        samples = sum(shot["frames"] for shot in timeline)*(48000//FPS)
+        exact = f"aresample=48000,apad,atrim=end_sample={samples},asetpts=N/SR/TB"
+        graph += (";[mix]" if music else ";[vo]")+exact+"[a]"
+        ff(*args,"-filter_complex",graph,"-map","[a]",work/"premix.wav")
+        gain = -16-integrated_loudness(work/"premix.wav")
+        # A sample-accurate short limiter, not the three-second loudnorm lookahead.
+        ff("-i",work/"premix.wav","-af",f"volume={gain:.3f}dB,alimiter=limit=0.75:attack=5:release=50:level=false:latency=true,{exact}",work/"mix.wav")
+    else:
+        graph += (";[mix]" if music else ";[vo]")+"loudnorm=I=-16:LRA=7:TP=-2,aresample=48000[a]"
+        ff(*args,"-filter_complex",graph,"-map","[a]",work/"mix.wav")
