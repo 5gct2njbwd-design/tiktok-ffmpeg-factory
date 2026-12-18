@@ -1,0 +1,40 @@
+name: Audition Gemini à la demande
+
+on:
+  push:
+    branches: [v3-factory]
+    paths: ['audition/cloud-request.json']
+
+permissions:
+  contents: read
+
+concurrency:
+  group: cloud-voice-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  audition:
+    if: github.ref == 'refs/heads/v3-factory' && github.event_name == 'push' && github.run_attempt == 1
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Vérifier la demande
+        run: |
+          python3 -c 'import json; d=json.load(open("audition/cloud-request.json")); assert d=={"provider":"gemini","request":"004-voice-test-20261218","max_calls":2}'
+      - name: Dépendances audio
+        run: command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends ffmpeg)
+      - run: python3 -m unittest discover -s tests -p test_cloud_voice.py -v
+      - name: Synthétiser deux voix
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python3 audition/cloud_voice.py --provider gemini --execute
+      - uses: actions/upload-artifact@v4
+        if: always() && !cancelled()
+        with:
+          name: audition-gemini-${{ github.run_id }}
+          path: output/voice-cloud/
+          if-no-files-found: warn
+          retention-days: 7
