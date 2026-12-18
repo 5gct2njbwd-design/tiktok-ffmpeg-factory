@@ -239,5 +239,10 @@ def mix(timeline, work, music, *, soundtrack=score, cinematic=False):
             graph += ";[1:a]volume=0.085[bed];[vo][bed]amix=inputs=2:normalize=0:duration=first[mix]"
     graph += (
         ";[mix]" if music else ";[vo]"
-    ) + "loudnorm=I=-16:LRA=7:TP=-2,aresample=48000[a]"
+    ) + "loudnorm=I=-16:LRA=7:TP=-2,aresample=48000"
+    if cinematic:
+        # loudnorm buffers partial blocks; force exact video sample count.
+        samples = sum(shot["frames"] for shot in timeline) * (48000 // FPS)
+        graph += f",apad,atrim=end_sample={samples},asetpts=N/SR/TB"
+    graph += "[a]"
     ff(*args, "-filter_complex", graph, "-map", "[a]", work / "mix.wav")
