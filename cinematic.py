@@ -105,16 +105,56 @@ def route(frame, direction, j, n):
             break
 
 
+def score_v4(tl, path, *, lift_at=None):
+    """Original restrained documentary music: warm chords, plucked motif, soft pulse."""
+    from narration import RATE, STEP, write_wave
+    n = sum(shot["frames"] for shot in tl) * STEP
+    t = np.arange(n) / RATE
+    bed = np.zeros(n, dtype=np.float64)
+    beat = 60 / 92
+    bar = beat * 4
+    chords = [(50,57,62,65,69),(46,53,58,62,65),
+              (53,60,65,69,72),(48,55,60,64,67)]
+    hz = lambda note: 440 * 2 ** ((note-69)/12)
+    lift = tl[lift_at]["start"] * STEP / RATE if lift_at is not None else n/RATE
+    for b in range(int(np.ceil(t[-1]/bar))+1):
+        notes = chords[b % len(chords)]
+        start = int(b*bar*RATE)
+        stop = min(n, start+int((bar+.55)*RATE))
+        if stop <= start:
+            continue
+        x = np.arange(stop-start)/RATE
+        env = np.minimum(x/.36,1)*np.clip((bar+.55-x)/.55,0,1)
+        for j,note in enumerate(notes):
+            f=hz(note)
+            bed[start:stop] += env*(.055 if j<2 else .035)*(
+                np.sin(2*np.pi*f*x+.14*np.sin(2*np.pi*.5*x+j))
+                + .19*np.sin(4*np.pi*f*x))
+        for k in range(8):
+            pos = int((b*bar+k*beat/2)*RATE)
+            end = min(n,pos+int(1.0*RATE))
+            if end<=pos:
+                continue
+            x = np.arange(end-pos)/RATE
+            note = notes[(2,3,4,3,2,4,3,4)[k]]+12
+            f = hz(note)
+            env = np.minimum(x/.013,1)*np.exp(-5.4*x)*np.clip((1-x)/.1,0,1)
+            amp = .055 if k%2==0 else .034
+            bed[pos:end] += amp*env*(np.sin(2*np.pi*f*x)+.27*np.sin(4*np.pi*f*x)*np.exp(-6*x))
+            if k%2==0:
+                drum = np.minimum(x/.012,1)*np.exp(-12*x)
+                bed[pos:end] += .035*drum*np.sin(2*np.pi*(79*x+2*(1-np.exp(-16*x))))
+    # A gentle musical rise at the narrative reversal; no abrupt sound effects.
+    bed *= 1+.17*np.clip((t-lift)/1.8,0,1)
+    bed *= np.minimum(1,.35+t/.35)*np.clip((t[-1]-t)/.65,0,1)
+    write_wave(path,bed)
+
+
 def soundtrack(tl, path, *, scenes, lift_at=None):
     """Original ambient cues, linked to real shot positions. No synthetic speech."""
     from narration import RATE, STEP, write_wave
     import wave
-    from graphics import music
-    from narration import score
-    if lift_at is None:
-        score(tl,path)
-    else:
-        music(tl,path,lift_at=lift_at)
+    score_v4(tl,path,lift_at=lift_at)
     with wave.open(str(path),"rb") as wav:
         bed=np.frombuffer(wav.readframes(wav.getnframes()),"<i2").astype(np.float32)/32768
     for i,(shot,scene) in enumerate(zip(tl,scenes,strict=True)):

@@ -61,3 +61,7 @@ Les nouveaux épisodes utilisent `version: 4`, `format: "long"` par défaut, et 
 - Privilégier les coupes sur unités de sens. Sous-titres uniques, lisibles blanc/jaune, sans dédoublement. Conserver miniature Cinematic Edition V2. Ne pas modifier la ligne visuelle de couverture.
 - Rendu 1080 × 1920, 30 fps, limite vidéo V4 4,4 Mbit/s et tampon 2 Mbit ; le lot refuse un paquet hors budget Drive de 49 Mo. Une livraison Drive non vérifiée doit rester signalée. Ne jamais republier automatiquement ni engager de frais supplémentaires.
 - Préparer le manifeste et les médias avec ILLUSTRATIONS.md, tester la validité, puis lancer un nouveau lot seulement lorsque l'épisode est demandé. Vérifier la rétention à 1 s, 3 s, le temps moyen et les vues après publication. Cibles expérimentales : 80 % à 1 s, 65 % à 3 s, 30 % moyen. Ce ne sont ni des seuils officiels ni des garanties.
+
+### Retour utilisateur — épisode 006
+- Bannir les mots difficiles à articuler quand un synonyme simple suffit ; remplacer « se déchiquette » par « se détruit ».
+- Musique documentaire originale clairement audible dès le premier plan, sans masquer Charon : mix V4 à environ 10 LU sous la voix. Privilégier la musique et éviter les bruitages mécaniques synthétiques peu crédibles.

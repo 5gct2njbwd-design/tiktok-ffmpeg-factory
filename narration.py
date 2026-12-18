@@ -225,13 +225,18 @@ def score(timeline, path):
     write_wave(path, bed)
 
 
-def mix(timeline, work, music, *, soundtrack=score):
+def mix(timeline, work, music, *, soundtrack=score, cinematic=False):
     args = ["-i", work / "voice.wav"]
     graph = "[0:a]highpass=f=68,acompressor=threshold=0.16:ratio=2:attack=10:release=100[vo]"
     if music:
         soundtrack(timeline, work / "music.wav")
         args += ["-i", work / "music.wav"]
-        graph += ";[1:a]volume=0.085[bed];[vo][bed]amix=inputs=2:normalize=0:duration=first[mix]"
+        if cinematic:
+            # Normalize separate stems so the score remains audible even on a phone.
+            # Voice is ~10 LU above the bed; the final limiter preserves headroom.
+            graph += ";[vo]loudnorm=I=-16:LRA=7:TP=-3[v];[1:a]loudnorm=I=-26:LRA=7:TP=-8[bed];[v][bed]amix=inputs=2:normalize=0:duration=first[mix]"
+        else:
+            graph += ";[1:a]volume=0.085[bed];[vo][bed]amix=inputs=2:normalize=0:duration=first[mix]"
     graph += (
         ";[mix]" if music else ";[vo]"
     ) + "loudnorm=I=-16:LRA=7:TP=-2,aresample=48000[a]"

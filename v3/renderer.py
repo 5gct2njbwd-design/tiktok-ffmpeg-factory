@@ -307,6 +307,6 @@ def film(ep, work, media):
     if ep.version == 4:
         from cinematic import soundtrack as cinematic_score
         soundtrack = partial(cinematic_score, scenes=edit["scenes"], lift_at=ep.music_lift)
-    mix(tl, work, True, soundtrack=soundtrack)
+    mix(tl, work, True, soundtrack=soundtrack, cinematic=ep.version == 4)
     render(edit, tl, media, work, decorate=graphics.decorate)
     return tl, stats

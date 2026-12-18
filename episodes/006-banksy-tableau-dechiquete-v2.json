@@ -1,0 +1,544 @@
+{
+  "version": 4,
+  "format": "short",
+  "id": "006-banksy-tableau-dechiquete-v2",
+  "date": "2026-12-18",
+  "title": "Banksy : le tableau à un million qui se détruit en pleine vente",
+  "description": "En 2018, un tableau de Banksy se détruit quelques secondes après sa vente chez Sotheby’s. Trois ans plus tard, son prix explose. Auriez-vous maintenu votre achat ? #Banksy #HistoireVraie #Art #Insolite #LesMargesDeLHistoire\nReconstitutions et voix IA. Sources : Sotheby’s, Reuters, Guinness World Records.",
+  "cover_title": "1 MILLION",
+  "cover_bridge": "DE LIVRES",
+  "cover_impact": "DÉTRUIT",
+  "cover_footer": "LONDRES — 2018",
+  "cover_shot": 11,
+  "facts": [
+    {
+      "claim": "Le 5 octobre 2018 à Londres, Girl with Balloon de Banksy est adjugé 1 042 000 livres frais compris, puis partiellement déchiqueté par un dispositif caché dans le cadre.",
+      "url": "https://www.guinnessworldrecords.com/world-records/683001-most-expensive-banksy-artwork-sold-at-auction",
+      "verified": true
+    },
+    {
+      "claim": "L'acheteuse maintient l'achat au même prix. Pest Control certifie l'œuvre sous le nouveau titre Love is in the Bin.",
+      "url": "https://www.sothebys.com/en/articles/latest-banksy-artwork-love-is-in-the-bin-created-live-at-auction",
+      "verified": true
+    },
+    {
+      "claim": "Le 14 octobre 2021 dans la même salle, neuf enchérisseurs se disputent l'œuvre; prix total 18 582 000 livres.",
+      "url": "https://www.sothebys.com/en/articles/banksy-brings-down-the-house-at-the-contemporary-art-evening-auction",
+      "verified": true
+    },
+    {
+      "claim": "Reuters confirme le dispositif de découpe et les deux prix, dont le rapport est environ 17,83.",
+      "url": "https://uk.investing.com/news/general/halfshredded-banksy-fetches-254-million-on-return-to-sothebys-2484911",
+      "verified": true
+    }
+  ],
+  "editorial": {
+    "topic": "Art et enchères",
+    "structure": "Paradoxe puis retournement de valeur",
+    "hook": "Des bandes de toile sortent du cadre dès la première image sur un enjeu d’un million.",
+    "experiment": "Premier épisode V4, format court 35–45 s, sujet hors survie; comparaison exploratoire non contrôlée.",
+    "beats": [
+      2,
+      4,
+      6,
+      8,
+      10
+    ]
+  },
+  "music_lift": 8,
+  "paragraphs": [
+    {
+      "text": "Un tableau à un million de livres. Il se détruit sous les yeux du public. En deux mille dix-huit, à Londres, dans une salle d’enchères, le commissaire-priseur vient d’adjuger une œuvre signée Banksy.",
+      "display": [
+        {
+          "start": 3,
+          "count": 2,
+          "word": "1 million"
+        },
+        {
+          "start": 16,
+          "count": 3,
+          "word": "2018,"
+        }
+      ]
+    },
+    {
+      "text": "Mais un broyeur dissimulé dans le cadre entraîne la toile. Il s’arrête à mi-chemin. L’œuvre est à moitié détruite. Contre toute attente, la collectionneuse décide de conserver le tableau. Le voilà authentifié de nouveau, sous un autre titre.",
+      "display": []
+    },
+    {
+      "text": "Puis, trois ans plus tard, il revient dans la même salle. Neuf enchérisseurs se disputent ce que certains auraient jeté. Le marteau tombe. Prix final, frais compris : plus de dix-huit millions de livres. Presque dix-huit fois son prix initial. Vous l’auriez gardé, vous ?",
+      "display": [
+        {
+          "start": 1,
+          "count": 2,
+          "word": "3 ans"
+        },
+        {
+          "start": 11,
+          "count": 1,
+          "word": "9"
+        },
+        {
+          "start": 30,
+          "count": 2,
+          "word": "18 millions"
+        },
+        {
+          "start": 35,
+          "count": 2,
+          "word": "18 fois"
+        }
+      ]
+    }
+  ],
+  "assets": {
+    "p0": {
+      "file": "illustrations/cf2271856496540b66fb7d82db8c4ba23482674e94f9aa40fc92e8d36cb079c6.png",
+      "sha256": "cf2271856496540b66fb7d82db8c4ba23482674e94f9aa40fc92e8d36cb079c6",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p1": {
+      "file": "illustrations/26c5b03de4f81d8bb88280160cd518cf56146347fb608dc1561e5ce29db7930a.png",
+      "sha256": "26c5b03de4f81d8bb88280160cd518cf56146347fb608dc1561e5ce29db7930a",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p2": {
+      "file": "illustrations/30eb3a869cb1853008f7a7dab92a5c818737fbf3eb7fcae95eef423ebd5dd7c7.png",
+      "sha256": "30eb3a869cb1853008f7a7dab92a5c818737fbf3eb7fcae95eef423ebd5dd7c7",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p3": {
+      "file": "illustrations/ec07c940ebaa95c3ada4cf2989f184c3329fbeddebf1f7568c566e5a17e50e31.png",
+      "sha256": "ec07c940ebaa95c3ada4cf2989f184c3329fbeddebf1f7568c566e5a17e50e31",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p4": {
+      "file": "illustrations/801d80d6225a259beb0cff8307f272724e82e7d79add243faf34a0fa9f19885f.png",
+      "sha256": "801d80d6225a259beb0cff8307f272724e82e7d79add243faf34a0fa9f19885f",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p5": {
+      "file": "illustrations/7c2f71da84b0aa58468f1e5b315683c61529330be41b786ad1c3d4be5cfc83b7.png",
+      "sha256": "7c2f71da84b0aa58468f1e5b315683c61529330be41b786ad1c3d4be5cfc83b7",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p6": {
+      "file": "illustrations/1cceb064284f92acde020edf9f6fc761d0eac27954e10b98cbc7887f20238b3c.png",
+      "sha256": "1cceb064284f92acde020edf9f6fc761d0eac27954e10b98cbc7887f20238b3c",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p7": {
+      "file": "illustrations/f80acc5746a116d3b24631718a9db93a66a5b074afca8943d531d49f95b769a8.png",
+      "sha256": "f80acc5746a116d3b24631718a9db93a66a5b074afca8943d531d49f95b769a8",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p8": {
+      "file": "illustrations/d01697c8e10c8505e17d18606f1994edeeb0b18f75d1119b95d89f86a399baf4.png",
+      "sha256": "d01697c8e10c8505e17d18606f1994edeeb0b18f75d1119b95d89f86a399baf4",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p9": {
+      "file": "illustrations/f46d577a19ef0b886e1fa67f340bfee22cd9add5dc64d948182f011ac49daf08.png",
+      "sha256": "f46d577a19ef0b886e1fa67f340bfee22cd9add5dc64d948182f011ac49daf08",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p10": {
+      "file": "illustrations/1076a25e9c583e65eee17029b0d34a1f441c963d50a29119a49385c785a93ba1.png",
+      "sha256": "1076a25e9c583e65eee17029b0d34a1f441c963d50a29119a49385c785a93ba1",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p11": {
+      "file": "illustrations/804e6ae17c8d7fb0a2a1047cae83e1022b4984a11ee227aade23291f0efa4985.png",
+      "sha256": "804e6ae17c8d7fb0a2a1047cae83e1022b4984a11ee227aade23291f0efa4985",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    }
+  },
+  "shots": [
+    {
+      "start": [
+        0,
+        0
+      ],
+      "asset": "p0",
+      "accent": "million",
+      "direction": {
+        "camera": "push",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.56,
+        "reason": "Suivre les lambeaux de toile dès la première seconde."
+      }
+    },
+    {
+      "start": [
+        0,
+        7
+      ],
+      "asset": "p1",
+      "accent": "détruit",
+      "direction": {
+        "camera": "push",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.43,
+        "reason": "Accrocher le regard des spectateurs stupéfaits."
+      }
+    },
+    {
+      "start": [
+        0,
+        15
+      ],
+      "asset": "p2",
+      "accent": "2018",
+      "direction": {
+        "camera": "rise",
+        "atmosphere": "light",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.28,
+        "reason": "Replacer le récit dans le Londres des enchères."
+      }
+    },
+    {
+      "start": [
+        0,
+        25
+      ],
+      "asset": "p3",
+      "accent": "Banksy",
+      "direction": {
+        "camera": "pull",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.35,
+        "reason": "Révéler le geste du commissaire-priseur."
+      }
+    },
+    {
+      "start": [
+        1,
+        0
+      ],
+      "asset": "p4",
+      "accent": "broyeur",
+      "direction": {
+        "camera": "push",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.45,
+        "reason": "Isoler le cadre et la déchirure."
+      }
+    },
+    {
+      "start": [
+        1,
+        10
+      ],
+      "asset": "p5",
+      "accent": "détruite",
+      "direction": {
+        "camera": "pull",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.35,
+        "reason": "Laisser comprendre que la destruction s’est arrêtée."
+      }
+    },
+    {
+      "start": [
+        1,
+        19
+      ],
+      "asset": "p6",
+      "accent": "collectionneuse",
+      "direction": {
+        "camera": "parallax",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.26,
+        "reason": "Rapprocher discrètement le point de vue de la collectionneuse, sans montrer son identité.",
+        "foreground": [
+          [
+            0.23,
+            0.22
+          ],
+          [
+            0.25,
+            0.18
+          ],
+          [
+            0.3,
+            0.145
+          ],
+          [
+            0.36,
+            0.134
+          ],
+          [
+            0.41,
+            0.152
+          ],
+          [
+            0.45,
+            0.17
+          ],
+          [
+            0.465,
+            0.23
+          ],
+          [
+            0.48,
+            0.25
+          ],
+          [
+            0.45,
+            0.29
+          ],
+          [
+            0.415,
+            0.31
+          ],
+          [
+            0.415,
+            0.322
+          ],
+          [
+            0.48,
+            0.323
+          ],
+          [
+            0.53,
+            0.35
+          ],
+          [
+            0.53,
+            0.425
+          ],
+          [
+            0.55,
+            0.45
+          ],
+          [
+            0.577,
+            0.54
+          ],
+          [
+            0.59,
+            0.6
+          ],
+          [
+            0.64,
+            0.69
+          ],
+          [
+            0.735,
+            0.695
+          ],
+          [
+            0.79,
+            0.723
+          ],
+          [
+            0.78,
+            0.745
+          ],
+          [
+            0.73,
+            0.741
+          ],
+          [
+            0.61,
+            0.73
+          ],
+          [
+            0.56,
+            0.68
+          ],
+          [
+            0.55,
+            0.76
+          ],
+          [
+            0.49,
+            0.8
+          ],
+          [
+            0.485,
+            1
+          ],
+          [
+            0.26,
+            1
+          ],
+          [
+            0.2,
+            0.87
+          ],
+          [
+            0.105,
+            0.83
+          ],
+          [
+            0.07,
+            0.53
+          ],
+          [
+            0.17,
+            0.35
+          ]
+        ]
+      }
+    },
+    {
+      "start": [
+        1,
+        29
+      ],
+      "asset": "p7",
+      "accent": "titre",
+      "direction": {
+        "camera": "pan_right",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.4,
+        "reason": "Suivre le certificat symbolique, sans faux texte."
+      }
+    },
+    {
+      "start": [
+        2,
+        0
+      ],
+      "asset": "p8",
+      "accent": "ans",
+      "direction": {
+        "camera": "drift",
+        "atmosphere": "none",
+        "transition": "dissolve",
+        "sound": "none",
+        "strength": 0.44,
+        "reason": "Marquer le saut de trois ans et retrouver la salle."
+      }
+    },
+    {
+      "start": [
+        2,
+        11
+      ],
+      "asset": "p9",
+      "accent": "enchérisseurs",
+      "direction": {
+        "camera": "pan_left",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.5,
+        "reason": "Révéler plusieurs enchérisseurs en compétition."
+      }
+    },
+    {
+      "start": [
+        2,
+        20
+      ],
+      "asset": "p10",
+      "accent": "millions",
+      "direction": {
+        "camera": "push",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.5,
+        "reason": "Souligner le prix final au marteau."
+      },
+      "label": "18,582 M£",
+      "label_size": 64,
+      "label_y": 400
+    },
+    {
+      "start": [
+        2,
+        34
+      ],
+      "asset": "p11",
+      "accent": "fois",
+      "direction": {
+        "camera": "pull",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.32,
+        "reason": "Respiration finale et question au spectateur."
+      }
+    }
+  ]
+}
