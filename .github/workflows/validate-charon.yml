@@ -1,0 +1,59 @@
+name: Vérification Charon sans nouvelle synthèse
+
+on:
+  push:
+    branches: [v3-factory]
+    paths: ['audition/charon-integration-request.json']
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends ffmpeg fonts-open-sans
+          python -m pip install -r requirements.txt
+      - uses: actions/cache@v4
+        with:
+          key: models-v3-${{ hashFiles('audition/sha256.json') }}
+          path: |
+            .cache/audition/super
+            .cache/audition/vosk.zip
+      - run: python -m unittest discover -s tests -v
+      - uses: actions/download-artifact@v4
+        with:
+          name: audition-gemini-50231458231
+          run-id: 50231458231
+          github-token: ${{ github.token }}
+          path: audition-test
+      - name: Recaler la vraie prise Charon déjà générée (0 appel API)
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from tempfile import TemporaryDirectory
+          from v3.manifest import load
+          from v3.renderer import narration,synchronize_continuous
+          from v3.cloud_narration import produce
+          ep=load(Path("episodes/004-alvarenga-438-jours-c.json"))
+          text="\n\n".join(p.text for p in ep.paragraphs)
+          assert text == Path("audition/cloud_excerpt.txt").read_text().strip()
+          with TemporaryDirectory() as folder:
+              work=Path(folder)
+              audio,starts=produce(narration(ep),work,source=Path("audition-test/prise-1.wav"))
+              print("Repères présents",sum(t is not None for t in starts),"/",len(starts))
+              _,tl,stats=synchronize_continuous(ep,audio,starts,work)
+              print(json.dumps({"plans":len(tl),**stats},ensure_ascii=False))
+          PY

@@ -116,12 +116,12 @@ def verify(path, tl, sheet, stats):
     )
     q.update(
         stats,
-        narrator="Supertonic 3 · M5 (D)",
         atempo=1,
         pitch_shift=0,
         black_intervals_100ms=0,
         silent_intervals_400ms=0,
     )
+    q.setdefault("narrator", "Supertonic 3 · M5 (D)")
     return q, probe
 
 
@@ -136,11 +136,15 @@ def deliver(ep, work, media, tl, stats, art, out):
             require(ok and frame[0:1050].std() >= 5, "première image vide")
         finally:
             video.release()
-    q["speed"] = ep.speed
+    q["speed"] = None if q.get("voice_provider") == "gemini" else ep.speed
     records = [r for _, r in media]
+    voice_credit = "Voix D · Supertone Supertonic 3 M5 · https://huggingface.co/Supertone/supertonic-3/blob/main/LICENSE"
+    if q.get("voice_provider") == "gemini":
+        from .cloud_narration import CREDIT
+        voice_credit = CREDIT
     lines = [
         ep.title,
-        "Voix D · Supertone Supertonic 3 M5 · https://huggingface.co/Supertone/supertonic-3/blob/main/LICENSE",
+        voice_credit,
         "Musique originale · Les Marges de l’Histoire",
         "",
         "Sources documentaires",

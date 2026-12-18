@@ -2,6 +2,7 @@
 
 from functools import partial
 import logging
+import os
 import numpy as np
 from PIL import Image, ImageOps
 
@@ -61,6 +62,40 @@ def synchronize(ep, takes, work):
         clip = np.pad(audio, (0, round(RATE * pause)))
         track.append(clip)
         pos += len(clip)
+    return finish_timeline(ep, np.concatenate(track), anchors, words, missing, opening, work)
+
+
+def synchronize_continuous(ep, audio, starts, work):
+    """Use one real take; paragraph markers only map text, never splice audio."""
+    require(len(starts) == sum(len(p.text.split()) for p in ep.paragraphs)
+            and np.isfinite(audio).all() and np.std(audio) > 0.002, "narration Charon invalide")
+    opening = {}
+    if ep.editorial:
+        active = np.flatnonzero(np.abs(audio) > 0.005)
+        require(len(active) > 0, "accroche muette")
+        trim = max(0, int(active[0]) - round(RATE * 0.003))
+        audio = audio[trim:]
+        starts = [None if t is None else max(0, t - trim) for t in starts]
+        opening["voice_onset_ms"] = round((int(active[0]) - trim) * 1000 / RATE, 2)
+    known = [t for t in starts if t is not None]
+    require(known and known[0] == 0 and known[-1] < len(audio)
+            and all(a < b for a,b in zip(known, known[1:], strict=False)),
+            "repères Charon non croissants")
+    anchors, words, missing = {}, [], []
+    offset = 0
+    for i, para in enumerate(ep.paragraphs):
+        for j, word in para.tokens().items():
+            anchors[i,j] = len(words)
+            t = starts[offset+j]
+            if t is None:
+                missing.append((i,j))
+            words.append((word,t))
+        offset += len(para.text.split())
+    return finish_timeline(ep, audio, anchors, words, missing, opening, work)
+
+
+def finish_timeline(ep, pcm, anchors, words, missing, opening, work):
+    pos = len(pcm)
     total = round(pos / STEP)
     duration = total / FPS
     count = word_count(narration(ep))
@@ -108,7 +143,6 @@ def synchronize(ep, takes, work):
         [w for t in tl for w in t["words"]] == [w for w, _ in words],
         "texte absent ou répété",
     )
-    pcm = np.concatenate(track)
     write_wave(
         work / "voice.wav", np.pad(pcm, (0, max(0, total * STEP - pos)))[: total * STEP]
     )
@@ -174,8 +208,17 @@ def prepare(ep, work):
 
 
 def film(ep, work, media):
-    takes = produce(narration(ep), work, natural=True)
-    edit, tl, stats = synchronize(ep, takes, work)
+    provider = os.environ.get("FACTORY_VOICE_PROVIDER", "supertonic")
+    if provider == "gemini":
+        from .cloud_narration import NARRATOR, produce as cloud_produce
+        audio, starts = cloud_produce(narration(ep), work)
+        edit, tl, stats = synchronize_continuous(ep, audio, starts, work)
+        stats.update(narrator=NARRATOR, voice_provider="gemini", speech_mode="continuous", api_calls=1)
+    elif provider == "supertonic":
+        takes = produce(narration(ep), work, natural=True)
+        edit, tl, stats = synchronize(ep, takes, work)
+    else:
+        raise ValueError("FACTORY_VOICE_PROVIDER inconnu")
     logging.info("Synchronisation %s", stats)
     for (_, item), shot in zip(media, tl, strict=True):
         if item["media"] == "video":

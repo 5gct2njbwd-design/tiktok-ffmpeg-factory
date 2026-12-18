@@ -20,6 +20,11 @@ GEMINI_MODEL = "gemini-3.8-flash-tts"
 ELEVEN_MODELS = ("eleven_v4", "eleven_flash_v2_5")
 
 
+class NoRedirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        raise urllib.error.HTTPError(req.full_url, code, "Redirection API interdite", headers, fp)
+
+
 def request(url, headers, payload):
     req = urllib.request.Request(
         url, data=json.dumps(payload, ensure_ascii=False).encode(), headers={
@@ -27,7 +32,7 @@ def request(url, headers, payload):
         }, method="POST"
     )
     try:
-        with urllib.request.urlopen(req, timeout=180) as resp:
+        with urllib.request.build_opener(NoRedirect()).open(req, timeout=180) as resp:
             # Do not log request headers, response body or key.
             data = resp.read(32_000_001)
     except urllib.error.HTTPError as e:
