@@ -74,6 +74,10 @@ class Cinematic(unittest.TestCase):
             soundtrack(tl,work/"music.wav",scenes=scene)
             with wave.open(str(work/"music.wav"),"rb") as wav:
                 self.assertEqual(wav.getnframes(),120*STEP)
+                pcm=np.frombuffer(wav.readframes(wav.getnframes()),"<i2").astype(float)/32768
+                # During the intentionally ducked final shot the score stays
+                # quiet, but does not collapse into silence.
+                self.assertGreater(np.std(pcm[75*STEP:105*STEP]),.01)
             subprocess.run(["ffmpeg","-v","error","-y","-i",str(work/"music.wav"),"-ar","48000",str(work/"mix.wav")],check=True)
             sources=[(p,dict(kind="illustration",media="image",provider="Reconstitution IA",credit="Test",query="V4")) for p in paths]
             render(dict(scenes=scene,cinematic=True),tl,sources,work)

@@ -127,7 +127,13 @@ def soundtrack(tl, path, *, scenes, lift_at=None):
         t=np.arange(size)/RATE
         edge=np.minimum(1,t/.18)*np.clip((size/RATE-t)/.22,0,1)
         if kind=="silence":
-            bed[start:end]*=1-.96*edge
+            # A dramatic pause ducks the score, not the room itself. Keep a
+            # quiet original room tone so narration gaps never become dead air.
+            bed[start:end]*=1-.60*edge
+            rng=np.random.default_rng(i+402)
+            room=np.convolve(rng.normal(size=size),np.ones(20)/20,"same")
+            room*=.045/max(float(room.std()),1e-6)
+            bed[start:end]+=room*edge
             continue
         rng=np.random.default_rng(i+402)
         noise=np.convolve(rng.normal(size=size),np.ones(70)/70,"same")

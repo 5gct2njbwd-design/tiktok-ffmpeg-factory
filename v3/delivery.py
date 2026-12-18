@@ -108,10 +108,9 @@ def verify(path, tl, sheet, stats):
         text=True,
         timeout=240,
     )
-    require(
-        "black_start:" not in result.stderr and "silence_start:" not in result.stderr,
-        "noir ou silence",
-    )
+    defects = [line.strip() for line in result.stderr.splitlines()
+               if "black_start:" in line or "silence_start:" in line]
+    require(not defects, "noir ou silence : " + " | ".join(defects)[:800])
     require(
         q["max_anchor_delta_ms"] <= round(500 / FPS, 1),
         "décalage supérieur à une demi-image",
