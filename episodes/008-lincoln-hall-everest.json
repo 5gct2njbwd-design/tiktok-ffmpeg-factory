@@ -1,0 +1,411 @@
+{
+  "version": 4,
+  "format": "short",
+  "id": "008-lincoln-hall-everest",
+  "date": "2026-12-19",
+  "title": "Lincoln Hall : annoncé mort sur l’Everest, retrouvé vivant",
+  "description": "En 2006, sa famille apprend qu’il est mort sur l’Everest. Le lendemain, des alpinistes retrouvent Lincoln Hall vivant. Une histoire de survie et de solidarité. #HistoireVraie #Everest #LincolnHall #Survie #LesMargesDeLHistoire\nReconstitutions et voix IA. Sources : ABC News, The Guardian.",
+  "cover_title": "LAISSÉ POUR",
+  "cover_impact": "MORT",
+  "cover_footer": "EVEREST — 2006",
+  "cover_shot": 0,
+  "facts": [
+    {
+      "claim": "Le 25 mai 2006, Lincoln Hall souffre d’un œdème cérébral d’altitude après avoir atteint le sommet de l’Everest. Ses guides tentent de le sauver avant de devoir redescendre. Son épouse est informée qu’il est présumé mort.",
+      "url": "https://www.theguardian.com/world/2012/apr/01/lincoln-hall",
+      "verified": true
+    },
+    {
+      "claim": "Hall survit seul à une nuit à environ 8600 mètres. Le 26 mai, une équipe le découvre assis, vivant et désorienté. Il leur parle ; la phrase du récit est traduite de l’anglais.",
+      "url": "https://www.abc.net.au/news/2016-03-15/lincoln-hall-mount-everest-climbing-boots-at-national-museum/7245172",
+      "verified": true
+    },
+    {
+      "claim": "L’équipe dirigée par Dan Mazur abandonne son objectif de sommet pour aider Hall ; une opération de secours est lancée.",
+      "url": "https://www.theguardian.com/world/2006/may/29/topstories3.mainsection",
+      "verified": true
+    },
+    {
+      "claim": "Les guides qui avaient tenté de le sauver étaient eux-mêmes en danger. L’équipe de secours réussit à le faire redescendre.",
+      "url": "https://www.abc.net.au/am/archive/articles/2006/05/29/s1649880.htm",
+      "verified": true
+    },
+    {
+      "claim": "Il est au camp de base le 29 mai et rentre en Australie au début du mois de juin.",
+      "url": "https://www.abc.net.au/news/2006-06-07/hall-home-after-mt-everest-escape/1771670",
+      "verified": true
+    }
+  ],
+  "editorial": {
+    "topic": "Survie en montagne",
+    "structure": "Mort annoncée, retour en arrière, découverte et sauvetage",
+    "hook": "Visage épuisé en gros plan et annonce de la mort présumée dès la première phrase.",
+    "experiment": "Format V4 court identique au précédent ; retour à la survie à enjeu humain, accroche paradoxale immédiate, boucle narrative et visuelle avec le portrait initial.",
+    "beats": [
+      2,
+      4,
+      6,
+      8,
+      10
+    ]
+  },
+  "music_lift": 8,
+  "paragraphs": [
+    {
+      "text": "On annonce sa mort à sa femme. Le lendemain, il parle à des alpinistes sur l’Everest. En mai deux mille six, Lincoln Hall atteint le sommet. Mais à la descente, le mal des montagnes le désoriente.",
+      "display": [
+        {
+          "start": 18,
+          "count": 3,
+          "word": "2006,"
+        }
+      ]
+    },
+    {
+      "text": "Ses guides tentent de le sauver pendant des heures. Épuisés, ils le croient mort et doivent redescendre. Hall passe la nuit seul, à plus de huit mille mètres. Au matin, un groupe d’alpinistes découvre une silhouette assise.",
+      "display": [
+        {
+          "start": 25,
+          "count": 2,
+          "word": "8 000"
+        }
+      ]
+    },
+    {
+      "text": "Il leur dit : vous devez être surpris de me voir. Ils renoncent au sommet pour lui porter secours. Les renforts arrivent et le ramènent progressivement vers le camp. En juin, celui qu’on croyait mort rentre en Australie. Et pourtant, quelques jours plus tôt…",
+      "display": []
+    }
+  ],
+  "assets": {
+    "p0": {
+      "file": "illustrations/26d4620caeb6f796bef3329aefa08f4ec1e2a13b9dafbb47d4c95c2ab69eaebb.png",
+      "sha256": "26d4620caeb6f796bef3329aefa08f4ec1e2a13b9dafbb47d4c95c2ab69eaebb",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p1": {
+      "file": "illustrations/e6ea0203fbf815d2f054e3dbb159600d1c4212fac545427b3fbf1d818642752d.png",
+      "sha256": "e6ea0203fbf815d2f054e3dbb159600d1c4212fac545427b3fbf1d818642752d",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p2": {
+      "file": "illustrations/4ec9956d4602dee6aceee099cdd9a623ae5c7357914844182d2154e20c9b9a25.png",
+      "sha256": "4ec9956d4602dee6aceee099cdd9a623ae5c7357914844182d2154e20c9b9a25",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p3": {
+      "file": "illustrations/f89b833abcf4b98a649bdfcccf3e585d77b3901e53c27a305baa44ef2e1847fc.png",
+      "sha256": "f89b833abcf4b98a649bdfcccf3e585d77b3901e53c27a305baa44ef2e1847fc",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p4": {
+      "file": "illustrations/875c9251943e47218db257b312f9c02211a95a3c86d7aff114ac9b155c7e74a7.png",
+      "sha256": "875c9251943e47218db257b312f9c02211a95a3c86d7aff114ac9b155c7e74a7",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p5": {
+      "file": "illustrations/67319db93d272918f88b3eaa5dce570c5e9f66559ebbcb00606b58d9daae4edd.png",
+      "sha256": "67319db93d272918f88b3eaa5dce570c5e9f66559ebbcb00606b58d9daae4edd",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p6": {
+      "file": "illustrations/b64f6e16368397e079cfd1eccea679de843e2a130342c058f15fe4f7393516d4.png",
+      "sha256": "b64f6e16368397e079cfd1eccea679de843e2a130342c058f15fe4f7393516d4",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p7": {
+      "file": "illustrations/fb3d110a8d18e6d1773a90c568cd39551c7978806ea0ee3b2393cd01ee3a091d.png",
+      "sha256": "fb3d110a8d18e6d1773a90c568cd39551c7978806ea0ee3b2393cd01ee3a091d",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p8": {
+      "file": "illustrations/cecd9239e02d20f0b6e0d39ad4035dbb37e98634201e09d2984af64894684c04.png",
+      "sha256": "cecd9239e02d20f0b6e0d39ad4035dbb37e98634201e09d2984af64894684c04",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p9": {
+      "file": "illustrations/10c0873570eee7b19372e6b31af3aa8ffe1e640549262b69dd6f76453b01e3d7.png",
+      "sha256": "10c0873570eee7b19372e6b31af3aa8ffe1e640549262b69dd6f76453b01e3d7",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p10": {
+      "file": "illustrations/8612728ee3c7014ebaa38a2805a898fe0d3c59cd774ae65a073eb576e8cf281b.png",
+      "sha256": "8612728ee3c7014ebaa38a2805a898fe0d3c59cd774ae65a073eb576e8cf281b",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p11": {
+      "file": "illustrations/efba1c421f5d1ce38d8943e72cd5e12c834ab18ee3f042d19a6fb1a044b0b6a9.png",
+      "sha256": "efba1c421f5d1ce38d8943e72cd5e12c834ab18ee3f042d19a6fb1a044b0b6a9",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    }
+  },
+  "shots": [
+    {
+      "start": [
+        0,
+        0
+      ],
+      "asset": "p0",
+      "accent": "mort",
+      "direction": {
+        "camera": "push",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.55,
+        "reason": "Commencer au plus près du visage, enjeu immédiat."
+      }
+    },
+    {
+      "start": [
+        0,
+        7
+      ],
+      "asset": "p1",
+      "accent": "Everest",
+      "direction": {
+        "camera": "pull",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.48,
+        "reason": "Révéler l’isolement sur la montagne."
+      }
+    },
+    {
+      "start": [
+        0,
+        16
+      ],
+      "asset": "p2",
+      "accent": "2006",
+      "direction": {
+        "camera": "rise",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.35,
+        "reason": "Situer le sommet et le succès initial."
+      }
+    },
+    {
+      "start": [
+        0,
+        26
+      ],
+      "asset": "p3",
+      "accent": "montagnes",
+      "direction": {
+        "camera": "pan_right",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.42,
+        "reason": "Suivre la descente et la désorientation."
+      }
+    },
+    {
+      "start": [
+        1,
+        0
+      ],
+      "asset": "p4",
+      "accent": "sauver",
+      "direction": {
+        "camera": "push",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.39,
+        "reason": "Montrer les efforts des guides."
+      }
+    },
+    {
+      "start": [
+        1,
+        9
+      ],
+      "asset": "p5",
+      "accent": "redescendre",
+      "direction": {
+        "camera": "pull",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.36,
+        "reason": "Marquer leur départ sans jugement."
+      }
+    },
+    {
+      "start": [
+        1,
+        17
+      ],
+      "asset": "p6",
+      "accent": "mètres",
+      "direction": {
+        "camera": "drift",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.3,
+        "reason": "Installer la solitude nocturne."
+      }
+    },
+    {
+      "start": [
+        1,
+        28
+      ],
+      "asset": "p7",
+      "accent": "silhouette",
+      "direction": {
+        "camera": "push",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.42,
+        "reason": "Faire surgir la silhouette à l’horizon."
+      }
+    },
+    {
+      "start": [
+        2,
+        0
+      ],
+      "asset": "p8",
+      "accent": "surpris",
+      "direction": {
+        "camera": "push",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.45,
+        "reason": "Donner le poids émotionnel à ses mots."
+      }
+    },
+    {
+      "start": [
+        2,
+        11
+      ],
+      "asset": "p9",
+      "accent": "secours",
+      "direction": {
+        "camera": "pan_left",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.35,
+        "reason": "Montrer la décision des secouristes."
+      }
+    },
+    {
+      "start": [
+        2,
+        19
+      ],
+      "asset": "p10",
+      "accent": "camp",
+      "direction": {
+        "camera": "pull",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.35,
+        "reason": "Révéler l’effort collectif du retour."
+      }
+    },
+    {
+      "start": [
+        2,
+        29
+      ],
+      "asset": "p11",
+      "accent": "Australie",
+      "direction": {
+        "camera": "drift",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.32,
+        "reason": "Dénouement humain et retour au pays."
+      }
+    },
+    {
+      "start": [
+        2,
+        38
+      ],
+      "asset": "p0",
+      "accent": "pourtant",
+      "direction": {
+        "camera": "pull",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.55,
+        "reason": "Boucle visuelle : reprendre le portrait du premier plan, fin de zoom exactement au cadrage initial."
+      }
+    }
+  ]
+}
