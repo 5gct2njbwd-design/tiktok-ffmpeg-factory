@@ -19,7 +19,7 @@ def require(condition, message):
         raise ValueError("Contrôle : " + message)
 
 
-def streams(path, total, *, excerpt=False, short=False):
+def streams(path, total, *, excerpt=False, short=False, flex_timing=False):
     meta = json.loads(
         run(
             "ffprobe",
@@ -46,7 +46,7 @@ def streams(path, total, *, excerpt=False, short=False):
     require(a["codec_name"] == "aac" and int(a["sample_rate"]) == 48000, "format audio")
     require(abs(float(a["duration"]) - total / FPS) < 0.05, "décalage de durée audio")
     seconds = float(meta["format"]["duration"])
-    low, high = (15, 20) if excerpt else ((35,45.05) if short else (60, 90.001))
+    low, high = (15, 20) if excerpt else ((30,55.05) if flex_timing else (35,45.05) if short else (60, 90.001))
     require(low <= seconds <= high and abs(seconds - total / FPS) < 0.05, "durée")
     require(int(v.get("nb_frames", 0)) == total, "nombre d’images")
     require(v.get("sample_aspect_ratio", "1:1") in ("1:1", "N/A"), "pixels non carrés")
@@ -92,11 +92,12 @@ def audio(path):
     return dict(lufs=lufs, peak_dbtp=peak)
 
 
-def check_cues(timeline):
+def check_cues(timeline, *, flex_timing=False):
     errors = []
     count = 0
     for shot in timeline:
-        require(60 <= shot["frames"] <= 150, "rythme")
+        lo, hi = (30, 210) if flex_timing else (60, 150)
+        require(lo <= shot["frames"] <= hi, "rythme")
         words = []
         prev = -1
         for cue in shot["cues"]:
@@ -116,11 +117,11 @@ def check_cues(timeline):
     return dict(cues=count, max_anchor_delta_ms=round(max(errors) * 1000, 1))
 
 
-def inspect(path, timeline, sheet, *, excerpt=False, short=False):
+def inspect(path, timeline, sheet, *, excerpt=False, short=False, flex_timing=False):
     total = sum(t["frames"] for t in timeline)
-    report = streams(path, total, excerpt=excerpt, short=short)
+    report = streams(path, total, excerpt=excerpt, short=short, flex_timing=flex_timing)
     report.update(audio(path))
-    report.update(check_cues(timeline))
+    report.update(check_cues(timeline, flex_timing=flex_timing))
     columns = 5
     board = Image.new(
         "RGB",

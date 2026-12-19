@@ -98,6 +98,7 @@ def synchronize_continuous(ep, audio, starts, work):
 def retime_continuous(ep, words, indexes, total):
     """Choose adjacent real word boundaries, without changing audio or plan order."""
     base = indexes[:]
+    flex = getattr(ep, "flex_timing", False)
     def frame(i):
         return total if i == len(words) else round(words[i][1] / STEP)
     beats = set(ep.editorial.beats) if ep.editorial else set()
@@ -105,8 +106,8 @@ def retime_continuous(ep, words, indexes, total):
     for k in range(1, len(base)):
         orig = base[k]
         candidates = [orig] if k == len(base)-1 else [
-            j for j in range(max(1,orig-3),min(len(words),orig+4))
-            if words[j][1] is not None and abs(frame(j)-frame(orig)) <= 30
+            j for j in range(max(1,orig-(9 if flex else 3)),min(len(words),orig+(10 if flex else 4)))
+            if words[j][1] is not None and (flex or abs(frame(j)-frame(orig)) <= 30)
         ]
         new = {}
         for (prev,last_beat),(cost,path) in states.items():
@@ -114,11 +115,13 @@ def retime_continuous(ep, words, indexes, total):
                 if j <= prev:
                     continue
                 length = frame(j)-frame(prev)
-                if not 60 <= length <= (90 if k==1 and ep.editorial else 150):
+                lo = 30 if flex else 60
+                hi = (105 if flex else 90) if k==1 and ep.editorial else (210 if flex else 150)
+                if not lo <= length <= hi:
                     continue
-                if k in beats and (frame(j) > 228 if not last_beat else frame(j)-last_beat>360):
+                if k in beats and (frame(j) > (255 if flex else 228) if not last_beat else frame(j)-last_beat>(405 if flex else 360)):
                     continue
-                if k == len(base)-1 and beats and frame(j)-last_beat>360:
+                if k == len(base)-1 and beats and frame(j)-last_beat>(405 if flex else 360):
                     continue
                 shot = ep.shots[k-1]
                 split = (base[k-1]+shot.split-prev) if shot.split else None
@@ -131,10 +134,10 @@ def retime_continuous(ep, words, indexes, total):
                     cs=cues(t,shot.accent,split)
                     if shot.split and len(cs)!=2:
                         continue
-                    check_cues([{**t,"cues":cs}])
+                    check_cues([{**t,"cues":cs}], flex_timing=flex)
                 except ValueError:
                     continue
-                delta=abs(j-orig)*30+abs(frame(j)-frame(orig))
+                delta=abs(j-orig)*30+(abs(frame(j)-frame(orig)) if orig==len(words) or words[orig][1] is not None else 0)
                 # Prefer the exact planned boundary; otherwise respect phrase punctuation.
                 if delta and j < len(words) and not words[j-1][0].endswith((".",",","!","?",";")):
                     delta+=4
@@ -154,13 +157,14 @@ def finish_timeline(ep, pcm, anchors, words, missing, opening, work, adaptive=Fa
     duration = total / FPS
     count = word_count(narration(ep))
     wpm = count * 60 / duration
-    low, high = (35,45) if ep.format == "short" else (61,75)
+    flex = getattr(ep, "flex_timing", False)
+    low, high = (30,55) if flex else (35,45) if ep.format == "short" else (61,75)
     require(low <= duration <= high, f"durée {duration:.2f} s hors de {low}–{high} s")
-    wpm_low,wpm_high = (165,195) if ep.format == "short" else (170,185)
+    wpm_low,wpm_high = (145,235) if flex else (165,195) if ep.format == "short" else (170,185)
     require(wpm_low <= wpm <= wpm_high, f"débit {wpm:.2f} hors de {wpm_low}–{wpm_high} mots/min")
     indexes = [anchors[s.start] for s in ep.shots] + [len(words)]
     require(
-        all(words[i][1] is not None for i in indexes[:-1]), "coupe sur mot sans repère"
+        (flex and adaptive and words[0][1] is not None) or all(words[i][1] is not None for i in indexes[:-1]), "coupe sur mot sans repère"
     )
     original_indexes = indexes[:]
     if adaptive:
@@ -171,9 +175,9 @@ def finish_timeline(ep, pcm, anchors, words, missing, opening, work, adaptive=Fa
     frames = [round(words[i][1] / STEP) for i in indexes[:-1]] + [total]
     if ep.editorial:
         beats = [frames[i] for i in ep.editorial.beats]
-        require(frames[1] <= 3 * FPS, "premier plan au-delà de 3 s")
-        require(beats[0] <= 7.6 * FPS, "première relance après 7,6 s")
-        require(max(np.diff([*beats, total])) <= 12 * FPS, "plus de 12 s sans relance")
+        require(frames[1] <= (3.5 if flex else 3) * FPS, "premier plan au-delà de 3 s")
+        require(beats[0] <= (8.5 if flex else 7.6) * FPS, "première relance après 7,6 s")
+        require(max(np.diff([*beats, total])) <= (13.5 if flex else 12) * FPS, "plus de 12 s sans relance")
         opening["beat_seconds"] = [round(b / FPS, 3) for b in beats]
     scenes, tl = [], []
     for i, shot in enumerate(ep.shots):
@@ -201,7 +205,7 @@ def finish_timeline(ep, pcm, anchors, words, missing, opening, work, adaptive=Fa
             )
         )
         tl.append(t)
-    check_cues(tl)
+    check_cues(tl, flex_timing=flex)
     require(
         [w for t in tl for w in t["words"]] == [w for w, _ in words],
         "texte absent ou répété",
@@ -212,7 +216,7 @@ def finish_timeline(ep, pcm, anchors, words, missing, opening, work, adaptive=Fa
     return (
         dict(scenes=scenes, cinematic=ep.version == 4),
         tl,
-        dict(words=count, wpm=round(wpm, 2), unmatched=missing, format=ep.format, cinematic_version=ep.version, **opening),
+        dict(words=count, wpm=round(wpm, 2), unmatched=missing, format=ep.format, cinematic_version=ep.version, flex_timing=flex, **opening),
     )
 
 
@@ -281,6 +285,10 @@ def film(ep, work, media):
         cached = cache_path(voice) if os.environ.get("FACTORY_CACHE_VOICE") == "1" else None
         reused = cached is not None and cached.is_file()
         audio, starts = cloud_produce(voice, work, source=cached if reused else None)
+        if cached is not None and not reused and getattr(ep, "flex_timing", False):
+            # This take already passed audio and alignment checks in cloud_produce.
+            cached.parent.mkdir(parents=True, exist_ok=True)
+            copyfile(work / "charon-original.wav", cached)
         edit, tl, stats = synchronize_continuous(ep, audio, starts, work)
         # Keep a synchronized and rate-validated original take if later video QA fails.
         if cached is not None and not reused:

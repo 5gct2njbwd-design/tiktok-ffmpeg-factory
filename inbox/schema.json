@@ -754,6 +754,11 @@
           "minItems": 1,
           "title": "Shots",
           "type": "array"
+        },
+        "flex_timing": {
+          "type": "boolean",
+          "default": false,
+          "title": "Flex Timing"
         }
       },
       "required": [

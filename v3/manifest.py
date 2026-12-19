@@ -218,6 +218,7 @@ class Episode(Model):
     editorial: Editorial | None = None
     version: Literal[3, 4]
     format: Literal["long", "short"] = "long"
+    flex_timing: bool = False
     id: str = Field(pattern=r"^[a-z0-9][a-z0-9_-]{0,63}$")
     date: date
     title: Text
@@ -237,6 +238,7 @@ class Episode(Model):
     @model_validator(mode="after")
     def validate_edit(self):
         require(all(f.verified for f in self.facts), "fait non validé")
+        require(not self.flex_timing or (self.version == 4 and self.format == "short"), "souplesse réservée aux courts V4")
         if self.version == 3:
             require(self.format == "long" and all(s.direction is None for s in self.shots),
                     "options cinématiques réservées à V4")
