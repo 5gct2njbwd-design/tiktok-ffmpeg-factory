@@ -1,0 +1,406 @@
+{
+  "version": 4,
+  "format": "short",
+  "id": "007-sandy-island-ile-fantome",
+  "date": "2026-12-19",
+  "title": "Sandy Island : l’île fantôme de Google Earth",
+  "description": "En 2012, une expédition scientifique découvre que Sandy Island, une île figurant sur certaines cartes du Pacifique, n’existe pas. Comment cette erreur a-t-elle traversé plus d’un siècle ? #HistoireVraie #SandyIsland #GoogleEarth #Mystere #LesMargesDeLHistoire\nReconstitutions et voix IA. Sources : Seton et al. (2013), GEBCO, ABC.",
+  "cover_title": "L’ÎLE",
+  "cover_impact": "FANTÔME",
+  "cover_footer": "PACIFIQUE — 2012",
+  "cover_shot": 0,
+  "facts": [
+    {
+      "claim": "L’expédition australienne Southern Surveyor a établi en octobre 2012 que Sandy Island, une île présumée de 25 km de long, n’existait pas en mer de Corail.",
+      "url": "https://earthbyte.org/Resources/Pdf/Seton_etal_SandyIsland_EOS2013.pdf",
+      "verified": true
+    },
+    {
+      "claim": "Les cartes bathymétriques de l’Australian Hydrographic Service indiquaient des profondeurs de 1488 à 2353 mètres à l’emplacement supposé.",
+      "url": "https://earthbyte.org/Resources/Pdf/Seton_etal_SandyIsland_EOS2013.pdf",
+      "verified": true
+    },
+    {
+      "claim": "Le baleinier Velocity a signalé le phénomène en 1876. Des radeaux de pierre ponce volcanique sont une hypothèse non démontrée.",
+      "url": "https://earthbyte.org/Resources/Pdf/Seton_etal_SandyIsland_EOS2013.pdf",
+      "verified": true
+    },
+    {
+      "claim": "L’erreur s’est propagée via les bases de données cartographiques numériques, dont Google Earth ; la forme et le nom ont été retirés.",
+      "url": "https://www.gebco.net/news/disappearance-sandy-island",
+      "verified": true
+    },
+    {
+      "claim": "Le signalement public de l’expédition australienne est confirmé par ABC News.",
+      "url": "https://www.abc.net.au/news/2012-11-22/australian-scientists-un-discover-pacific-island/4387012",
+      "verified": true
+    }
+  ],
+  "editorial": {
+    "topic": "Mystère cartographique",
+    "structure": "Paradoxe immédiat, enquête, révélation historique",
+    "hook": "Une île apparaît sur une carte numérique alors qu’elle n’existe pas.",
+    "experiment": "Format V4 court ; premier plan symbolique avec mouvement dès le début.",
+    "beats": [
+      2,
+      4,
+      6,
+      8,
+      10
+    ]
+  },
+  "music_lift": 8,
+  "paragraphs": [
+    {
+      "text": "Cette île apparaissait sur Google Earth. Vingt-cinq kilomètres de long. Pourtant, elle n’existait pas. En octobre deux mille douze, des chercheurs australiens naviguent en mer de Corail, entre l’Australie et la Nouvelle-Calédonie.",
+      "display": [
+        {
+          "start": 6,
+          "count": 1,
+          "word": "25"
+        },
+        {
+          "start": 16,
+          "count": 3,
+          "word": "2012,"
+        }
+      ]
+    },
+    {
+      "text": "Leurs cartes se contredisent : certaines montrent une île, mais à l’horizon, uniquement de l’eau. Les relevés du fond marin confirment leur doute. Sous cette île supposée, plus de mille quatre cents mètres d’eau.",
+      "display": [
+        {
+          "start": 29,
+          "count": 3,
+          "word": "1 400"
+        }
+      ]
+    },
+    {
+      "text": "L’origine de l’erreur remonte à mille huit cent soixante-seize. Un baleinier avait signalé une terre à cet endroit. Peut-être avait-il aperçu des pierres volcaniques flottantes. L’erreur s’est propagée jusqu’aux cartes numériques. Google Earth a enfin retiré l’île.",
+      "display": [
+        {
+          "start": 5,
+          "count": 4,
+          "word": "1876."
+        }
+      ]
+    }
+  ],
+  "assets": {
+    "p0": {
+      "file": "illustrations/af60575b819a8eb7644064a16e36c2ddeae1f49d3065aa667e2530facc2d6510.png",
+      "sha256": "af60575b819a8eb7644064a16e36c2ddeae1f49d3065aa667e2530facc2d6510",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p1": {
+      "file": "illustrations/fd07303b78de9d14ec47ae3415524b2b4f558942889cfb8576a9bc5b09a6aac7.png",
+      "sha256": "fd07303b78de9d14ec47ae3415524b2b4f558942889cfb8576a9bc5b09a6aac7",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p2": {
+      "file": "illustrations/cfd5c8ea25627334f4ce5be9a188a357025649c8c3819efb44883d30435fee64.png",
+      "sha256": "cfd5c8ea25627334f4ce5be9a188a357025649c8c3819efb44883d30435fee64",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p3": {
+      "file": "illustrations/18e31ea68d61a4f49b9cfaafa1cfe111640cd6ba3b70e9f163169258085de105.png",
+      "sha256": "18e31ea68d61a4f49b9cfaafa1cfe111640cd6ba3b70e9f163169258085de105",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p4": {
+      "file": "illustrations/41557095bd77496541f7e0c9d077215fa211252201faf4cc4853b884d348fbce.png",
+      "sha256": "41557095bd77496541f7e0c9d077215fa211252201faf4cc4853b884d348fbce",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p5": {
+      "file": "illustrations/7b6c97d4c2df3faebe774bd16b4f8a8debdd8648435eb60697e57960b5e57eea.png",
+      "sha256": "7b6c97d4c2df3faebe774bd16b4f8a8debdd8648435eb60697e57960b5e57eea",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p6": {
+      "file": "illustrations/dcd870a56eba9af596fea66e1d70d67cdc8ef3b77ddc1b4cef2702f8b7f6db70.png",
+      "sha256": "dcd870a56eba9af596fea66e1d70d67cdc8ef3b77ddc1b4cef2702f8b7f6db70",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p7": {
+      "file": "illustrations/d593ec2e9281c94677fe01f871644cdb95e0ef1274f1a6abd53116160c0358ed.png",
+      "sha256": "d593ec2e9281c94677fe01f871644cdb95e0ef1274f1a6abd53116160c0358ed",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p8": {
+      "file": "illustrations/5e4ed74ff0931cce0107bd49e1fe3b114040bc114960d8b7ead8b995934a91a3.png",
+      "sha256": "5e4ed74ff0931cce0107bd49e1fe3b114040bc114960d8b7ead8b995934a91a3",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p9": {
+      "file": "illustrations/a0770f3988ac2d0ccb071eb468b5008a4a7f0c430bbab8a4c6708ef8f94545d1.png",
+      "sha256": "a0770f3988ac2d0ccb071eb468b5008a4a7f0c430bbab8a4c6708ef8f94545d1",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p10": {
+      "file": "illustrations/2a7402bc72c780c2a5afbd131bbce2d69796c1ddb44c7305b045c00f782d88d5.png",
+      "sha256": "2a7402bc72c780c2a5afbd131bbce2d69796c1ddb44c7305b045c00f782d88d5",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p11": {
+      "file": "illustrations/5c4760fcb07531cd23e0c2cbef723705e67a4200d122ec053896c5b9535c0b79.png",
+      "sha256": "5c4760fcb07531cd23e0c2cbef723705e67a4200d122ec053896c5b9535c0b79",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    }
+  },
+  "shots": [
+    {
+      "start": [
+        0,
+        0
+      ],
+      "asset": "p0",
+      "accent": "île",
+      "direction": {
+        "camera": "push",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.6,
+        "reason": "Faire apparaître immédiatement le mystère cartographique."
+      }
+    },
+    {
+      "start": [
+        0,
+        6
+      ],
+      "asset": "p1",
+      "accent": "kilomètres",
+      "direction": {
+        "camera": "push",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.48,
+        "reason": "Isoler la forme de l’île supposée."
+      }
+    },
+    {
+      "start": [
+        0,
+        14
+      ],
+      "asset": "p2",
+      "accent": "2012",
+      "direction": {
+        "camera": "pull",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.45,
+        "reason": "Introduire l’expédition de recherche."
+      }
+    },
+    {
+      "start": [
+        0,
+        22
+      ],
+      "asset": "p3",
+      "accent": "Corail",
+      "direction": {
+        "camera": "pan_right",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.4,
+        "reason": "Suivre les chercheurs autour de la carte."
+      }
+    },
+    {
+      "start": [
+        1,
+        0
+      ],
+      "asset": "p4",
+      "accent": "cartes",
+      "direction": {
+        "camera": "push",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.45,
+        "reason": "Isoler le doute humain."
+      }
+    },
+    {
+      "start": [
+        1,
+        9
+      ],
+      "asset": "p5",
+      "accent": "eau",
+      "direction": {
+        "camera": "pull",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.4,
+        "reason": "Découvrir l’horizon parfaitement vide."
+      }
+    },
+    {
+      "start": [
+        1,
+        15
+      ],
+      "asset": "p6",
+      "accent": "fond",
+      "direction": {
+        "camera": "pan_left",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.35,
+        "reason": "Souligner l’examen des relevés."
+      }
+    },
+    {
+      "start": [
+        1,
+        23
+      ],
+      "asset": "p7",
+      "accent": "mètres",
+      "direction": {
+        "camera": "pull",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.4,
+        "reason": "Révéler la profondeur inattendue."
+      }
+    },
+    {
+      "start": [
+        2,
+        0
+      ],
+      "asset": "p8",
+      "accent": "1876",
+      "direction": {
+        "camera": "drift",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.35,
+        "reason": "Marquer le saut vers le XIXe siècle."
+      }
+    },
+    {
+      "start": [
+        2,
+        9
+      ],
+      "asset": "p9",
+      "accent": "baleinier",
+      "direction": {
+        "camera": "push",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.4,
+        "reason": "Accompagner le signalement du baleinier."
+      }
+    },
+    {
+      "start": [
+        2,
+        18
+      ],
+      "asset": "p10",
+      "accent": "volcaniques",
+      "direction": {
+        "camera": "pan_right",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.4,
+        "reason": "Illustrer l’hypothèse des pierres flottantes."
+      }
+    },
+    {
+      "start": [
+        2,
+        25
+      ],
+      "asset": "p11",
+      "accent": "retiré",
+      "direction": {
+        "camera": "pull",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.35,
+        "reason": "Montrer la transmission de l’erreur au numérique."
+      }
+    }
+  ]
+}
