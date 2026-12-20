@@ -1,0 +1,390 @@
+{
+  "version": 4,
+  "format": "short",
+  "flex_timing": true,
+  "id": "010-bouchon-fantome",
+  "date": "2026-12-20",
+  "title": "Le bouchon qui tenait dans une remorque",
+  "description": "Tu fais confiance à ton GPS ou à tes yeux ? À Berlin, un artiste a fait apparaître un bouchon sur Google Maps avec 99 téléphones. #HistoireVraie #Berlin #GoogleMaps #Insolite #LesMargesDeLHistoire",
+  "cover_title": "99 TÉLÉPHONES",
+  "cover_impact": "ZÉRO VOITURE",
+  "cover_footer": "BERLIN — 2020",
+  "cover_shot": 0,
+  "facts": [
+    {
+      "claim": "Simon Weckert a transporté 99 téléphones géolocalisés à Berlin dans une remorque.",
+      "verified": true,
+      "url": "https://abcnews.com/International/artist-tricks-google-maps-recording-traffic-jam-99/story?id=68754956"
+    },
+    {
+      "claim": "La vidéo publiée en 2020 montre le passage au rouge. Selon l’artiste une voiture pouvait faire disparaître le bouchon.",
+      "verified": true,
+      "url": "https://www.tagesschau.de/faktenfinder/kunstaktion-google-maps-101.html"
+    }
+  ],
+  "editorial": {
+    "topic": "Art et cartographie numérique",
+    "structure": "Mystère, explication, limite et dilemme",
+    "hook": "Une remorque contient tout un bouchon.",
+    "experiment": "Retour au premier cadre après le dilemme du conducteur.",
+    "beats": [
+      2,
+      4,
+      6,
+      8,
+      10,
+      12
+    ]
+  },
+  "music_lift": 8,
+  "paragraphs": [
+    {
+      "text": "À Berlin, tout un bouchon tient dans cette petite remorque rouge. Regarde bien la rue. Elle est presque vide. Sur Google Maps, pourtant, elle passe du vert au rouge. Le secret de Simon Weckert ? Quatre-vingt-dix-neuf téléphones entassés dans la remorque.",
+      "display": [
+        {
+          "start": 35,
+          "count": 1,
+          "word": "99"
+        }
+      ]
+    },
+    {
+      "text": "Sur chaque appareil, la localisation est activée. Simon attrape la poignée et commence à marcher. Sur le pont, il avance tranquillement, tout seul. Mais pour Google Maps, des dizaines de téléphones avancent au pas, au même endroit."
+    },
+    {
+      "text": "Exactement comme dans une file de voitures coincées dans les bouchons. Et là, une seule voiture peut tout gâcher. Selon Simon, quand elle passe à vitesse normale, le bouchon disparaît. Maintenant, imagine que tu arrives devant cette rue vide. Ton GPS te propose un détour. Tu fais quoi, tu tournes ?"
+    }
+  ],
+  "assets": {
+    "p0": {
+      "file": "illustrations/268ed2c75c5c97419d43295c4f5deb0e212f6392d8def464d21b171e911118d9.png",
+      "sha256": "268ed2c75c5c97419d43295c4f5deb0e212f6392d8def464d21b171e911118d9",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p1": {
+      "file": "illustrations/4dc1891825aeb43ff758be50f59c9d3dae93c0affdf7fedc74f3a69394e723ce.png",
+      "sha256": "4dc1891825aeb43ff758be50f59c9d3dae93c0affdf7fedc74f3a69394e723ce",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p2": {
+      "file": "illustrations/ee0efe3031065fb1d3b890ccffdec8553ff8bff48cacd9e3e4a20cad91a4d5b8.png",
+      "sha256": "ee0efe3031065fb1d3b890ccffdec8553ff8bff48cacd9e3e4a20cad91a4d5b8",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p3": {
+      "file": "illustrations/25a01e027a40abc8c5573502214e3101eecf563137a7a36422b13f683db0b443.png",
+      "sha256": "25a01e027a40abc8c5573502214e3101eecf563137a7a36422b13f683db0b443",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p4": {
+      "file": "illustrations/7b5d4c01206878ce5da377515e881c536f317173ad24c45cc93e544e9c11704a.png",
+      "sha256": "7b5d4c01206878ce5da377515e881c536f317173ad24c45cc93e544e9c11704a",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p5": {
+      "file": "illustrations/36576c26e33901d0098e6c9647a03a8704c86ab1108b2ec92bd0ff35fe88fe15.png",
+      "sha256": "36576c26e33901d0098e6c9647a03a8704c86ab1108b2ec92bd0ff35fe88fe15",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p6": {
+      "file": "illustrations/f7b7657484ff46622d5291879e02fedde049bc3b271a46b21801791ebdf36f1d.png",
+      "sha256": "f7b7657484ff46622d5291879e02fedde049bc3b271a46b21801791ebdf36f1d",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p7": {
+      "file": "illustrations/3893a4b42ab868f2491d2059d9e337833ecd3d06e29e3d2ca855125072c991b4.png",
+      "sha256": "3893a4b42ab868f2491d2059d9e337833ecd3d06e29e3d2ca855125072c991b4",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p8": {
+      "file": "illustrations/ad3029c9c4a15b7678462c11fd81094e127404be863a4058e3c7951c5f02169d.png",
+      "sha256": "ad3029c9c4a15b7678462c11fd81094e127404be863a4058e3c7951c5f02169d",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p9": {
+      "file": "illustrations/70e40ee276fc64d5a380b3b15a2955cf77acbae10fd4a5fdb8467a190bb3ec06.png",
+      "sha256": "70e40ee276fc64d5a380b3b15a2955cf77acbae10fd4a5fdb8467a190bb3ec06",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p10": {
+      "file": "illustrations/3175a68e95724190d254ac0cba9bf637956d72cedbd86c00fe90e206bdb22813.png",
+      "sha256": "3175a68e95724190d254ac0cba9bf637956d72cedbd86c00fe90e206bdb22813",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p11": {
+      "file": "illustrations/eaf34e37b151889d9a75906d1c50ade595f3bc0edf3bbfd0c7007f3fc1f9afcd.png",
+      "sha256": "eaf34e37b151889d9a75906d1c50ade595f3bc0edf3bbfd0c7007f3fc1f9afcd",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    }
+  },
+  "shots": [
+    {
+      "start": [
+        0,
+        0
+      ],
+      "asset": "p0",
+      "accent": "remorque",
+      "direction": {
+        "camera": "push",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.45,
+        "reason": "Mouvement léger pour illustrer le récit."
+      }
+    },
+    {
+      "start": [
+        0,
+        11
+      ],
+      "asset": "p1",
+      "accent": "vide",
+      "direction": {
+        "camera": "drift",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.38,
+        "reason": "Mouvement léger pour illustrer le récit."
+      }
+    },
+    {
+      "start": [
+        0,
+        19
+      ],
+      "asset": "p2",
+      "accent": "rouge",
+      "direction": {
+        "camera": "pull",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.38,
+        "reason": "Mouvement léger pour illustrer le récit."
+      }
+    },
+    {
+      "start": [
+        0,
+        29
+      ],
+      "asset": "p3",
+      "accent": "téléphones",
+      "direction": {
+        "camera": "push",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.38,
+        "reason": "Mouvement léger pour illustrer le récit."
+      }
+    },
+    {
+      "start": [
+        1,
+        0
+      ],
+      "asset": "p4",
+      "accent": "localisation",
+      "direction": {
+        "camera": "pan_right",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.38,
+        "reason": "Mouvement léger pour illustrer le récit."
+      }
+    },
+    {
+      "start": [
+        1,
+        7
+      ],
+      "asset": "p5",
+      "accent": "marcher",
+      "direction": {
+        "camera": "push",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.38,
+        "reason": "Mouvement léger pour illustrer le récit."
+      }
+    },
+    {
+      "start": [
+        1,
+        15
+      ],
+      "asset": "p6",
+      "accent": "pont",
+      "direction": {
+        "camera": "pan_left",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.38,
+        "reason": "Mouvement léger pour illustrer le récit."
+      }
+    },
+    {
+      "start": [
+        1,
+        23
+      ],
+      "asset": "p7",
+      "accent": "pas",
+      "direction": {
+        "camera": "push",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.38,
+        "reason": "Mouvement léger pour illustrer le récit."
+      }
+    },
+    {
+      "start": [
+        2,
+        0
+      ],
+      "asset": "p8",
+      "accent": "voitures",
+      "direction": {
+        "camera": "pull",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.38,
+        "reason": "Mouvement léger pour illustrer le récit."
+      }
+    },
+    {
+      "start": [
+        2,
+        11
+      ],
+      "asset": "p9",
+      "accent": "gâcher",
+      "direction": {
+        "camera": "push",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.38,
+        "reason": "Mouvement léger pour illustrer le récit."
+      }
+    },
+    {
+      "start": [
+        2,
+        19
+      ],
+      "asset": "p10",
+      "accent": "disparaît",
+      "direction": {
+        "camera": "drift",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.38,
+        "reason": "Mouvement léger pour illustrer le récit."
+      }
+    },
+    {
+      "start": [
+        2,
+        30
+      ],
+      "asset": "p11",
+      "accent": "vide",
+      "direction": {
+        "camera": "pull",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.38,
+        "reason": "Mouvement léger pour illustrer le récit."
+      }
+    },
+    {
+      "start": [
+        2,
+        39
+      ],
+      "asset": "p0",
+      "accent": "détour",
+      "direction": {
+        "camera": "pull",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.45,
+        "reason": "Retour à la composition initiale, transition narrative en boucle."
+      }
+    }
+  ]
+}
