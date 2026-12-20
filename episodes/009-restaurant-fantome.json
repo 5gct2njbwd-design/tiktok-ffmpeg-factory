@@ -1,0 +1,408 @@
+{
+  "version": 4,
+  "format": "short",
+  "flex_timing": true,
+  "id": "009-restaurant-fantome",
+  "date": "2026-12-20",
+  "title": "Le restaurant fantôme de Londres",
+  "description": "En 2017, un abri de jardin devient le restaurant le mieux noté de Londres sur TripAdvisor. Une histoire vraie qui questionne notre confiance dans les avis en ligne. #HistoireVraie #Restaurant #Londres #Insolite #LesMargesDeLHistoire\nReconstitutions et voix IA. Sources : Evening Standard, NPR, The Caterer.",
+  "cover_title": "LE RESTAURANT",
+  "cover_impact": "FANTÔME",
+  "cover_footer": "LONDRES — 2017",
+  "cover_shot": 0,
+  "facts": [
+    {
+      "claim": "En 2017, le journaliste Oobah Butler crée un faux restaurant, The Shed at Dulwich, classé premier sur TripAdvisor à Londres en novembre.",
+      "url": "https://www.thecaterer.com/news/mans-garden-shed-becomes-londons-best-restaurant-after-tricking-tripadvisor",
+      "verified": true
+    },
+    {
+      "claim": "Les photos de plats utilisent notamment de la mousse à raser ; des faux avis font monter le restaurant, des appels affluent.",
+      "url": "https://www.standard.co.uk/news/london/dulwich-shed-becomes-tripadvisors-number-one-ranked-restaurant-in-london-after-fake-reviews-a3712606.html",
+      "verified": true
+    },
+    {
+      "claim": "Des personnes cherchent le restaurant dans le quartier et une soirée de service est organisée.",
+      "url": "https://southwarknews.co.uk/news/shed-became-londons-top-rated-restaurant-tripadvisor/",
+      "verified": true
+    },
+    {
+      "claim": "Le journaliste explique avoir servi des plats préparés réchauffés, présentés comme gastronomiques ; les convives apprécient leur expérience.",
+      "url": "https://www.northcountrypublicradio.org/news/npr/569601017/",
+      "verified": true
+    }
+  ],
+  "editorial": {
+    "topic": "Imposture et avis en ligne",
+    "structure": "Paradoxe, expérimentation, ascension, soirée réelle, boucle",
+    "hook": "Un plat luxueux devant un abri de jardin crée un contraste visuel immédiatement compréhensible.",
+    "experiment": "Boucle grammaticale et retour au premier visuel, montage flexible V4.",
+    "beats": [
+      2,
+      4,
+      6,
+      8,
+      10,
+      12
+    ]
+  },
+  "music_lift": 8,
+  "paragraphs": [
+    {
+      "text": "Le restaurant le mieux noté de Londres était un abri de jardin. En deux mille dix-sept, un journaliste britannique invente un restaurant. Il n’a ni cuisine professionnelle, ni chef, ni clients. Ses photos de plats ? Certaines sont faites avec de la mousse à raser.",
+      "display": [
+        {
+          "start": 13,
+          "count": 3,
+          "word": "2017,"
+        }
+      ]
+    },
+    {
+      "text": "Pourtant, les faux avis s’accumulent sur TripAdvisor. Le téléphone se met à sonner. Les demandes de réservation explosent. Des inconnus cherchent même le restaurant dans son quartier. En novembre, il passe devant des milliers de restaurants londoniens.",
+      "display": []
+    },
+    {
+      "text": "Alors il décide d’ouvrir, mais pour une seule soirée. Au menu, des plats de supermarché réchauffés au micro-ondes. Et le plus fou, c’est que les clients repartent ravis. Le journaliste révèle ensuite l’imposture. Les avis avaient précédé la réalité. C’est ainsi qu’en deux mille dix-sept…",
+      "display": [
+        {
+          "start": 42,
+          "count": 3,
+          "word": "2017…"
+        }
+      ]
+    }
+  ],
+  "assets": {
+    "p0": {
+      "file": "illustrations/6e38f0d2e911c46c2982e14b21f344be2ce0f55ca068b978cea1258475eb6bd0.png",
+      "sha256": "6e38f0d2e911c46c2982e14b21f344be2ce0f55ca068b978cea1258475eb6bd0",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p1": {
+      "file": "illustrations/99441ce37d94c8cb79c3da514202ab7a02085c6638b4ff2bbfaeeccb04d467e5.png",
+      "sha256": "99441ce37d94c8cb79c3da514202ab7a02085c6638b4ff2bbfaeeccb04d467e5",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p2": {
+      "file": "illustrations/e9ea3be0cf91c7f89e92d4b050339b111536357b13dbd1eabaf0d853e6c11e2a.png",
+      "sha256": "e9ea3be0cf91c7f89e92d4b050339b111536357b13dbd1eabaf0d853e6c11e2a",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p3": {
+      "file": "illustrations/a9dc3da143102ecc7eadd2d22fed8915b39d5d5b49e5fc020d0d189862942cf9.png",
+      "sha256": "a9dc3da143102ecc7eadd2d22fed8915b39d5d5b49e5fc020d0d189862942cf9",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p4": {
+      "file": "illustrations/68ade19916280c76a9c96af42c6473010eebfd18eab20f4d9f12a53f19d8ebb0.png",
+      "sha256": "68ade19916280c76a9c96af42c6473010eebfd18eab20f4d9f12a53f19d8ebb0",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p5": {
+      "file": "illustrations/0b284d7a2a49fa4a1cf417572abae05117282aa07bf50cf0eed075e2194d95a0.png",
+      "sha256": "0b284d7a2a49fa4a1cf417572abae05117282aa07bf50cf0eed075e2194d95a0",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p6": {
+      "file": "illustrations/086c76e27895c8c854c75d207e127240da2f792e4573b498985c334595100e95.png",
+      "sha256": "086c76e27895c8c854c75d207e127240da2f792e4573b498985c334595100e95",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p7": {
+      "file": "illustrations/2ac870e3723b7d7663f52257fb2e62b13c455511ec5c3f603b85ea5c3c21807e.png",
+      "sha256": "2ac870e3723b7d7663f52257fb2e62b13c455511ec5c3f603b85ea5c3c21807e",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p8": {
+      "file": "illustrations/7be0f97b59bc1815bf4d2e4786549b4a52e3b7619d090273a1aa89a4e32708ba.png",
+      "sha256": "7be0f97b59bc1815bf4d2e4786549b4a52e3b7619d090273a1aa89a4e32708ba",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p9": {
+      "file": "illustrations/2946d0b51dbd0e24ca5703d77e08df1e074a18bec2e5731b284b4ccabc6a1ea3.png",
+      "sha256": "2946d0b51dbd0e24ca5703d77e08df1e074a18bec2e5731b284b4ccabc6a1ea3",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p10": {
+      "file": "illustrations/95be2ad0215132476c4ad4aa045dbe1ff4f2df5468d7403515babf84e2c7293b.png",
+      "sha256": "95be2ad0215132476c4ad4aa045dbe1ff4f2df5468d7403515babf84e2c7293b",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p11": {
+      "file": "illustrations/70eab3593b02a170d6b589c688be06883da41da9df496219a4f11d87682c123c.png",
+      "sha256": "70eab3593b02a170d6b589c688be06883da41da9df496219a4f11d87682c123c",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    }
+  },
+  "shots": [
+    {
+      "start": [
+        0,
+        0
+      ],
+      "asset": "p0",
+      "accent": "jardin",
+      "direction": {
+        "camera": "push",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.45,
+        "reason": "Mouvement léger pour illustrer le récit."
+      }
+    },
+    {
+      "start": [
+        0,
+        12
+      ],
+      "asset": "p1",
+      "accent": "journaliste",
+      "direction": {
+        "camera": "drift",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.38,
+        "reason": "Mouvement léger pour illustrer le récit."
+      }
+    },
+    {
+      "start": [
+        0,
+        22
+      ],
+      "asset": "p2",
+      "accent": "clients",
+      "direction": {
+        "camera": "pull",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.38,
+        "reason": "Mouvement léger pour illustrer le récit."
+      }
+    },
+    {
+      "start": [
+        0,
+        31
+      ],
+      "asset": "p3",
+      "accent": "mousse",
+      "direction": {
+        "camera": "push",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.38,
+        "reason": "Mouvement léger pour illustrer le récit."
+      }
+    },
+    {
+      "start": [
+        1,
+        0
+      ],
+      "asset": "p4",
+      "accent": "avis",
+      "direction": {
+        "camera": "pan_right",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.38,
+        "reason": "Mouvement léger pour illustrer le récit."
+      }
+    },
+    {
+      "start": [
+        1,
+        7
+      ],
+      "asset": "p5",
+      "accent": "réservation",
+      "direction": {
+        "camera": "push",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.38,
+        "reason": "Mouvement léger pour illustrer le récit."
+      }
+    },
+    {
+      "start": [
+        1,
+        18
+      ],
+      "asset": "p6",
+      "accent": "quartier",
+      "direction": {
+        "camera": "pan_left",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.38,
+        "reason": "Mouvement léger pour illustrer le récit."
+      }
+    },
+    {
+      "start": [
+        1,
+        27
+      ],
+      "asset": "p7",
+      "accent": "milliers",
+      "direction": {
+        "camera": "push",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.38,
+        "reason": "Mouvement léger pour illustrer le récit."
+      }
+    },
+    {
+      "start": [
+        2,
+        0
+      ],
+      "asset": "p8",
+      "accent": "soirée",
+      "direction": {
+        "camera": "pull",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.38,
+        "reason": "Mouvement léger pour illustrer le récit."
+      }
+    },
+    {
+      "start": [
+        2,
+        9
+      ],
+      "asset": "p9",
+      "accent": "micro-ondes",
+      "direction": {
+        "camera": "push",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.38,
+        "reason": "Mouvement léger pour illustrer le récit."
+      }
+    },
+    {
+      "start": [
+        2,
+        18
+      ],
+      "asset": "p10",
+      "accent": "ravis",
+      "direction": {
+        "camera": "drift",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.38,
+        "reason": "Mouvement léger pour illustrer le récit."
+      }
+    },
+    {
+      "start": [
+        2,
+        28
+      ],
+      "asset": "p11",
+      "accent": "imposture",
+      "direction": {
+        "camera": "pull",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.38,
+        "reason": "Mouvement léger pour illustrer le récit."
+      }
+    },
+    {
+      "start": [
+        2,
+        39
+      ],
+      "asset": "p0",
+      "accent": "2017",
+      "direction": {
+        "camera": "pull",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.45,
+        "reason": "Retour à la composition initiale, transition narrative en boucle."
+      }
+    }
+  ]
+}

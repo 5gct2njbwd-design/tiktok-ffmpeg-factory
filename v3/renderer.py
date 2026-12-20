@@ -102,6 +102,35 @@ def retime_continuous(ep, words, indexes, total):
     def frame(i):
         return total if i == len(words) else round(words[i][1] / STEP)
     beats = set(ep.editorial.beats) if ep.editorial else set()
+    from functools import lru_cache
+
+    @lru_cache(maxsize=None)
+    def valid_cues(k, prev, j):
+        shot = ep.shots[k-1]
+        split = (base[k-1]+shot.split-prev) if shot.split else None
+        if shot.split and not 0 < split < j-prev:
+            return False
+        chunk=words[prev:j]
+        t=dict(frames=frame(j)-frame(prev), words=[w for w,_ in chunk],
+               offsets=[None if n is None else n-frame(prev)*STEP for _,n in chunk])
+        try:
+            cs=cues(t,shot.accent,split)
+            if shot.split and len(cs)!=2:
+                return False
+            check_cues([{**t,"cues":cs}], flex_timing=flex)
+            return True
+        except ValueError:
+            return False
+
+    # The explicitly planned timeline takes priority when it already passes QA.
+    if flex and all(words[i][1] is not None for i in base[:-1]):
+        cuts=[frame(i) for i in base]
+        beat_frames=[cuts[i] for i in sorted(beats)]
+        lengths=[b-a for a,b in zip(cuts,cuts[1:])]
+        if (all(30<=n<=210 for n in lengths) and (not ep.editorial or lengths[0]<=105)
+                and (not beats or (beat_frames[0]<=255 and max(np.diff([*beat_frames,total]))<=405))
+                and all(valid_cues(k,a,b) for k,(a,b) in enumerate(zip(base,base[1:]),1))):
+            return base
     states = {(base[0], 0): (0, [base[0]])}
     for k in range(1, len(base)):
         orig = base[k]
@@ -123,19 +152,7 @@ def retime_continuous(ep, words, indexes, total):
                     continue
                 if k == len(base)-1 and beats and frame(j)-last_beat>(405 if flex else 360):
                     continue
-                shot = ep.shots[k-1]
-                split = (base[k-1]+shot.split-prev) if shot.split else None
-                if shot.split and not 0 < split < j-prev:
-                    continue
-                chunk=words[prev:j]
-                t=dict(frames=length, words=[w for w,_ in chunk],
-                       offsets=[None if n is None else n-frame(prev)*STEP for _,n in chunk])
-                try:
-                    cs=cues(t,shot.accent,split)
-                    if shot.split and len(cs)!=2:
-                        continue
-                    check_cues([{**t,"cues":cs}], flex_timing=flex)
-                except ValueError:
+                if not valid_cues(k,prev,j):
                     continue
                 delta=abs(j-orig)*30+(abs(frame(j)-frame(orig)) if orig==len(words) or words[orig][1] is not None else 0)
                 # Prefer the exact planned boundary; otherwise respect phrase punctuation.
