@@ -325,7 +325,6 @@ def frames(path, record, count):
 
 
 def render(video, timeline, sources, work, *, decorate=None):
-    total = sum(t["frames"] for t in timeline)
     cinematic = video.get("cinematic", False)
     if cinematic:
         import cinematic as cinema
@@ -433,14 +432,6 @@ def render(video, timeline, sources, work, *, decorate=None):
                     if j in subtitles:
                         sub, at = subtitles[j], j
                     stamp(frame, sub, 1180 + round(14 * max(0, 1 - (j - at) / 6) ** 2))
-                    cv.rectangle(frame, (88, 1448), (902, 1452), (95, 93, 91), -1)
-                    cv.rectangle(
-                        frame,
-                        (88, 1448),
-                        (88 + round(814 * (t["start"] + j + 1) / total), 1452),
-                        (58, 218, 255),
-                        -1,
-                    )
                     encoder.stdin.write(memoryview(frame))
         finally:
             encoder.stdin.close()
