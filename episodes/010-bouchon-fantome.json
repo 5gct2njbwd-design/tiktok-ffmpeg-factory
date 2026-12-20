@@ -57,8 +57,8 @@
   ],
   "assets": {
     "p0": {
-      "file": "illustrations/268ed2c75c5c97419d43295c4f5deb0e212f6392d8def464d21b171e911118d9.png",
-      "sha256": "268ed2c75c5c97419d43295c4f5deb0e212f6392d8def464d21b171e911118d9",
+      "file": "illustrations/8eb71a5251e0c2c8278adda6768a1f5919cb82a30645e6372f5e1e2b4bd49d46.png",
+      "sha256": "8eb71a5251e0c2c8278adda6768a1f5919cb82a30645e6372f5e1e2b4bd49d46",
       "kind": "reconstruction",
       "media": "image",
       "provider": "Reconstitution IA",
@@ -67,8 +67,8 @@
       "rights_checked": true
     },
     "p1": {
-      "file": "illustrations/4dc1891825aeb43ff758be50f59c9d3dae93c0affdf7fedc74f3a69394e723ce.png",
-      "sha256": "4dc1891825aeb43ff758be50f59c9d3dae93c0affdf7fedc74f3a69394e723ce",
+      "file": "illustrations/666af7e81bda30083c5fb6907d3888c61180d8f973d3ef3834f058ad526661e3.png",
+      "sha256": "666af7e81bda30083c5fb6907d3888c61180d8f973d3ef3834f058ad526661e3",
       "kind": "reconstruction",
       "media": "image",
       "provider": "Reconstitution IA",
@@ -77,8 +77,8 @@
       "rights_checked": true
     },
     "p2": {
-      "file": "illustrations/ee0efe3031065fb1d3b890ccffdec8553ff8bff48cacd9e3e4a20cad91a4d5b8.png",
-      "sha256": "ee0efe3031065fb1d3b890ccffdec8553ff8bff48cacd9e3e4a20cad91a4d5b8",
+      "file": "illustrations/5c619a7b624417fd60528969a0f660046bf1eb7abc62089538908851af389295.png",
+      "sha256": "5c619a7b624417fd60528969a0f660046bf1eb7abc62089538908851af389295",
       "kind": "reconstruction",
       "media": "image",
       "provider": "Reconstitution IA",
@@ -87,8 +87,8 @@
       "rights_checked": true
     },
     "p3": {
-      "file": "illustrations/25a01e027a40abc8c5573502214e3101eecf563137a7a36422b13f683db0b443.png",
-      "sha256": "25a01e027a40abc8c5573502214e3101eecf563137a7a36422b13f683db0b443",
+      "file": "illustrations/0d50312a32c676f9f4203ccf3b7e07d23e2476ea4b6ba675ffcbb9acbe147f3b.png",
+      "sha256": "0d50312a32c676f9f4203ccf3b7e07d23e2476ea4b6ba675ffcbb9acbe147f3b",
       "kind": "reconstruction",
       "media": "image",
       "provider": "Reconstitution IA",
@@ -97,8 +97,8 @@
       "rights_checked": true
     },
     "p4": {
-      "file": "illustrations/7b5d4c01206878ce5da377515e881c536f317173ad24c45cc93e544e9c11704a.png",
-      "sha256": "7b5d4c01206878ce5da377515e881c536f317173ad24c45cc93e544e9c11704a",
+      "file": "illustrations/2c5aed7fc516c00e7e1cb7afce5a533a28b65de8e00b95aca4441cdea5b6b56a.png",
+      "sha256": "2c5aed7fc516c00e7e1cb7afce5a533a28b65de8e00b95aca4441cdea5b6b56a",
       "kind": "reconstruction",
       "media": "image",
       "provider": "Reconstitution IA",
@@ -107,8 +107,8 @@
       "rights_checked": true
     },
     "p5": {
-      "file": "illustrations/36576c26e33901d0098e6c9647a03a8704c86ab1108b2ec92bd0ff35fe88fe15.png",
-      "sha256": "36576c26e33901d0098e6c9647a03a8704c86ab1108b2ec92bd0ff35fe88fe15",
+      "file": "illustrations/7d35b78e099a85ae1b6a60ed02f7ecb69050f92f6e5f035df82881375ad4bb69.png",
+      "sha256": "7d35b78e099a85ae1b6a60ed02f7ecb69050f92f6e5f035df82881375ad4bb69",
       "kind": "reconstruction",
       "media": "image",
       "provider": "Reconstitution IA",
@@ -117,8 +117,8 @@
       "rights_checked": true
     },
     "p6": {
-      "file": "illustrations/f7b7657484ff46622d5291879e02fedde049bc3b271a46b21801791ebdf36f1d.png",
-      "sha256": "f7b7657484ff46622d5291879e02fedde049bc3b271a46b21801791ebdf36f1d",
+      "file": "illustrations/4459897f0f9d3288fd632f43159cad5256f3a9b773286ca2825a2bad8583decc.png",
+      "sha256": "4459897f0f9d3288fd632f43159cad5256f3a9b773286ca2825a2bad8583decc",
       "kind": "reconstruction",
       "media": "image",
       "provider": "Reconstitution IA",
@@ -127,8 +127,8 @@
       "rights_checked": true
     },
     "p7": {
-      "file": "illustrations/3893a4b42ab868f2491d2059d9e337833ecd3d06e29e3d2ca855125072c991b4.png",
-      "sha256": "3893a4b42ab868f2491d2059d9e337833ecd3d06e29e3d2ca855125072c991b4",
+      "file": "illustrations/0763e66f65c5a66a7dc37a65fa4068fc13f36a1de04e572dad1d2a1dea10614c.png",
+      "sha256": "0763e66f65c5a66a7dc37a65fa4068fc13f36a1de04e572dad1d2a1dea10614c",
       "kind": "reconstruction",
       "media": "image",
       "provider": "Reconstitution IA",
@@ -137,8 +137,8 @@
       "rights_checked": true
     },
     "p8": {
-      "file": "illustrations/ad3029c9c4a15b7678462c11fd81094e127404be863a4058e3c7951c5f02169d.png",
-      "sha256": "ad3029c9c4a15b7678462c11fd81094e127404be863a4058e3c7951c5f02169d",
+      "file": "illustrations/fecdbb525c1f82ae2d691c4c58afb5c61a3c6399d2a276fdf0edf1f94ffd3d8b.png",
+      "sha256": "fecdbb525c1f82ae2d691c4c58afb5c61a3c6399d2a276fdf0edf1f94ffd3d8b",
       "kind": "reconstruction",
       "media": "image",
       "provider": "Reconstitution IA",
@@ -147,8 +147,8 @@
       "rights_checked": true
     },
     "p9": {
-      "file": "illustrations/70e40ee276fc64d5a380b3b15a2955cf77acbae10fd4a5fdb8467a190bb3ec06.png",
-      "sha256": "70e40ee276fc64d5a380b3b15a2955cf77acbae10fd4a5fdb8467a190bb3ec06",
+      "file": "illustrations/ae79ce580f1a24b64597d9d869ab315921c9e8234c0990caa54fd2d427aabdfb.png",
+      "sha256": "ae79ce580f1a24b64597d9d869ab315921c9e8234c0990caa54fd2d427aabdfb",
       "kind": "reconstruction",
       "media": "image",
       "provider": "Reconstitution IA",
@@ -157,8 +157,8 @@
       "rights_checked": true
     },
     "p10": {
-      "file": "illustrations/3175a68e95724190d254ac0cba9bf637956d72cedbd86c00fe90e206bdb22813.png",
-      "sha256": "3175a68e95724190d254ac0cba9bf637956d72cedbd86c00fe90e206bdb22813",
+      "file": "illustrations/311f621199e3e14ae26a7b5210f2699f63af80697a439de1680d9dd7bdee44ca.png",
+      "sha256": "311f621199e3e14ae26a7b5210f2699f63af80697a439de1680d9dd7bdee44ca",
       "kind": "reconstruction",
       "media": "image",
       "provider": "Reconstitution IA",
@@ -167,8 +167,8 @@
       "rights_checked": true
     },
     "p11": {
-      "file": "illustrations/eaf34e37b151889d9a75906d1c50ade595f3bc0edf3bbfd0c7007f3fc1f9afcd.png",
-      "sha256": "eaf34e37b151889d9a75906d1c50ade595f3bc0edf3bbfd0c7007f3fc1f9afcd",
+      "file": "illustrations/a7a5ea779d8b4e496f8f09edaadc1da1ec5b189ef9e1513d4ace2a315009e196.png",
+      "sha256": "a7a5ea779d8b4e496f8f09edaadc1da1ec5b189ef9e1513d4ace2a315009e196",
       "kind": "reconstruction",
       "media": "image",
       "provider": "Reconstitution IA",
