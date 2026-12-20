@@ -170,7 +170,7 @@ jobs:
 
   drive:
     needs: [plan, batch]
-    if: always() && !cancelled() && github.ref == 'refs/heads/v3-factory' && needs.plan.result == 'success' && inputs.mode != 'benchmark'
+    if: always() && !cancelled() && github.ref == 'refs/heads/v3-factory' && needs.plan.result == 'success' && inputs.mode != 'benchmark' && vars.FACTORY_DRIVE == 'true'
     environment: drive
     runs-on: ubuntu-24.04
     timeout-minutes: 45
