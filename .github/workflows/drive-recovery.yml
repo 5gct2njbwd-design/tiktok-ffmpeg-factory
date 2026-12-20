@@ -1,0 +1,47 @@
+name: Recover validated film to Drive
+on:
+  push:
+    branches: [v3-factory]
+    paths: ['inbox/drive-recovery.json']
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: factory-drive-recovery
+  cancel-in-progress: false
+jobs:
+  recover:
+    if: github.ref == 'refs/heads/v3-factory'
+    environment: drive
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - id: select
+        run: |
+          python3 - <<'PY'
+          import json, os, re
+          data = json.load(open('inbox/drive-recovery.json'))
+          run = data['run_id']
+          name = data['artifact']
+          assert isinstance(run, int) and run > 0
+          assert re.fullmatch(r'film-[a-z0-9_-]+-' + str(run) + r'-[0-9]+', name)
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as f:
+              f.write(f'run_id={run}\nartifact={name}\n')
+          PY
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install --only-binary=:all: requests==2.34.2
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: ${{ steps.select.outputs.run_id }}
+          name: ${{ steps.select.outputs.artifact }}
+          path: bundles/${{ steps.select.outputs.artifact }}
+      - name: Exporter le film validé sans nouveau rendu
+        env:
+          FACTORY_DRIVE_OAUTH: ${{ secrets.FACTORY_DRIVE_OAUTH }}
+        run: python3 -m v3.drive
