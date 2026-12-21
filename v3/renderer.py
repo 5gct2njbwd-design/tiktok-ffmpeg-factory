@@ -335,6 +335,9 @@ def film(ep, work, media):
     if ep.id == "013-braquage":
         from v3.polar import polar
         soundtrack = polar
+    if ep.id == "014-islande":
+        from v3.nordic import nordic
+        soundtrack = nordic
     mix(tl, work, True, soundtrack=soundtrack, cinematic=ep.version == 4)
     render(edit, tl, media, work, decorate=graphics.decorate)
     return tl, stats

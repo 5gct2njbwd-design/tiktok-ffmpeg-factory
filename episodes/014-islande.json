@@ -1,0 +1,390 @@
+{
+  "version": 4,
+  "format": "short",
+  "flex_timing": true,
+  "id": "014-islande",
+  "date": "2026-12-21",
+  "title": "La disparue du canyon",
+  "description": "Cinquante personnes fouillent un canyon en Islande. À trois heures du matin, un détail change tout. #HistoireVraie #Islande #Mystere #Insolite #fyp",
+  "cover_title": "LA DISPARUE",
+  "cover_impact": "DU CANYON",
+  "cover_footer": "ISLANDE — 2012",
+  "cover_shot": 0,
+  "facts": [
+    {
+      "claim": "En août 2012 à Eldgjá, environ 50 personnes participent aux recherches arrêtées à 3 h du matin. Le brouillard empêche le départ de l’hélicoptère.",
+      "verified": true,
+      "url": "https://www.icelandreview.com/news/lost-woman-looks-herself-iceland%E2%80%99s-highlands/"
+    },
+    {
+      "claim": "La voyageuse a changé de vêtements avant de remonter dans le car. Elle ne s’est pas reconnue et a participé aux recherches.",
+      "verified": true,
+      "url": "https://grapevine.is/news/2012/08/27/woman-takes-part-in-search-for-herself/"
+    }
+  ],
+  "editorial": {
+    "topic": "Disparition en Islande",
+    "structure": "Indice visuel, disparition, recherche, révélation",
+    "hook": "Le premier plan présente la réponse sans la nommer.",
+    "experiment": "La question finale invite à revoir la femme en jaune.",
+    "beats": [
+      2,
+      4,
+      6,
+      8,
+      10,
+      12
+    ]
+  },
+  "music_lift": 8,
+  "paragraphs": [
+    {
+      "text": "Regarde bien cette femme qui participe aux recherches. En août deux mille douze, dans le sud de l’Islande, un car de touristes fait une pause près d’un canyon. Au moment de repartir, il manquerait une passagère.",
+      "display": [
+        {
+          "start": 10,
+          "count": 3,
+          "word": "2012,"
+        }
+      ]
+    },
+    {
+      "text": "On cherche une femme en vêtements sombres, qui parle bien anglais. Les secours arrivent. Un hélicoptère est prêt à décoller. Mais le brouillard le cloue au sol. Une cinquantaine de personnes fouillent les environs à pied et en voiture."
+    },
+    {
+      "text": "À trois heures du matin, tout s’arrête. On comprend enfin. Pendant la pause, la touriste avait changé de vêtements. Elle était remontée dans le car sans que les autres la reconnaissent. Sans le savoir, elle avait passé des heures à se chercher elle-même. Tu veux savoir où était la disparue depuis le début ?"
+    }
+  ],
+  "assets": {
+    "p0": {
+      "file": "illustrations/16e6ca1b2b4871bfb0224bf261fd269bd395d9cada105c812bf4f5e2ee41ade6.png",
+      "sha256": "16e6ca1b2b4871bfb0224bf261fd269bd395d9cada105c812bf4f5e2ee41ade6",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p1": {
+      "file": "illustrations/757b6cbb38aa0cf7509794a91b68f5e1e3741ed0ae435fe18e2bfbb2862878b5.png",
+      "sha256": "757b6cbb38aa0cf7509794a91b68f5e1e3741ed0ae435fe18e2bfbb2862878b5",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p2": {
+      "file": "illustrations/2c9da99b1d586a4516cb3f36e805b369acaf24a97c1dde39905156308083f1ed.png",
+      "sha256": "2c9da99b1d586a4516cb3f36e805b369acaf24a97c1dde39905156308083f1ed",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p3": {
+      "file": "illustrations/4735a716d0ec791f1fe7c535fbf897afd77478f05562ac926d09e2e256ff9c85.png",
+      "sha256": "4735a716d0ec791f1fe7c535fbf897afd77478f05562ac926d09e2e256ff9c85",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p4": {
+      "file": "illustrations/b3a398c9da507a49a1eec105658585f8cf7da9927ea2114f44f11d36c48bda04.png",
+      "sha256": "b3a398c9da507a49a1eec105658585f8cf7da9927ea2114f44f11d36c48bda04",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p5": {
+      "file": "illustrations/c3c0b182fe412122cbf52a0eb2e8681be02078cfb79deafcfefc9608a5a30ef3.png",
+      "sha256": "c3c0b182fe412122cbf52a0eb2e8681be02078cfb79deafcfefc9608a5a30ef3",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p6": {
+      "file": "illustrations/106ab5c05d141b735265b00572f24d9e596306fd4f4065f1ca8e862f65f56f20.png",
+      "sha256": "106ab5c05d141b735265b00572f24d9e596306fd4f4065f1ca8e862f65f56f20",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p7": {
+      "file": "illustrations/6ccd6c0533342f59c831abb98d1e25bf52a75c4c96892a0f57ebfeb61758fb43.png",
+      "sha256": "6ccd6c0533342f59c831abb98d1e25bf52a75c4c96892a0f57ebfeb61758fb43",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p8": {
+      "file": "illustrations/153cb4d34a18f1097312d63d465c35411f335ecc656c60744bcc5849c5675ab1.png",
+      "sha256": "153cb4d34a18f1097312d63d465c35411f335ecc656c60744bcc5849c5675ab1",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p9": {
+      "file": "illustrations/46d6963b0237af335d91ce4b2f769bb4fc8f24f70d5429774fd11638e77b8fef.png",
+      "sha256": "46d6963b0237af335d91ce4b2f769bb4fc8f24f70d5429774fd11638e77b8fef",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p10": {
+      "file": "illustrations/8df9b4d1025b74f7ba036a7023e7b3f61259a36faf28971dd5140f44a29c1d32.png",
+      "sha256": "8df9b4d1025b74f7ba036a7023e7b3f61259a36faf28971dd5140f44a29c1d32",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p11": {
+      "file": "illustrations/725e5cdeeb5e28099b6f890405ecced05d409924d6f61819cb40d3ebb0e6b92a.png",
+      "sha256": "725e5cdeeb5e28099b6f890405ecced05d409924d6f61819cb40d3ebb0e6b92a",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    }
+  },
+  "shots": [
+    {
+      "start": [
+        0,
+        0
+      ],
+      "asset": "p0",
+      "accent": "femme",
+      "direction": {
+        "camera": "push",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.45,
+        "reason": "Mouvement léger pour illustrer le récit."
+      }
+    },
+    {
+      "start": [
+        0,
+        8
+      ],
+      "asset": "p1",
+      "accent": "Islande",
+      "direction": {
+        "camera": "drift",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.38,
+        "reason": "Mouvement léger pour illustrer le récit."
+      }
+    },
+    {
+      "start": [
+        0,
+        18
+      ],
+      "asset": "p2",
+      "accent": "canyon",
+      "direction": {
+        "camera": "pull",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.38,
+        "reason": "Mouvement léger pour illustrer le récit."
+      }
+    },
+    {
+      "start": [
+        0,
+        28
+      ],
+      "asset": "p3",
+      "accent": "passagère",
+      "direction": {
+        "camera": "push",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.38,
+        "reason": "Mouvement léger pour illustrer le récit."
+      }
+    },
+    {
+      "start": [
+        1,
+        0
+      ],
+      "asset": "p4",
+      "accent": "sombres",
+      "direction": {
+        "camera": "pan_right",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.38,
+        "reason": "Mouvement léger pour illustrer le récit."
+      }
+    },
+    {
+      "start": [
+        1,
+        11
+      ],
+      "asset": "p5",
+      "accent": "hélicoptère",
+      "direction": {
+        "camera": "push",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.38,
+        "reason": "Mouvement léger pour illustrer le récit."
+      }
+    },
+    {
+      "start": [
+        1,
+        20
+      ],
+      "asset": "p6",
+      "accent": "brouillard",
+      "direction": {
+        "camera": "pan_left",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.38,
+        "reason": "Mouvement léger pour illustrer le récit."
+      }
+    },
+    {
+      "start": [
+        1,
+        27
+      ],
+      "asset": "p7",
+      "accent": "cinquantaine",
+      "direction": {
+        "camera": "push",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.38,
+        "reason": "Mouvement léger pour illustrer le récit."
+      }
+    },
+    {
+      "start": [
+        2,
+        0
+      ],
+      "asset": "p8",
+      "accent": "matin",
+      "direction": {
+        "camera": "pull",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.38,
+        "reason": "Mouvement léger pour illustrer le récit."
+      }
+    },
+    {
+      "start": [
+        2,
+        10
+      ],
+      "asset": "p9",
+      "accent": "vêtements",
+      "direction": {
+        "camera": "push",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.38,
+        "reason": "Mouvement léger pour illustrer le récit."
+      }
+    },
+    {
+      "start": [
+        2,
+        19
+      ],
+      "asset": "p10",
+      "accent": "car",
+      "direction": {
+        "camera": "drift",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.38,
+        "reason": "Mouvement léger pour illustrer le récit."
+      }
+    },
+    {
+      "start": [
+        2,
+        31
+      ],
+      "asset": "p11",
+      "accent": "chercher",
+      "direction": {
+        "camera": "pull",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.38,
+        "reason": "Mouvement léger pour illustrer le récit."
+      }
+    },
+    {
+      "start": [
+        2,
+        43
+      ],
+      "asset": "p0",
+      "accent": "disparue",
+      "direction": {
+        "camera": "pull",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.45,
+        "reason": "Retour à la composition initiale, transition narrative en boucle."
+      }
+    }
+  ]
+}
