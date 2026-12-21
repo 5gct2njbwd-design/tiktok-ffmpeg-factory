@@ -1,0 +1,405 @@
+{
+  "version": 4,
+  "format": "short",
+  "flex_timing": true,
+  "id": "012-deux-soleils",
+  "date": "2026-12-21",
+  "title": "Le jour où la Russie a vu deux soleils",
+  "description": "Un éclair plus brillant que le Soleil. Puis le silence. Tu aurais eu le réflexe de regarder par la fenêtre ? #HistoireVraie #Russie #Meteorite #Insolite #fyp",
+  "cover_title": "LE DEUXIÈME",
+  "cover_impact": "SOLEIL",
+  "cover_footer": "RUSSIE — 2013",
+  "cover_shot": 0,
+  "facts": [
+    {
+      "claim": "Le 15 février 2013 à 9 h 20, le météore de Tcheliabinsk produit un flash plus brillant que le Soleil.",
+      "verified": true,
+      "url": "https://science.nasa.gov/image-article/apod-2013-february-23-chelyabinsk-meteor-flash/"
+    },
+    {
+      "claim": "L’astéroïde mesurait environ 17 à 20 mètres.",
+      "verified": true,
+      "url": "https://www.jpl.nasa.gov/news/additional-details-on-the-large-feb-15-fireball-over-russia/"
+    },
+    {
+      "claim": "Le souffle arrive avec un décalage et brise des vitres qui blessent des habitants.",
+      "verified": true,
+      "url": "https://preparecenter.org/wp-content/sites/default/files/topics_geo_2013.pdf#page=37"
+    }
+  ],
+  "editorial": {
+    "topic": "Météore de Tcheliabinsk",
+    "structure": "Lumière, attente, onde de choc et retour au ciel",
+    "hook": "Le ciel s’éclaire comme si un deuxième soleil se levait.",
+    "experiment": "La dernière proposition se poursuit sur la première image.",
+    "beats": [
+      2,
+      4,
+      6,
+      8,
+      10,
+      12
+    ]
+  },
+  "music_lift": 8,
+  "paragraphs": [
+    {
+      "text": "Un deuxième soleil vient de se lever sur la Russie. Le quinze février deux mille treize, à Tcheliabinsk, il est neuf heures vingt. Au volant, des automobilistes voient le ciel s’embraser. Pendant quelques secondes, cette lumière dépasse même celle du soleil.",
+      "display": [
+        {
+          "start": 11,
+          "count": 1,
+          "word": "15"
+        },
+        {
+          "start": 13,
+          "count": 3,
+          "word": "2013,"
+        },
+        {
+          "start": 20,
+          "count": 3,
+          "word": "9h20."
+        }
+      ]
+    },
+    {
+      "text": "Puis, il ne reste qu’une longue traînée blanche. Dans les immeubles, des habitants s’approchent des fenêtres pour comprendre. Une minute passe. Les vitres sont encore intactes. Et soudain, le souffle les fait voler en éclats."
+    },
+    {
+      "text": "Des centaines de personnes sont blessées par des morceaux de verre. Là-haut, un astéroïde de presque vingt mètres a explosé. À cette altitude, sa lumière nous parvient presque instantanément. Mais l’onde de choc, elle, met bien plus de temps. Et quand on revoit les premières images, on se dit…"
+    }
+  ],
+  "assets": {
+    "p0": {
+      "file": "illustrations/87326aae58de12828cb08e042d3f653e677fef12c7d382d4c7d3342b6b9393b6.png",
+      "sha256": "87326aae58de12828cb08e042d3f653e677fef12c7d382d4c7d3342b6b9393b6",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p1": {
+      "file": "illustrations/d473d04ecfd444e2d76f78ff9e7050a219d32d1d618e8533060529cd6bab0ebd.png",
+      "sha256": "d473d04ecfd444e2d76f78ff9e7050a219d32d1d618e8533060529cd6bab0ebd",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p2": {
+      "file": "illustrations/812706e0ba4322874d1a1ca87b057dc995dce335fc461227fa025e51bc7d96ff.png",
+      "sha256": "812706e0ba4322874d1a1ca87b057dc995dce335fc461227fa025e51bc7d96ff",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p3": {
+      "file": "illustrations/20fd39032f6cbffa421f7d689dcbea99189d8ca3fd0e5fc3b1fcf020440b7c23.png",
+      "sha256": "20fd39032f6cbffa421f7d689dcbea99189d8ca3fd0e5fc3b1fcf020440b7c23",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p4": {
+      "file": "illustrations/06143f2c0af18b068145fee89a26c5e1a9118a171ebded05217e2fac2795198f.png",
+      "sha256": "06143f2c0af18b068145fee89a26c5e1a9118a171ebded05217e2fac2795198f",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p5": {
+      "file": "illustrations/97a13172d714a566c4a8ff9f56772fed21c6541c5da610036e1ddbc5b5688615.png",
+      "sha256": "97a13172d714a566c4a8ff9f56772fed21c6541c5da610036e1ddbc5b5688615",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p6": {
+      "file": "illustrations/50142d4e5c1f8f13d891c9b9806828057ba2e360c6fb82ccc21c0ea8ee307a69.png",
+      "sha256": "50142d4e5c1f8f13d891c9b9806828057ba2e360c6fb82ccc21c0ea8ee307a69",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p7": {
+      "file": "illustrations/1618b901055601ca1304fc261bb15c60a9c5636a667662c6b94b078c130aaaa8.png",
+      "sha256": "1618b901055601ca1304fc261bb15c60a9c5636a667662c6b94b078c130aaaa8",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p8": {
+      "file": "illustrations/0c5e8931e39f9858e3c6b433b19759b352882fe23d5527349b8e80620153c2b8.png",
+      "sha256": "0c5e8931e39f9858e3c6b433b19759b352882fe23d5527349b8e80620153c2b8",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p9": {
+      "file": "illustrations/d55f870d6ce803e211a7047b1e1a76107bc2b88c09dc839c08496c31eba21c93.png",
+      "sha256": "d55f870d6ce803e211a7047b1e1a76107bc2b88c09dc839c08496c31eba21c93",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p10": {
+      "file": "illustrations/54c4bb000550576b3ac0176a5344d4b397fefe12b45d4b768645a3034d0f7429.png",
+      "sha256": "54c4bb000550576b3ac0176a5344d4b397fefe12b45d4b768645a3034d0f7429",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p11": {
+      "file": "illustrations/6883e5ca3646e2ab4e7d610890f2312de52d9c355287deee76002e85bff07279.png",
+      "sha256": "6883e5ca3646e2ab4e7d610890f2312de52d9c355287deee76002e85bff07279",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    }
+  },
+  "shots": [
+    {
+      "start": [
+        0,
+        0
+      ],
+      "asset": "p0",
+      "accent": "soleil",
+      "direction": {
+        "camera": "push",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.45,
+        "reason": "Mouvement léger pour illustrer le récit."
+      }
+    },
+    {
+      "start": [
+        0,
+        10
+      ],
+      "asset": "p1",
+      "accent": "Tcheliabinsk",
+      "direction": {
+        "camera": "drift",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.38,
+        "reason": "Mouvement léger pour illustrer le récit."
+      }
+    },
+    {
+      "start": [
+        0,
+        23
+      ],
+      "asset": "p2",
+      "accent": "ciel",
+      "direction": {
+        "camera": "pull",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.38,
+        "reason": "Mouvement léger pour illustrer le récit."
+      }
+    },
+    {
+      "start": [
+        0,
+        31
+      ],
+      "asset": "p3",
+      "accent": "lumière",
+      "direction": {
+        "camera": "push",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.38,
+        "reason": "Mouvement léger pour illustrer le récit."
+      }
+    },
+    {
+      "start": [
+        1,
+        0
+      ],
+      "asset": "p4",
+      "accent": "blanche",
+      "direction": {
+        "camera": "pan_right",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.38,
+        "reason": "Mouvement léger pour illustrer le récit."
+      }
+    },
+    {
+      "start": [
+        1,
+        8
+      ],
+      "asset": "p5",
+      "accent": "fenêtres",
+      "direction": {
+        "camera": "push",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.38,
+        "reason": "Mouvement léger pour illustrer le récit."
+      }
+    },
+    {
+      "start": [
+        1,
+        18
+      ],
+      "asset": "p6",
+      "accent": "intactes",
+      "direction": {
+        "camera": "pan_left",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.38,
+        "reason": "Mouvement léger pour illustrer le récit."
+      }
+    },
+    {
+      "start": [
+        1,
+        26
+      ],
+      "asset": "p7",
+      "accent": "éclats",
+      "direction": {
+        "camera": "push",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.38,
+        "reason": "Mouvement léger pour illustrer le récit."
+      }
+    },
+    {
+      "start": [
+        2,
+        0
+      ],
+      "asset": "p8",
+      "accent": "verre",
+      "direction": {
+        "camera": "pull",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.38,
+        "reason": "Mouvement léger pour illustrer le récit."
+      }
+    },
+    {
+      "start": [
+        2,
+        11
+      ],
+      "asset": "p9",
+      "accent": "astéroïde",
+      "direction": {
+        "camera": "push",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.38,
+        "reason": "Mouvement léger pour illustrer le récit."
+      }
+    },
+    {
+      "start": [
+        2,
+        20
+      ],
+      "asset": "p10",
+      "accent": "instantanément",
+      "direction": {
+        "camera": "drift",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.38,
+        "reason": "Mouvement léger pour illustrer le récit."
+      }
+    },
+    {
+      "start": [
+        2,
+        29
+      ],
+      "asset": "p11",
+      "accent": "choc",
+      "direction": {
+        "camera": "pull",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.38,
+        "reason": "Mouvement léger pour illustrer le récit."
+      }
+    },
+    {
+      "start": [
+        2,
+        39
+      ],
+      "asset": "p0",
+      "accent": "images",
+      "direction": {
+        "camera": "pull",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.45,
+        "reason": "Retour à la composition initiale, transition narrative en boucle."
+      }
+    }
+  ]
+}
