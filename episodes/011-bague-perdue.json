@@ -1,0 +1,383 @@
+{
+  "version": 4,
+  "format": "short",
+  "flex_timing": true,
+  "id": "011-bague-perdue",
+  "date": "2026-12-21",
+  "title": "La bague perdue de Times Square",
+  "description": "La police a retrouvé la bague. Il lui restait à retrouver les fiancés. 💍 #HistoireVraie #NewYork #TimesSquare #Insolite #fyp",
+  "cover_title": "BAGUE PERDUE",
+  "cover_impact": "ILS SONT OÙ ?",
+  "cover_footer": "NEW YORK — 2018",
+  "cover_shot": 0,
+  "facts": [
+    {
+      "claim": "John a demandé Daniella en mariage à Central Park. Trop grande, la bague a glissé à Times Square. La police a retrouvé les fiancés grâce à Twitter.",
+      "verified": true,
+      "url": "https://www.cbsnews.com/news/nypd-finds-couple-who-dropped-engagement-ring-down-street-grate/"
+    },
+    {
+      "claim": "Le couple est reparti sans laisser de coordonnées. Les policiers ont retrouvé la bague parmi les déchets le lendemain.",
+      "verified": true,
+      "url": "https://www.mprnews.org/story/2018/12/02/english-couple-thanks-nyc-police-for-finding-lost-ring"
+    }
+  ],
+  "editorial": {
+    "topic": "Une demande en mariage à New York",
+    "structure": "Accroche, retour en arrière, double recherche, résolution",
+    "hook": "La police retrouve une bague mais perd les fiancés.",
+    "experiment": "Retour au bijou en fin de récit.",
+    "beats": [
+      2,
+      4,
+      6,
+      8,
+      10,
+      12
+    ]
+  },
+  "music_lift": 8,
+  "paragraphs": [
+    {
+      "text": "La police de New York a retrouvé cette bague de fiançailles. Maintenant, elle cherche les deux fiancés. La veille, au cœur de Central Park, John demande Daniella en mariage. Elle dit oui. Seul problème, la bague est trop grande."
+    },
+    {
+      "text": "Le soir, en traversant Times Square, Daniella perd sa bague. Elle tombe pile entre deux barreaux de cette grille. John se met à genoux, le visage contre le trottoir. Même les policiers venus les aider repartent les mains vides."
+    },
+    {
+      "text": "Le lendemain matin, sous la grille, les agents retrouvent le diamant parmi les déchets. Mais le couple est parti sans laisser ses coordonnées. Et les deux touristes sont déjà rentrés en Angleterre. Alors la police publie les images de vidéosurveillance sur Twitter. Grâce aux internautes, les policiers retrouvent enfin les fiancés."
+    }
+  ],
+  "assets": {
+    "p0": {
+      "file": "illustrations/8dd16b666e7ca61fc335d8dcfe73f4dbfe2fd6ffb5b91b1e19c90ba7d8201678.png",
+      "sha256": "8dd16b666e7ca61fc335d8dcfe73f4dbfe2fd6ffb5b91b1e19c90ba7d8201678",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p1": {
+      "file": "illustrations/5e7afde6b7370e362ca807e97e991974c6798e6ad7d9e95555d147a50d81cc5a.png",
+      "sha256": "5e7afde6b7370e362ca807e97e991974c6798e6ad7d9e95555d147a50d81cc5a",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p2": {
+      "file": "illustrations/cadb0f213016760ede4c502fe3f1ccaa9db3b8ab449f24f2c1d444341b1fd0c0.png",
+      "sha256": "cadb0f213016760ede4c502fe3f1ccaa9db3b8ab449f24f2c1d444341b1fd0c0",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p3": {
+      "file": "illustrations/b75032ce885c2905d35b4b21cc0503bc573001abc799e351fa8792562bccb633.png",
+      "sha256": "b75032ce885c2905d35b4b21cc0503bc573001abc799e351fa8792562bccb633",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p4": {
+      "file": "illustrations/b33a20cd8ed22b12758ddaeeb100309d1d70f80d2f79e3545e22ecddbf28cd3e.png",
+      "sha256": "b33a20cd8ed22b12758ddaeeb100309d1d70f80d2f79e3545e22ecddbf28cd3e",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p5": {
+      "file": "illustrations/8c4d1f6c630041612bd8453b6ff56290e30f7792db21da6807f7548209c34f95.png",
+      "sha256": "8c4d1f6c630041612bd8453b6ff56290e30f7792db21da6807f7548209c34f95",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p6": {
+      "file": "illustrations/80a62835862993a951c94eefefea4a7dfbf0569de68d65a68b38578ebf61a181.png",
+      "sha256": "80a62835862993a951c94eefefea4a7dfbf0569de68d65a68b38578ebf61a181",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p7": {
+      "file": "illustrations/6d6e1f47e60925283f356919e791a2d0f5dcb0722cc41d1ecb9ca7f4a8ce5da1.png",
+      "sha256": "6d6e1f47e60925283f356919e791a2d0f5dcb0722cc41d1ecb9ca7f4a8ce5da1",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p8": {
+      "file": "illustrations/fb02828fb9d4eabf327581e91fc0ca75bc43da147dfbb6b32dcae6f4b664f0cb.png",
+      "sha256": "fb02828fb9d4eabf327581e91fc0ca75bc43da147dfbb6b32dcae6f4b664f0cb",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p9": {
+      "file": "illustrations/92a855ab26ce7107fb7d5c36f4201133feae8ea92d632123626dd184b215c1f7.png",
+      "sha256": "92a855ab26ce7107fb7d5c36f4201133feae8ea92d632123626dd184b215c1f7",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p10": {
+      "file": "illustrations/6903cfb63f3ac9ef7c966a00a7dadfc8efe67c12d721445fe40ad21a017a1257.png",
+      "sha256": "6903cfb63f3ac9ef7c966a00a7dadfc8efe67c12d721445fe40ad21a017a1257",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p11": {
+      "file": "illustrations/b29bc22f12ec964a7148df0c25ea7d697b6f812f2762f3b7030839d6cedaf85a.png",
+      "sha256": "b29bc22f12ec964a7148df0c25ea7d697b6f812f2762f3b7030839d6cedaf85a",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    }
+  },
+  "shots": [
+    {
+      "start": [
+        0,
+        0
+      ],
+      "asset": "p0",
+      "accent": "bague",
+      "direction": {
+        "camera": "push",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.45,
+        "reason": "Mouvement léger pour illustrer le récit."
+      }
+    },
+    {
+      "start": [
+        0,
+        11
+      ],
+      "asset": "p1",
+      "accent": "fiancés",
+      "direction": {
+        "camera": "drift",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.38,
+        "reason": "Mouvement léger pour illustrer le récit."
+      }
+    },
+    {
+      "start": [
+        0,
+        17
+      ],
+      "asset": "p2",
+      "accent": "mariage",
+      "direction": {
+        "camera": "pull",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.38,
+        "reason": "Mouvement léger pour illustrer le récit."
+      }
+    },
+    {
+      "start": [
+        0,
+        29
+      ],
+      "asset": "p3",
+      "accent": "grande",
+      "direction": {
+        "camera": "push",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.38,
+        "reason": "Mouvement léger pour illustrer le récit."
+      }
+    },
+    {
+      "start": [
+        1,
+        0
+      ],
+      "asset": "p4",
+      "accent": "bague",
+      "direction": {
+        "camera": "pan_right",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.38,
+        "reason": "Mouvement léger pour illustrer le récit."
+      }
+    },
+    {
+      "start": [
+        1,
+        10
+      ],
+      "asset": "p5",
+      "accent": "grille",
+      "direction": {
+        "camera": "push",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.38,
+        "reason": "Mouvement léger pour illustrer le récit."
+      }
+    },
+    {
+      "start": [
+        1,
+        19
+      ],
+      "asset": "p6",
+      "accent": "genoux",
+      "direction": {
+        "camera": "pan_left",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.38,
+        "reason": "Mouvement léger pour illustrer le récit."
+      }
+    },
+    {
+      "start": [
+        1,
+        29
+      ],
+      "asset": "p7",
+      "accent": "vides",
+      "direction": {
+        "camera": "push",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.38,
+        "reason": "Mouvement léger pour illustrer le récit."
+      }
+    },
+    {
+      "start": [
+        2,
+        0
+      ],
+      "asset": "p8",
+      "accent": "diamant",
+      "direction": {
+        "camera": "pull",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.38,
+        "reason": "Mouvement léger pour illustrer le récit."
+      }
+    },
+    {
+      "start": [
+        2,
+        14
+      ],
+      "asset": "p9",
+      "accent": "coordonnées",
+      "direction": {
+        "camera": "push",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.38,
+        "reason": "Mouvement léger pour illustrer le récit."
+      }
+    },
+    {
+      "start": [
+        2,
+        23
+      ],
+      "asset": "p10",
+      "accent": "Angleterre",
+      "direction": {
+        "camera": "drift",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.38,
+        "reason": "Mouvement léger pour illustrer le récit."
+      }
+    },
+    {
+      "start": [
+        2,
+        32
+      ],
+      "asset": "p11",
+      "accent": "Twitter",
+      "direction": {
+        "camera": "pull",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.38,
+        "reason": "Mouvement léger pour illustrer le récit."
+      }
+    },
+    {
+      "start": [
+        2,
+        42
+      ],
+      "asset": "p0",
+      "accent": "fiancés",
+      "direction": {
+        "camera": "pull",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.45,
+        "reason": "Retour à la composition initiale, transition narrative en boucle."
+      }
+    }
+  ]
+}
