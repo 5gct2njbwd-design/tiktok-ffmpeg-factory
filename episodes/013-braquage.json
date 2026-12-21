@@ -1,0 +1,405 @@
+{
+  "version": 4,
+  "format": "short",
+  "flex_timing": true,
+  "id": "013-braquage",
+  "date": "2026-12-21",
+  "title": "Le braquage aux pizzas",
+  "description": "La police encerclait la banque. Les braqueurs, eux, avaient commandé des pizzas. 🍕 #HistoireVraie #Braquage #Argentine #Insolite #fyp",
+  "cover_title": "LE BRAQUAGE",
+  "cover_impact": "AUX PIZZAS",
+  "cover_footer": "ARGENTINE — 2006",
+  "cover_shot": 0,
+  "facts": [
+    {
+      "claim": "La bande prend des otages au Banco Río le 13 janvier 2006. La police encercle la banque.",
+      "verified": true,
+      "url": "https://www.europapress.es/internacional/noticia-argentina-cuatro-ladrones-logran-huir-mantener-secuestradas-23-personas-robar-banco-grupo-santander-20060114113651.html"
+    },
+    {
+      "claim": "Les braqueurs demandent des pizzas lors des négociations.",
+      "verified": true,
+      "url": "https://www.infobae.com/historias/2026/01/13/tengo-algo-groso-en-la-mira-la-genesis-del-robo-del-siglo-y-la-intimidad-del-golpe-que-termino-delatado-por-celos-enfermizos/"
+    },
+    {
+      "claim": "Les voleurs ont rejoint un collecteur et fui sur deux canots pneumatiques avec le butin des coffres.",
+      "verified": true,
+      "url": "https://www.ambito.com/informacion-general/reanudaron-pericias-el-tunel-n3360694"
+    }
+  ],
+  "editorial": {
+    "topic": "Le braquage du Banco Río",
+    "structure": "Demande insolite, siège, découverte de la fuite, retour au téléphone",
+    "hook": "Des pizzas pour des braqueurs encerclés",
+    "experiment": "Boucle sur la commande et musique de polar originale",
+    "beats": [
+      2,
+      4,
+      6,
+      8,
+      10,
+      12
+    ]
+  },
+  "music_lift": 8,
+  "paragraphs": [
+    {
+      "text": "Des pizzas. Voilà ce que les braqueurs réclament au téléphone. On est en Argentine, le treize janvier deux mille six. Plus de deux cents policiers encerclent la banque. À l’intérieur, les clients et les employés sont pris en otage.",
+      "display": [
+        {
+          "start": 15,
+          "count": 1,
+          "word": "13"
+        },
+        {
+          "start": 17,
+          "count": 3,
+          "word": "2006."
+        },
+        {
+          "start": 22,
+          "count": 2,
+          "word": "200"
+        }
+      ]
+    },
+    {
+      "text": "Le négociateur essaie de convaincre les braqueurs de se rendre. Cette commande, elle, laisse croire que le siège va durer. Quand les policiers entrent enfin, ils retrouvent les otages indemnes. Les braqueurs, eux, ont disparu."
+    },
+    {
+      "text": "Au sous-sol, plus d’une centaine de coffres ont été vidés. Et juste à côté, un trou débouche sur un tunnel. Les voleurs se sont enfuis en canots pneumatiques dans les égouts. Pendant que la police surveillait les portes, le butin passait sous leurs pieds. Et pour gagner du temps, qu’est-ce qu’ils avaient commandé ?"
+    }
+  ],
+  "assets": {
+    "p0": {
+      "file": "illustrations/8410608188809c7c74e6537504849a62c7007a966b35c2438a3a1155f43334ea.png",
+      "sha256": "8410608188809c7c74e6537504849a62c7007a966b35c2438a3a1155f43334ea",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p1": {
+      "file": "illustrations/aed5fc1c04a4a34c576d037372f201973c53bd29f884329399ea51f54677d14b.png",
+      "sha256": "aed5fc1c04a4a34c576d037372f201973c53bd29f884329399ea51f54677d14b",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p2": {
+      "file": "illustrations/1cc0d78a6cbfc8bcac9cd6ed0eb7ffb847383e4318865f802bde9578ad247445.png",
+      "sha256": "1cc0d78a6cbfc8bcac9cd6ed0eb7ffb847383e4318865f802bde9578ad247445",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p3": {
+      "file": "illustrations/452151fe1d3624cf2a5bb4f41fe50b6254a6f99e9dce53b6844bfdd3f4dc3cd6.png",
+      "sha256": "452151fe1d3624cf2a5bb4f41fe50b6254a6f99e9dce53b6844bfdd3f4dc3cd6",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p4": {
+      "file": "illustrations/92f64217ec48051ea3a31dbf11bc189359e38d63ccc2126ca88ba1dcbbf962d6.png",
+      "sha256": "92f64217ec48051ea3a31dbf11bc189359e38d63ccc2126ca88ba1dcbbf962d6",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p5": {
+      "file": "illustrations/6411f0306ba4401a6b0d6cbdedc28889249cf02593e5751672d6ed2913bbaa78.png",
+      "sha256": "6411f0306ba4401a6b0d6cbdedc28889249cf02593e5751672d6ed2913bbaa78",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p6": {
+      "file": "illustrations/02c780a0fa7617ff25e4fd9d7b1862853099645aed4879d480c5f345ae16d337.png",
+      "sha256": "02c780a0fa7617ff25e4fd9d7b1862853099645aed4879d480c5f345ae16d337",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p7": {
+      "file": "illustrations/4f1b2b08d4b62769eb3f4bf698a9cc352662d2ee0faf5323c6344cac32db9e03.png",
+      "sha256": "4f1b2b08d4b62769eb3f4bf698a9cc352662d2ee0faf5323c6344cac32db9e03",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p8": {
+      "file": "illustrations/8acd453e54a6ca2b5a784fc6cd28222536d258f003972aa13dfc8df52f4f5663.png",
+      "sha256": "8acd453e54a6ca2b5a784fc6cd28222536d258f003972aa13dfc8df52f4f5663",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p9": {
+      "file": "illustrations/4de653fc855affeaf04a39b6c9bed9fa6b0456e9bdf48a1e082424c7968a525f.png",
+      "sha256": "4de653fc855affeaf04a39b6c9bed9fa6b0456e9bdf48a1e082424c7968a525f",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p10": {
+      "file": "illustrations/c3bd9d10cf13b672db41d91a553fe09fa58cfc998e9a85929b1e4e194987a47c.png",
+      "sha256": "c3bd9d10cf13b672db41d91a553fe09fa58cfc998e9a85929b1e4e194987a47c",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p11": {
+      "file": "illustrations/81bda54d4b6b70e19b6d7a56a20b7b1508a3a8539353decd32334640a3138932.png",
+      "sha256": "81bda54d4b6b70e19b6d7a56a20b7b1508a3a8539353decd32334640a3138932",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    }
+  },
+  "shots": [
+    {
+      "start": [
+        0,
+        0
+      ],
+      "asset": "p0",
+      "accent": "pizzas",
+      "direction": {
+        "camera": "push",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.45,
+        "reason": "Mouvement léger pour illustrer le récit."
+      }
+    },
+    {
+      "start": [
+        0,
+        10
+      ],
+      "asset": "p1",
+      "accent": "Argentine",
+      "direction": {
+        "camera": "drift",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.38,
+        "reason": "Mouvement léger pour illustrer le récit."
+      }
+    },
+    {
+      "start": [
+        0,
+        20
+      ],
+      "asset": "p2",
+      "accent": "policiers",
+      "direction": {
+        "camera": "pull",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.38,
+        "reason": "Mouvement léger pour illustrer le récit."
+      }
+    },
+    {
+      "start": [
+        0,
+        28
+      ],
+      "asset": "p3",
+      "accent": "otage",
+      "direction": {
+        "camera": "push",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.38,
+        "reason": "Mouvement léger pour illustrer le récit."
+      }
+    },
+    {
+      "start": [
+        1,
+        0
+      ],
+      "asset": "p4",
+      "accent": "négociateur",
+      "direction": {
+        "camera": "pan_right",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.38,
+        "reason": "Mouvement léger pour illustrer le récit."
+      }
+    },
+    {
+      "start": [
+        1,
+        10
+      ],
+      "asset": "p5",
+      "accent": "siège",
+      "direction": {
+        "camera": "push",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.38,
+        "reason": "Mouvement léger pour illustrer le récit."
+      }
+    },
+    {
+      "start": [
+        1,
+        20
+      ],
+      "asset": "p6",
+      "accent": "indemnes",
+      "direction": {
+        "camera": "pan_left",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.38,
+        "reason": "Mouvement léger pour illustrer le récit."
+      }
+    },
+    {
+      "start": [
+        1,
+        30
+      ],
+      "asset": "p7",
+      "accent": "disparu",
+      "direction": {
+        "camera": "push",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.38,
+        "reason": "Mouvement léger pour illustrer le récit."
+      }
+    },
+    {
+      "start": [
+        2,
+        0
+      ],
+      "asset": "p8",
+      "accent": "coffres",
+      "direction": {
+        "camera": "pull",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.38,
+        "reason": "Mouvement léger pour illustrer le récit."
+      }
+    },
+    {
+      "start": [
+        2,
+        10
+      ],
+      "asset": "p9",
+      "accent": "tunnel",
+      "direction": {
+        "camera": "push",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.38,
+        "reason": "Mouvement léger pour illustrer le récit."
+      }
+    },
+    {
+      "start": [
+        2,
+        20
+      ],
+      "asset": "p10",
+      "accent": "égouts",
+      "direction": {
+        "camera": "drift",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.38,
+        "reason": "Mouvement léger pour illustrer le récit."
+      }
+    },
+    {
+      "start": [
+        2,
+        31
+      ],
+      "asset": "p11",
+      "accent": "pieds",
+      "direction": {
+        "camera": "pull",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.38,
+        "reason": "Mouvement léger pour illustrer le récit."
+      }
+    },
+    {
+      "start": [
+        2,
+        44
+      ],
+      "asset": "p0",
+      "accent": "commandé",
+      "direction": {
+        "camera": "pull",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.45,
+        "reason": "Retour à la composition initiale, transition narrative en boucle."
+      }
+    }
+  ]
+}

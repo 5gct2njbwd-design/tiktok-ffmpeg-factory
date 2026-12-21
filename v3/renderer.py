@@ -332,6 +332,9 @@ def film(ep, work, media):
     if ep.version == 4:
         from cinematic import soundtrack as cinematic_score
         soundtrack = partial(cinematic_score, scenes=edit["scenes"], lift_at=ep.music_lift)
+    if ep.id == "013-braquage":
+        from v3.polar import polar
+        soundtrack = polar
     mix(tl, work, True, soundtrack=soundtrack, cinematic=ep.version == 4)
     render(edit, tl, media, work, decorate=graphics.decorate)
     return tl, stats
