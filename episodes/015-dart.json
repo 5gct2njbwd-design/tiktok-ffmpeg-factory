@@ -31,7 +31,7 @@
     "topic": "Défense planétaire",
     "structure": "Contradiction, expérience, preuve et retour au centre de contrôle",
     "hook": "La NASA perd sa sonde et l’équipe applaudit.",
-    "experiment": "La question finale ramène au paradoxe initial.",
+    "experiment": "Raccord grammatical sans consigne de relecture.",
     "beats": [
       2,
       4,
@@ -62,7 +62,7 @@
       "text": "Mais la Nasa veut savoir si on peut dévier un astéroïde. Sa cible, Dimorphos, tourne autour d’un autre astéroïde. La caméra de la sonde filme l’approche. Regarde cette photo prise quelques secondes avant la collision. Puis le signal se coupe. La sonde a frappé sa cible."
     },
     {
-      "text": "Reste à savoir si le choc a changé quelque chose. Les télescopes révèlent que Dimorphos boucle désormais son orbite avec plus de trente minutes d’avance sur son ancien horaire. Maintenant, rembobine jusqu’à la seconde où tout bascule."
+      "text": "Reste à savoir si le choc a changé quelque chose. Les télescopes révèlent que Dimorphos boucle désormais son orbite avec plus de trente minutes d’avance sur son ancien horaire. Et c’est exactement pour cette raison que…"
     }
   ],
   "assets": {
@@ -387,7 +387,7 @@
         29
       ],
       "asset": "p0",
-      "accent": "rembobine",
+      "accent": "raison",
       "direction": {
         "camera": "pull",
         "atmosphere": "none",
