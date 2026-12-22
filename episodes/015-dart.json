@@ -1,0 +1,401 @@
+{
+  "version": 4,
+  "format": "short",
+  "flex_timing": true,
+  "id": "015-dart",
+  "date": "2026-12-22",
+  "title": "Le crash que la NASA attendait",
+  "description": "La sonde s’écrase. La salle de contrôle applaudit. Tu savais qu’on avait déjà dévié un astéroïde ? #HistoireVraie #NASA #Espace #DART #fyp",
+  "cover_title": "LA NASA",
+  "cover_impact": "APPLAUDIT",
+  "cover_footer": "MISSION DART — 2022",
+  "cover_shot": 0,
+  "facts": [
+    {
+      "claim": "DART percute Dimorphos le 26 septembre 2022. Premier test de défense planétaire de ce type.",
+      "verified": true,
+      "url": "https://www.nasa.gov/news-release/nasas-dart-mission-hits-asteroid-in-first-ever-planetary-defense-test/"
+    },
+    {
+      "claim": "La période de révolution de Dimorphos a diminué de plus de trente minutes.",
+      "verified": true,
+      "url": "https://science.nasa.gov/image-article/apod-2023-march-9-dart-vs-dimorphos/"
+    },
+    {
+      "claim": "Aucun danger pour la Terre.",
+      "verified": true,
+      "url": "https://nightsky.jpl.nasa.gov/events/22610/"
+    }
+  ],
+  "editorial": {
+    "topic": "Défense planétaire",
+    "structure": "Contradiction, expérience, preuve et retour au centre de contrôle",
+    "hook": "La NASA perd sa sonde et l’équipe applaudit.",
+    "experiment": "La question finale ramène au paradoxe initial.",
+    "beats": [
+      2,
+      4,
+      6,
+      8,
+      10,
+      12
+    ]
+  },
+  "music_lift": 8,
+  "paragraphs": [
+    {
+      "text": "La Nasa vient de perdre sa sonde. Et tout le monde applaudit. Pourquoi fêter un crash à onze millions de kilomètres de la Terre ? En septembre deux mille vingt-deux, notre planète ne risque rien.",
+      "display": [
+        {
+          "start": 1,
+          "count": 1,
+          "word": "NASA"
+        },
+        {
+          "start": 27,
+          "count": 3,
+          "word": "2022,"
+        }
+      ]
+    },
+    {
+      "text": "Mais la Nasa veut savoir si on peut dévier un astéroïde. Sa cible, Dimorphos, tourne autour d’un autre astéroïde. La caméra de la sonde filme l’approche. Regarde cette photo prise quelques secondes avant la collision. Puis le signal se coupe. La sonde a frappé sa cible."
+    },
+    {
+      "text": "Reste à savoir si le choc a changé quelque chose. Les télescopes révèlent que Dimorphos boucle désormais son orbite avec plus de trente minutes d’avance sur son ancien horaire. Maintenant, rembobine jusqu’à la seconde où tout bascule."
+    }
+  ],
+  "assets": {
+    "p0": {
+      "file": "illustrations/c3eaef7cbeb421c0a1c40b11558b3aff0c64ff68a565aaffe07b4aaab0530230.png",
+      "sha256": "c3eaef7cbeb421c0a1c40b11558b3aff0c64ff68a565aaffe07b4aaab0530230",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p1": {
+      "file": "illustrations/5717f358161d60fa2ef311934a0e66a81caed44ab2b126d56107e4c3d53bf818.png",
+      "sha256": "5717f358161d60fa2ef311934a0e66a81caed44ab2b126d56107e4c3d53bf818",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p2": {
+      "file": "illustrations/48559f62e23c259ccad5979c9566b6b6b4fae83f2099d622c82f633c2a9914d1.png",
+      "sha256": "48559f62e23c259ccad5979c9566b6b6b4fae83f2099d622c82f633c2a9914d1",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p3": {
+      "file": "illustrations/5850906d736a2230e4d8c5c3e9e17ce058ad1906cf567c24f66ed2bfdc638f8c.png",
+      "sha256": "5850906d736a2230e4d8c5c3e9e17ce058ad1906cf567c24f66ed2bfdc638f8c",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p4": {
+      "file": "illustrations/e2d32dd8ac6bf6f05e5dc071e324e5fe5ed8ffd67217045609020462d30e3d65.png",
+      "sha256": "e2d32dd8ac6bf6f05e5dc071e324e5fe5ed8ffd67217045609020462d30e3d65",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p5": {
+      "file": "illustrations/3a1f773998b725df17d3c4557cf0d88a39a7baaf7ae914084a31aca751eaa115.png",
+      "sha256": "3a1f773998b725df17d3c4557cf0d88a39a7baaf7ae914084a31aca751eaa115",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p6": {
+      "file": "illustrations/26df3ec12259d37228678b4dea889e604c1c4778ba8640dd64c3fd5fd2bdb06f.png",
+      "sha256": "26df3ec12259d37228678b4dea889e604c1c4778ba8640dd64c3fd5fd2bdb06f",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p7": {
+      "kind": "archive",
+      "media": "image",
+      "commons": "Last image showing all of Dimorphos by DART.png",
+      "provider": "NASA / Johns Hopkins APL",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Last_image_showing_all_of_Dimorphos_by_DART.png#Licensing",
+      "credit": "NASA / Johns Hopkins APL",
+      "page": "https://commons.wikimedia.org/wiki/File:Last_image_showing_all_of_Dimorphos_by_DART.png",
+      "rights_checked": true
+    },
+    "p8": {
+      "file": "illustrations/d47c12a9be2d978fdaa6ce23adce7340014b0f840579fd33e9d65ff7970b560f.png",
+      "sha256": "d47c12a9be2d978fdaa6ce23adce7340014b0f840579fd33e9d65ff7970b560f",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p9": {
+      "file": "illustrations/d55da5c2302b894e831f90de4da1234d3cc9a5ae8b15504c80a4678b59774c22.png",
+      "sha256": "d55da5c2302b894e831f90de4da1234d3cc9a5ae8b15504c80a4678b59774c22",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p10": {
+      "file": "illustrations/eba94c1aeab96a3537b5c4f7d07fe9a9aa3938b4f96688df2c1266cf7ebcc505.png",
+      "sha256": "eba94c1aeab96a3537b5c4f7d07fe9a9aa3938b4f96688df2c1266cf7ebcc505",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p11": {
+      "file": "illustrations/2cd2202f727dfc26748dd456ee7b7db3f1bc69181b41962732b6fb3c901e9e49.png",
+      "sha256": "2cd2202f727dfc26748dd456ee7b7db3f1bc69181b41962732b6fb3c901e9e49",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    }
+  },
+  "shots": [
+    {
+      "start": [
+        0,
+        0
+      ],
+      "asset": "p0",
+      "accent": "sonde",
+      "direction": {
+        "camera": "push",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.45,
+        "reason": "Mouvement léger pour illustrer le récit."
+      }
+    },
+    {
+      "start": [
+        0,
+        7
+      ],
+      "asset": "p2",
+      "accent": "applaudit",
+      "direction": {
+        "camera": "drift",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.38,
+        "reason": "Mouvement léger pour illustrer le récit."
+      }
+    },
+    {
+      "start": [
+        0,
+        12
+      ],
+      "asset": "p1",
+      "accent": "crash",
+      "direction": {
+        "camera": "pull",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.38,
+        "reason": "Mouvement léger pour illustrer le récit."
+      }
+    },
+    {
+      "start": [
+        0,
+        25
+      ],
+      "asset": "p3",
+      "accent": "planète",
+      "direction": {
+        "camera": "push",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.38,
+        "reason": "Mouvement léger pour illustrer le récit."
+      }
+    },
+    {
+      "start": [
+        1,
+        0
+      ],
+      "asset": "p4",
+      "accent": "dévier",
+      "direction": {
+        "camera": "pan_right",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.38,
+        "reason": "Mouvement léger pour illustrer le récit."
+      }
+    },
+    {
+      "start": [
+        1,
+        11
+      ],
+      "asset": "p5",
+      "accent": "Dimorphos",
+      "direction": {
+        "camera": "push",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.38,
+        "reason": "Mouvement léger pour illustrer le récit."
+      }
+    },
+    {
+      "start": [
+        1,
+        19
+      ],
+      "asset": "p6",
+      "accent": "caméra",
+      "direction": {
+        "camera": "pan_left",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.38,
+        "reason": "Mouvement léger pour illustrer le récit."
+      }
+    },
+    {
+      "start": [
+        1,
+        26
+      ],
+      "asset": "p7",
+      "accent": "photo",
+      "direction": {
+        "camera": "push",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.38,
+        "reason": "Laisser le temps de voir le relief de Dimorphos."
+      }
+    },
+    {
+      "start": [
+        1,
+        35
+      ],
+      "asset": "p8",
+      "accent": "signal",
+      "direction": {
+        "camera": "pull",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.38,
+        "reason": "Mouvement léger pour illustrer le récit."
+      }
+    },
+    {
+      "start": [
+        2,
+        0
+      ],
+      "asset": "p9",
+      "accent": "choc",
+      "direction": {
+        "camera": "push",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.38,
+        "reason": "Mouvement léger pour illustrer le récit."
+      }
+    },
+    {
+      "start": [
+        2,
+        10
+      ],
+      "asset": "p10",
+      "accent": "orbite",
+      "direction": {
+        "camera": "drift",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.38,
+        "reason": "Mouvement léger pour illustrer le récit."
+      }
+    },
+    {
+      "start": [
+        2,
+        19
+      ],
+      "asset": "p11",
+      "accent": "minutes",
+      "direction": {
+        "camera": "pull",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.38,
+        "reason": "Mouvement léger pour illustrer le récit."
+      }
+    },
+    {
+      "start": [
+        2,
+        29
+      ],
+      "asset": "p0",
+      "accent": "rembobine",
+      "direction": {
+        "camera": "pull",
+        "atmosphere": "none",
+        "transition": "cut",
+        "sound": "none",
+        "strength": 0.45,
+        "reason": "Retour à la composition initiale, transition narrative en boucle."
+      }
+    }
+  ]
+}

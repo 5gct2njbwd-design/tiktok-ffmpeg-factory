@@ -338,6 +338,9 @@ def film(ep, work, media):
     if ep.id == "014-islande":
         from v3.nordic import nordic
         soundtrack = nordic
+    if ep.id == "015-dart":
+        from v3.orbit import orbit
+        soundtrack = orbit
     mix(tl, work, True, soundtrack=soundtrack, cinematic=ep.version == 4)
     render(edit, tl, media, work, decorate=graphics.decorate)
     return tl, stats
