@@ -349,6 +349,9 @@ def film(ep, work, media):
     if ep.id == "015-dart":
         from v3.orbit import orbit
         soundtrack = orbit
+    if ep.id == "016-hudson":
+        from v3.hudson import hudson
+        soundtrack = hudson
     mix(tl, work, True, soundtrack=soundtrack, cinematic=ep.version == 4)
     render(edit, tl, media, work, decorate=graphics.decorate)
     return tl, stats

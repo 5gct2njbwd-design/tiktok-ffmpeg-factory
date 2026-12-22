@@ -1,0 +1,614 @@
+{
+  "version": 4,
+  "format": "long",
+  "flex_timing": true,
+  "id": "016-hudson",
+  "date": "2026-12-22",
+  "title": "Vol 1549 · Les 35 secondes de l’Hudson",
+  "description": "Le vol 1549 pouvait-il revenir à l’aéroport ? Les enquêteurs ont testé le demi-tour. #HistoireVraie #Aviation #Hudson #fyp",
+  "cover_title": "VOL 1549",
+  "cover_impact": "35 SECONDES",
+  "cover_footer": "NEW YORK • 2009",
+  "cover_shot": 0,
+  "facts": [
+    {
+      "claim": "15 janvier 2009, collision avec des oiseaux, amerrissage sur l’Hudson, 155 survivants.",
+      "verified": true,
+      "url": "https://www.ntsb.gov/investigations/Pages/dca09ma026.aspx"
+    },
+    {
+      "claim": "Le retour immédiat réussit dans certains essais. L’essai avec 35 secondes de délai échoue.",
+      "verified": true,
+      "url": "https://www.ntsb.gov/investigations/accidentreports/reports/aar1003.pdf"
+    },
+    {
+      "claim": "Des bernaches du Canada ont percuté l’avion.",
+      "verified": true,
+      "url": "https://www.smithsonianmag.com/smithsonian-institution/smithsonian-expert-fills-missing-science-behind-movie-sully-180960404/"
+    }
+  ],
+  "editorial": {
+    "topic": "Aviation civile",
+    "hook": "Pourquoi ces passagers attendent sur une aile ?",
+    "structure": "Les rescapés, le choix du fleuve et les essais de retour",
+    "experiment": "Question sur une scène insolite, réponse par le délai humain.",
+    "beats": [
+      2,
+      5,
+      8,
+      11,
+      14,
+      17,
+      20,
+      22
+    ]
+  },
+  "music_lift": 8,
+  "paragraphs": [
+    {
+      "text": "Pourquoi ces passagers attendent sur une aile ? Leur avion vient de se poser sur un fleuve. Pourtant, en simulateur, des pilotes ont réussi à rejoindre une piste. Alors, pourquoi le commandant a choisi l’eau ? Le quinze janvier deux mille neuf, à New York, un Airbus décolle de l’aéroport de La Guardia."
+    },
+    {
+      "text": "Soudain, il traverse un vol de bernaches. Les deux réacteurs perdent presque toute leur puissance. La tour de contrôle propose des pistes. Le commandant juge qu’il ne pourra pas les atteindre. Devant lui, entre les immeubles, il reste le fleuve Hudson. Il aligne l’appareil et descend au ras de l’eau."
+    },
+    {
+      "text": "L’Airbus flotte. Les passagers sortent sur les ailes. Des ferries se détournent pour les récupérer. Les cent cinquante-cinq personnes à bord survivent. Mais les enquêteurs veulent savoir si un retour était possible. Ils font rejouer la scène en simulateur. Dans les essais réussis, les pilotes tournent immédiatement."
+    },
+    {
+      "text": "Ce demi-tour suppose une décision instantanée. Dans le vrai cockpit, il faut comprendre la panne et décider. Alors, pour un essai, on ajoute trente-cinq secondes avant le demi-tour. Cette fois, l’avion n’atteint pas la piste. Et ça répond à une question toute simple."
+    }
+  ],
+  "assets": {
+    "arch": {
+      "kind": "archive",
+      "media": "image",
+      "commons": "US Air Flight 1549 rescue efforts.jpg",
+      "provider": "USACE / Chris Gardner",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:US_Air_Flight_1549_rescue_efforts.jpg#Licensing",
+      "credit": "Chris Gardner / USACE New York District",
+      "page": "https://commons.wikimedia.org/wiki/File:US_Air_Flight_1549_rescue_efforts.jpg",
+      "rights_checked": true
+    },
+    "p0": {
+      "file": "assets/hudson/67f084123f72f0df9e2366e1af2ff44fc35486be3bac835cf61c68bea27a2377.jpg",
+      "sha256": "67f084123f72f0df9e2366e1af2ff44fc35486be3bac835cf61c68bea27a2377",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p1": {
+      "file": "assets/hudson/bcefe9bb3762baf934d55d08dfa263ce4fcb26d378e76a989754b8fc9b4b9c55.jpg",
+      "sha256": "bcefe9bb3762baf934d55d08dfa263ce4fcb26d378e76a989754b8fc9b4b9c55",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p2": {
+      "file": "assets/hudson/e7ed5f684a8bec282d076a0dc51703520f0763e96edf720beb3c075aeb56e8c0.jpg",
+      "sha256": "e7ed5f684a8bec282d076a0dc51703520f0763e96edf720beb3c075aeb56e8c0",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p3": {
+      "file": "assets/hudson/3bfa0b11104dc31089ce69f87522143e03583b9550454d923b95a83bd27ea7b9.jpg",
+      "sha256": "3bfa0b11104dc31089ce69f87522143e03583b9550454d923b95a83bd27ea7b9",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p4": {
+      "file": "assets/hudson/51a72594ab4e7673937c067508576c4af6a3e5359464e618a722a5b9737ca138.jpg",
+      "sha256": "51a72594ab4e7673937c067508576c4af6a3e5359464e618a722a5b9737ca138",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p5": {
+      "file": "assets/hudson/df6399176ca5d0d74e3e26dc8e570d5f6eca4a9f5f588745f0174e90f0a24360.jpg",
+      "sha256": "df6399176ca5d0d74e3e26dc8e570d5f6eca4a9f5f588745f0174e90f0a24360",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p6": {
+      "file": "assets/hudson/27c5ae8f4805600fd0ab0cf2670291c3786ed747555455d8a23f05e9cff5aa4f.jpg",
+      "sha256": "27c5ae8f4805600fd0ab0cf2670291c3786ed747555455d8a23f05e9cff5aa4f",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p7": {
+      "file": "assets/hudson/55b8531372c94a605f5e963f48f1f337f6c236bbf9c0c5d3ba0a22269ae71da8.jpg",
+      "sha256": "55b8531372c94a605f5e963f48f1f337f6c236bbf9c0c5d3ba0a22269ae71da8",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p8": {
+      "file": "assets/hudson/7835cf9d238c182d75459bec85bb1e22b2fc4adb7c1d6b0960b16bf13c27cdc5.jpg",
+      "sha256": "7835cf9d238c182d75459bec85bb1e22b2fc4adb7c1d6b0960b16bf13c27cdc5",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p9": {
+      "file": "assets/hudson/cc22538999664c8329f2732f910f686ac6eda773aa870d42e765c076e8d70089.jpg",
+      "sha256": "cc22538999664c8329f2732f910f686ac6eda773aa870d42e765c076e8d70089",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p10": {
+      "file": "assets/hudson/8bbaf03aad10783f8016e7e583dcd58cef1285e013eb3d01c65df6f65ed40e3c.jpg",
+      "sha256": "8bbaf03aad10783f8016e7e583dcd58cef1285e013eb3d01c65df6f65ed40e3c",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p12": {
+      "file": "assets/hudson/c41588aac78b7c5140219d0c0e240e8da4e58a46a8b5e6d2ceea6019c7c65598.jpg",
+      "sha256": "c41588aac78b7c5140219d0c0e240e8da4e58a46a8b5e6d2ceea6019c7c65598",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p13": {
+      "file": "assets/hudson/16aa8ca9675d3db283365a7de8e417328ff6ed655e2071c4e974cb0b977bad35.jpg",
+      "sha256": "16aa8ca9675d3db283365a7de8e417328ff6ed655e2071c4e974cb0b977bad35",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p14": {
+      "file": "assets/hudson/051e44a2edc32f8f0b55af045683d3635a54ada4e32fbd6ec8c96ef3e8820456.jpg",
+      "sha256": "051e44a2edc32f8f0b55af045683d3635a54ada4e32fbd6ec8c96ef3e8820456",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p15": {
+      "file": "assets/hudson/57526dabd594a1e8f4eb51d45aab3d333ac98d9870442d0ec1c3092c0df8c915.jpg",
+      "sha256": "57526dabd594a1e8f4eb51d45aab3d333ac98d9870442d0ec1c3092c0df8c915",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p16": {
+      "file": "assets/hudson/d101a632596320c8cc0ae179e063b7af53343a948566e4b7edb9ef3c4c4a2621.jpg",
+      "sha256": "d101a632596320c8cc0ae179e063b7af53343a948566e4b7edb9ef3c4c4a2621",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p18": {
+      "file": "assets/hudson/accc889c2472c38a8e1ae682791bfb5ae9e8fc9c024f3cc38382209f1da57233.jpg",
+      "sha256": "accc889c2472c38a8e1ae682791bfb5ae9e8fc9c024f3cc38382209f1da57233",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    }
+  },
+  "shots": [
+    {
+      "start": [
+        0,
+        0
+      ],
+      "asset": "p0",
+      "accent": "aile",
+      "direction": {
+        "camera": "push",
+        "strength": 0.32,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Conserver les détails et la continuité du mouvement."
+      }
+    },
+    {
+      "start": [
+        0,
+        8
+      ],
+      "asset": "p5",
+      "accent": "fleuve",
+      "direction": {
+        "camera": "pull",
+        "strength": 0.32,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Conserver les détails et la continuité du mouvement."
+      }
+    },
+    {
+      "start": [
+        0,
+        17
+      ],
+      "asset": "p1",
+      "accent": "simulateur",
+      "direction": {
+        "camera": "push",
+        "strength": 0.32,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Conserver les détails et la continuité du mouvement."
+      }
+    },
+    {
+      "start": [
+        0,
+        28
+      ],
+      "asset": "p2",
+      "accent": "commandant",
+      "direction": {
+        "camera": "pull",
+        "strength": 0.32,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Conserver les détails et la continuité du mouvement."
+      }
+    },
+    {
+      "start": [
+        0,
+        36
+      ],
+      "asset": "p12",
+      "accent": "york",
+      "direction": {
+        "camera": "push",
+        "strength": 0.32,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Conserver les détails et la continuité du mouvement."
+      }
+    },
+    {
+      "start": [
+        0,
+        45
+      ],
+      "asset": "p8",
+      "accent": "airbus",
+      "direction": {
+        "camera": "pull",
+        "strength": 0.32,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Conserver les détails et la continuité du mouvement."
+      }
+    },
+    {
+      "start": [
+        1,
+        0
+      ],
+      "asset": "p3",
+      "accent": "bernaches",
+      "direction": {
+        "camera": "push",
+        "strength": 0.32,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Conserver les détails et la continuité du mouvement."
+      }
+    },
+    {
+      "start": [
+        1,
+        7
+      ],
+      "asset": "p4",
+      "accent": "puissance",
+      "direction": {
+        "camera": "pull",
+        "strength": 0.32,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Conserver les détails et la continuité du mouvement."
+      }
+    },
+    {
+      "start": [
+        1,
+        15
+      ],
+      "asset": "p10",
+      "accent": "pistes",
+      "direction": {
+        "camera": "push",
+        "strength": 0.32,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Conserver les détails et la continuité du mouvement."
+      }
+    },
+    {
+      "start": [
+        1,
+        22
+      ],
+      "asset": "p9",
+      "accent": "atteindre",
+      "direction": {
+        "camera": "pull",
+        "strength": 0.32,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Conserver les détails et la continuité du mouvement."
+      }
+    },
+    {
+      "start": [
+        1,
+        31
+      ],
+      "asset": "p18",
+      "accent": "hudson",
+      "direction": {
+        "camera": "push",
+        "strength": 0.32,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Conserver les détails et la continuité du mouvement."
+      }
+    },
+    {
+      "start": [
+        1,
+        41
+      ],
+      "asset": "p5",
+      "accent": "descend",
+      "direction": {
+        "camera": "pull",
+        "strength": 0.32,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Conserver les détails et la continuité du mouvement."
+      }
+    },
+    {
+      "start": [
+        2,
+        0
+      ],
+      "asset": "arch",
+      "accent": "ailes",
+      "direction": {
+        "camera": "push",
+        "strength": 0.32,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Conserver les détails et la continuité du mouvement."
+      }
+    },
+    {
+      "start": [
+        2,
+        8
+      ],
+      "asset": "p6",
+      "accent": "ferries",
+      "direction": {
+        "camera": "pull",
+        "strength": 0.32,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Conserver les détails et la continuité du mouvement."
+      }
+    },
+    {
+      "start": [
+        2,
+        15
+      ],
+      "asset": "p7",
+      "accent": "survivent",
+      "direction": {
+        "camera": "push",
+        "strength": 0.32,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Conserver les détails et la continuité du mouvement."
+      }
+    },
+    {
+      "start": [
+        2,
+        22
+      ],
+      "asset": "p13",
+      "accent": "enquêteurs",
+      "direction": {
+        "camera": "pull",
+        "strength": 0.32,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Conserver les détails et la continuité du mouvement."
+      }
+    },
+    {
+      "start": [
+        2,
+        32
+      ],
+      "asset": "p14",
+      "accent": "simulateur",
+      "direction": {
+        "camera": "push",
+        "strength": 0.32,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Conserver les détails et la continuité du mouvement."
+      }
+    },
+    {
+      "start": [
+        2,
+        39
+      ],
+      "asset": "p15",
+      "accent": "immédiatement",
+      "direction": {
+        "camera": "pull",
+        "strength": 0.32,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Conserver les détails et la continuité du mouvement."
+      }
+    },
+    {
+      "start": [
+        3,
+        0
+      ],
+      "asset": "p8",
+      "accent": "instantanée",
+      "direction": {
+        "camera": "push",
+        "strength": 0.32,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Conserver les détails et la continuité du mouvement."
+      }
+    },
+    {
+      "start": [
+        3,
+        6
+      ],
+      "asset": "p2",
+      "accent": "panne",
+      "direction": {
+        "camera": "pull",
+        "strength": 0.32,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Conserver les détails et la continuité du mouvement."
+      }
+    },
+    {
+      "start": [
+        3,
+        17
+      ],
+      "asset": "p16",
+      "accent": "secondes",
+      "direction": {
+        "camera": "push",
+        "strength": 0.32,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Conserver les détails et la continuité du mouvement."
+      }
+    },
+    {
+      "start": [
+        3,
+        28
+      ],
+      "asset": "p8",
+      "accent": "piste",
+      "direction": {
+        "camera": "pull",
+        "strength": 0.32,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Conserver les détails et la continuité du mouvement."
+      }
+    },
+    {
+      "start": [
+        3,
+        35
+      ],
+      "asset": "p0",
+      "accent": "question",
+      "direction": {
+        "camera": "pull",
+        "strength": 0.32,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Conserver les détails et la continuité du mouvement."
+      }
+    }
+  ]
+}
