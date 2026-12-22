@@ -41,10 +41,10 @@
   "music_lift": 8,
   "paragraphs": [
     {
-      "text": "Pourquoi enfermer des graines dans une montagne de l’Arctique ? Au Spitzberg, un tunnel traverse la roche. Au fond, des caisses de semences venues du monde entier. Pendant sept ans, on y dépose des graines. Puis un jour, quelqu’un demande à en sortir."
+      "text": "Pourquoi enfermer des graines dans une montagne de l’Arctique ? Au Spitzberg, une porte donne sur un tunnel creusé dans la roche. Au fond, des caisses de semences venues du monde entier. Pendant sept ans, on y dépose des graines. Puis un jour, quelqu’un demande à en sortir."
     },
     {
-      "text": "La réponse commence en Syrie. Près d’Alep, des chercheurs conservent des milliers de variétés de plantes. Parmi elles, du blé, de l’orge et des lentilles. La guerre complique leur travail. Ils finissent par quitter le site."
+      "text": "La réponse commence en Syrie. Près d’Alep, des chercheurs conservent des milliers de variétés de plantes. Parmi elles, du blé, de l’orge et des lentilles. Quand la guerre éclate, leur travail devient de plus en plus difficile. Ils finissent par quitter le site."
     },
     {
       "text": "Mais avant de partir, ils avaient pris une précaution. Ils avaient envoyé des doubles de leurs graines dans l’Arctique. En septembre deux mille quinze, la réserve enregistre son tout premier retrait. Plus de trente-huit mille échantillons partent pour le Liban et le Maroc. Et là, les chercheurs ouvrent les sachets. Dès le mois de novembre, ils sèment."
@@ -233,7 +233,7 @@
     {
       "start": [
         0,
-        17
+        22
       ],
       "asset": "p2",
       "accent": "caisses",
@@ -249,7 +249,7 @@
     {
       "start": [
         0,
-        27
+        32
       ],
       "asset": "p5",
       "accent": "ans",
@@ -265,7 +265,7 @@
     {
       "start": [
         0,
-        35
+        40
       ],
       "asset": "vault",
       "accent": "sortir",
@@ -345,7 +345,7 @@
     {
       "start": [
         1,
-        30
+        37
       ],
       "asset": "p3",
       "accent": "site",
