@@ -1,0 +1,539 @@
+{
+  "version": 4,
+  "format": "long",
+  "flex_timing": true,
+  "id": "017-svalbard",
+  "date": "2026-12-22",
+  "title": "Le premier retrait du Svalbard",
+  "description": "Pourquoi mettre des graines sous clé dans l’Arctique ? #Svalbard #HistoireVraie #Agriculture #fyp",
+  "cover_title": "LE COFFRE",
+  "cover_impact": "DE L’ARCTIQUE",
+  "cover_footer": "SVALBARD • 2015",
+  "cover_shot": 0,
+  "facts": [
+    {
+      "claim": "Premier retrait en septembre 2015, 38 073 échantillons, semis en novembre puis nouveaux dépôts en 2017.",
+      "verified": true,
+      "url": "https://www.seedvault.no/2017/10/27/icarda-seeds-safe-back-in-lebanon-and-morocco/"
+    },
+    {
+      "claim": "Les doubles venaient de la banque de semences près d’Alep.",
+      "verified": true,
+      "url": "https://www.croptrust.org/news-events/news/article/more-than-50000-seeds-withdrawn-from-seed-vault-1/"
+    }
+  ],
+  "editorial": {
+    "topic": "Patrimoine agricole",
+    "hook": "Pourquoi enfermer des graines dans une montagne à deux pas du pôle Nord ?",
+    "structure": "Du coffre aux champs et retour",
+    "experiment": "Question visuelle plutôt que menace abstraite",
+    "beats": [
+      2,
+      4,
+      7,
+      9,
+      11,
+      13,
+      16,
+      19
+    ]
+  },
+  "music_lift": 8,
+  "paragraphs": [
+    {
+      "text": "Pourquoi enfermer des graines dans une montagne à deux pas du pôle Nord ? Ici, au Spitzberg, une porte donne sur un tunnel creusé dans la roche. Au fond, des caisses de semences venues du monde entier. Pendant sept ans, on y dépose des graines. Puis un jour, quelqu’un demande à en sortir."
+    },
+    {
+      "text": "Pour comprendre cette demande, il faut partir en Syrie. Près d’Alep, des chercheurs conservent des milliers de variétés de plantes. Parmi elles, du blé, de l’orge et des lentilles. Quand la guerre éclate, leur travail devient de plus en plus difficile. Ils finissent par quitter le site."
+    },
+    {
+      "text": "Mais avant de partir, ils avaient pris une précaution. Ils avaient envoyé des doubles de leurs graines dans l’Arctique. En septembre deux mille quinze, la réserve enregistre son tout premier retrait. Plus de trente-huit mille échantillons partent pour le Liban et le Maroc. Et là, les chercheurs ouvrent les sachets. Dès le mois de novembre, ils sèment."
+    },
+    {
+      "text": "Les plantes poussent. L’année suivante, elles donnent de nouvelles graines. Une partie permet de reconstituer les collections sur place. Et en deux mille dix-sept, des milliers de nouveaux échantillons repartent vers le nord. Ce voyage aller-retour répond à une question."
+    }
+  ],
+  "assets": {
+    "vault": {
+      "kind": "archive",
+      "media": "image",
+      "commons": "Svalbard Global Seed Vault (23273281972) (cropped).jpg",
+      "provider": "Frode Ramone",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "credit": "Frode Ramone / CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Svalbard_Global_Seed_Vault_(23273281972)_(cropped).jpg",
+      "rights_checked": true
+    },
+    "snow": {
+      "kind": "archive",
+      "media": "image",
+      "commons": "Svalbard Global Seed Vault (16064027324).jpg",
+      "provider": "Martyn Smith",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "credit": "Martyn Smith / CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Svalbard_Global_Seed_Vault_(16064027324).jpg",
+      "rights_checked": true
+    },
+    "p0": {
+      "file": "assets/svalbard/0e2bd8b95745a3836a8bdb488bd9d87031817da7091054b3585d0e8e19a82411.jpg",
+      "sha256": "0e2bd8b95745a3836a8bdb488bd9d87031817da7091054b3585d0e8e19a82411",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p1": {
+      "file": "assets/svalbard/eb56b17ccd7abba769d54ab856b7e196d62034ca9e0bce4794001af2b7259232.jpg",
+      "sha256": "eb56b17ccd7abba769d54ab856b7e196d62034ca9e0bce4794001af2b7259232",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p2": {
+      "file": "assets/svalbard/fa72bf064615f26c3658844959c74b4833a7f27caf2be2242dc3daab7be2df0f.jpg",
+      "sha256": "fa72bf064615f26c3658844959c74b4833a7f27caf2be2242dc3daab7be2df0f",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p3": {
+      "file": "assets/svalbard/fa8a68db0bac62b051857879db8073805155e8a456ee368d5ac7d51733f79250.jpg",
+      "sha256": "fa8a68db0bac62b051857879db8073805155e8a456ee368d5ac7d51733f79250",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p4": {
+      "file": "assets/svalbard/6bb8708d01991416a4eac5850289fbdd95666f2cb846b97fae729c099ca43193.jpg",
+      "sha256": "6bb8708d01991416a4eac5850289fbdd95666f2cb846b97fae729c099ca43193",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p5": {
+      "file": "assets/svalbard/923426e7e48daa01efb89c26ab4ace54a8aea4db9b9ece86143fef754cac1e64.jpg",
+      "sha256": "923426e7e48daa01efb89c26ab4ace54a8aea4db9b9ece86143fef754cac1e64",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p7": {
+      "file": "assets/svalbard/6f877f9bc5f77ca6edaf811d55097df802f298cf51a3b85469f5f51530f7ba7d.jpg",
+      "sha256": "6f877f9bc5f77ca6edaf811d55097df802f298cf51a3b85469f5f51530f7ba7d",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p8": {
+      "file": "assets/svalbard/032c9c7f3949ce0dd38ead45a2005a9e14ec1cb05e2c29c162570a996e8923c5.jpg",
+      "sha256": "032c9c7f3949ce0dd38ead45a2005a9e14ec1cb05e2c29c162570a996e8923c5",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p9": {
+      "file": "assets/svalbard/8445753f59e8384ac4de5c57f579b28bfdf1f0656c48ff6a5b5dc1a211cdf9c0.jpg",
+      "sha256": "8445753f59e8384ac4de5c57f579b28bfdf1f0656c48ff6a5b5dc1a211cdf9c0",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p10": {
+      "file": "assets/svalbard/cc13eb89ba0b3094d21ad338d175584fb91920bdbf3931417c800667aa539921.jpg",
+      "sha256": "cc13eb89ba0b3094d21ad338d175584fb91920bdbf3931417c800667aa539921",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p11": {
+      "file": "assets/svalbard/38fb02f3b2c8d6a09b04cb91c94bce2b21357db07ba71b0e004fbec9a4b7a2c2.jpg",
+      "sha256": "38fb02f3b2c8d6a09b04cb91c94bce2b21357db07ba71b0e004fbec9a4b7a2c2",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p12": {
+      "file": "assets/svalbard/81b9d91665b1bd384362a267033ec6786a3638cef84289f6f0ae8d6c6d30f393.jpg",
+      "sha256": "81b9d91665b1bd384362a267033ec6786a3638cef84289f6f0ae8d6c6d30f393",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    }
+  },
+  "shots": [
+    {
+      "start": [
+        0,
+        0
+      ],
+      "asset": "p0",
+      "accent": "graines",
+      "direction": {
+        "camera": "push",
+        "strength": 0.3,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Mouvement lent pour préserver les détails."
+      }
+    },
+    {
+      "start": [
+        0,
+        14
+      ],
+      "asset": "p1",
+      "accent": "tunnel",
+      "direction": {
+        "camera": "pull",
+        "strength": 0.3,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Mouvement lent pour préserver les détails."
+      }
+    },
+    {
+      "start": [
+        0,
+        27
+      ],
+      "asset": "p2",
+      "accent": "caisses",
+      "direction": {
+        "camera": "push",
+        "strength": 0.3,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Mouvement lent pour préserver les détails."
+      }
+    },
+    {
+      "start": [
+        0,
+        37
+      ],
+      "asset": "p5",
+      "accent": "ans",
+      "direction": {
+        "camera": "pull",
+        "strength": 0.3,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Mouvement lent pour préserver les détails."
+      }
+    },
+    {
+      "start": [
+        0,
+        45
+      ],
+      "asset": "vault",
+      "accent": "sortir",
+      "direction": {
+        "camera": "push",
+        "strength": 0.3,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Mouvement lent pour préserver les détails."
+      }
+    },
+    {
+      "start": [
+        1,
+        0
+      ],
+      "asset": "p3",
+      "accent": "syrie",
+      "direction": {
+        "camera": "pull",
+        "strength": 0.3,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Mouvement lent pour préserver les détails."
+      }
+    },
+    {
+      "start": [
+        1,
+        9
+      ],
+      "asset": "p9",
+      "accent": "variétés",
+      "direction": {
+        "camera": "push",
+        "strength": 0.3,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Mouvement lent pour préserver les détails."
+      }
+    },
+    {
+      "start": [
+        1,
+        20
+      ],
+      "asset": "p10",
+      "accent": "lentilles",
+      "direction": {
+        "camera": "pull",
+        "strength": 0.3,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Mouvement lent pour préserver les détails."
+      }
+    },
+    {
+      "start": [
+        1,
+        29
+      ],
+      "asset": "p4",
+      "accent": "guerre",
+      "direction": {
+        "camera": "push",
+        "strength": 0.3,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Mouvement lent pour préserver les détails."
+      }
+    },
+    {
+      "start": [
+        1,
+        41
+      ],
+      "asset": "p3",
+      "accent": "site",
+      "direction": {
+        "camera": "pull",
+        "strength": 0.3,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Mouvement lent pour préserver les détails."
+      }
+    },
+    {
+      "start": [
+        2,
+        0
+      ],
+      "asset": "p11",
+      "accent": "précaution",
+      "direction": {
+        "camera": "push",
+        "strength": 0.3,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Mouvement lent pour préserver les détails."
+      }
+    },
+    {
+      "start": [
+        2,
+        9
+      ],
+      "asset": "p5",
+      "accent": "doubles",
+      "direction": {
+        "camera": "pull",
+        "strength": 0.3,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Mouvement lent pour préserver les détails."
+      }
+    },
+    {
+      "start": [
+        2,
+        19
+      ],
+      "asset": "snow",
+      "accent": "retrait",
+      "direction": {
+        "camera": "push",
+        "strength": 0.3,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Mouvement lent pour préserver les détails."
+      }
+    },
+    {
+      "start": [
+        2,
+        31
+      ],
+      "asset": "p12",
+      "accent": "échantillons",
+      "direction": {
+        "camera": "pull",
+        "strength": 0.3,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Mouvement lent pour préserver les détails."
+      }
+    },
+    {
+      "start": [
+        2,
+        43
+      ],
+      "asset": "p7",
+      "accent": "sachets",
+      "direction": {
+        "camera": "push",
+        "strength": 0.3,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Mouvement lent pour préserver les détails."
+      }
+    },
+    {
+      "start": [
+        2,
+        50
+      ],
+      "asset": "p9",
+      "accent": "sèment",
+      "direction": {
+        "camera": "pull",
+        "strength": 0.3,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Mouvement lent pour préserver les détails."
+      }
+    },
+    {
+      "start": [
+        3,
+        0
+      ],
+      "asset": "p8",
+      "accent": "poussent",
+      "direction": {
+        "camera": "push",
+        "strength": 0.3,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Mouvement lent pour préserver les détails."
+      }
+    },
+    {
+      "start": [
+        3,
+        3
+      ],
+      "asset": "p10",
+      "accent": "graines",
+      "direction": {
+        "camera": "pull",
+        "strength": 0.3,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Mouvement lent pour préserver les détails."
+      }
+    },
+    {
+      "start": [
+        3,
+        10
+      ],
+      "asset": "p11",
+      "accent": "collections",
+      "direction": {
+        "camera": "push",
+        "strength": 0.3,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Mouvement lent pour préserver les détails."
+      }
+    },
+    {
+      "start": [
+        3,
+        19
+      ],
+      "asset": "p2",
+      "accent": "nord",
+      "direction": {
+        "camera": "pull",
+        "strength": 0.3,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Mouvement lent pour préserver les détails."
+      }
+    },
+    {
+      "start": [
+        3,
+        33
+      ],
+      "asset": "p0",
+      "accent": "question",
+      "direction": {
+        "camera": "pull",
+        "strength": 0.3,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Mouvement lent pour préserver les détails."
+      }
+    }
+  ],
+  "speed": 1.1
+}
