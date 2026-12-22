@@ -26,7 +26,7 @@ def camera(img, point, progress, direction, *, foreground=None):
     top = np.clip(y*h*scale-H/2+dy, 0, h*scale-H)
     mat = np.float32([[scale,0,-left],[0,scale,-top]])
     def warp(source, m):
-        return cv.warpAffine(source,m,(W,H),flags=cv.INTER_LINEAR,borderMode=cv.BORDER_REPLICATE)
+        return cv.warpAffine(source,m,(W,H),flags=cv.INTER_CUBIC,borderMode=cv.BORDER_REPLICATE)
     if foreground is None:
         return warp(img,mat)
     bg, alpha = foreground

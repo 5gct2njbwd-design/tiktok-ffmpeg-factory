@@ -175,7 +175,7 @@ def finish_timeline(ep, pcm, anchors, words, missing, opening, work, adaptive=Fa
     count = word_count(narration(ep))
     wpm = count * 60 / duration
     flex = getattr(ep, "flex_timing", False)
-    low, high = (30,55) if flex else (35,45) if ep.format == "short" else (61,75)
+    low, high = (56,65) if flex and ep.format == "long" else (30,55) if flex else (35,45) if ep.format == "short" else (61,75)
     require(low <= duration <= high, f"durée {duration:.2f} s hors de {low}–{high} s")
     wpm_low,wpm_high = (145,235) if flex else (165,195) if ep.format == "short" else (170,185)
     require(wpm_low <= wpm <= wpm_high, f"débit {wpm:.2f} hors de {wpm_low}–{wpm_high} mots/min")
@@ -253,6 +253,14 @@ def prepare(ep, work):
                 else a.provider or "Création originale"
             )
             info = probe(src, a.media)
+            if ep.flex_timing and ep.format == "long" and a.kind in ("reconstruction", "illustration") and a.media == "image":
+                with Image.open(src) as original:
+                    w, h = original.size
+                    if a.crop:
+                        x, y, x2, y2 = a.crop
+                        w, h = x2-x, y2-y
+                    require(w >= 864 and h >= 1536 and original.mode != "P",
+                            f"Plan {i+1}: fournir un original portrait HD en couleurs complètes, sans planche")
             if a.crop:
                 with Image.open(src) as im:
                     require(

@@ -46,7 +46,7 @@ def streams(path, total, *, excerpt=False, short=False, flex_timing=False):
     require(a["codec_name"] == "aac" and int(a["sample_rate"]) == 48000, "format audio")
     require(abs(float(a["duration"]) - total / FPS) < 0.05, "décalage de durée audio")
     seconds = float(meta["format"]["duration"])
-    low, high = (15, 20) if excerpt else ((30,55.05) if flex_timing else (35,45.05) if short else (60, 90.001))
+    low, high = (15, 20) if excerpt else ((56,65.05) if flex_timing and not short else (30,55.05) if flex_timing else (35,45.05) if short else (60, 90.001))
     require(low <= seconds <= high and abs(seconds - total / FPS) < 0.05, "durée")
     require(int(v.get("nb_frames", 0)) == total, "nombre d’images")
     require(v.get("sample_aspect_ratio", "1:1") in ("1:1", "N/A"), "pixels non carrés")
