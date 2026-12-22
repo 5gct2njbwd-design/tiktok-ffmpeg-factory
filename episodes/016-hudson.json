@@ -49,10 +49,10 @@
       "text": "Pourquoi ces passagers attendent sur une aile ? Leur avion vient de se poser sur un fleuve. Pourtant, en simulateur, des pilotes ont réussi à rejoindre une piste. Alors, pourquoi le commandant a choisi l’eau ? Le quinze janvier deux mille neuf, à New York, un Airbus décolle de l’aéroport de La Guardia."
     },
     {
-      "text": "Soudain, il traverse un vol de bernaches. Les deux réacteurs perdent presque toute leur puissance. La tour de contrôle propose des pistes. Le commandant juge qu’il ne pourra pas les atteindre. Devant lui, entre les immeubles, il reste le fleuve Hudson. Il aligne l’appareil et descend au ras de l’eau."
+      "text": "À peine une minute et demie après le décollage, il traverse un vol de bernaches. Les deux réacteurs perdent presque toute leur puissance. La tour de contrôle propose des pistes à La Guardia, puis dans le New Jersey. Le commandant juge qu’il ne pourra pas les atteindre. Devant lui, entre les immeubles, il reste le fleuve Hudson. Il aligne l’appareil et descend au ras de l’eau."
     },
     {
-      "text": "L’Airbus flotte. Les passagers sortent sur les ailes. Des ferries se détournent pour les récupérer. Les cent cinquante-cinq personnes à bord survivent. Mais les enquêteurs veulent savoir si un retour était possible. Ils font rejouer la scène en simulateur. Dans les essais réussis, les pilotes tournent immédiatement."
+      "text": "L’Airbus flotte. Les passagers sortent sur les ailes. Des ferries se détournent pour les récupérer. Les cent cinquante passagers et les cinq membres d’équipage survivent. Mais les enquêteurs veulent savoir si un retour était possible. Ils font rejouer la scène en simulateur. Dans les essais réussis, les pilotes tournent immédiatement."
     },
     {
       "text": "Ce demi-tour suppose une décision instantanée. Dans le vrai cockpit, il faut comprendre la panne et décider. Alors, pour un essai, on ajoute trente-cinq secondes avant le demi-tour. Cette fois, l’avion n’atteint pas la piste. Et ça répond à une question toute simple."
@@ -357,7 +357,7 @@
     {
       "start": [
         1,
-        7
+        15
       ],
       "asset": "p4",
       "accent": "puissance",
@@ -373,7 +373,7 @@
     {
       "start": [
         1,
-        15
+        23
       ],
       "asset": "p10",
       "accent": "pistes",
@@ -389,7 +389,7 @@
     {
       "start": [
         1,
-        22
+        38
       ],
       "asset": "p9",
       "accent": "atteindre",
@@ -405,7 +405,7 @@
     {
       "start": [
         1,
-        31
+        47
       ],
       "asset": "p18",
       "accent": "hudson",
@@ -421,7 +421,7 @@
     {
       "start": [
         1,
-        41
+        57
       ],
       "asset": "p5",
       "accent": "descend",
@@ -485,7 +485,7 @@
     {
       "start": [
         2,
-        22
+        25
       ],
       "asset": "p13",
       "accent": "enquêteurs",
@@ -501,7 +501,7 @@
     {
       "start": [
         2,
-        32
+        35
       ],
       "asset": "p14",
       "accent": "simulateur",
@@ -517,7 +517,7 @@
     {
       "start": [
         2,
-        39
+        42
       ],
       "asset": "p15",
       "accent": "immédiatement",
@@ -610,5 +610,6 @@
         "reason": "Conserver les détails et la continuité du mouvement."
       }
     }
-  ]
+  ],
+  "speed": 1.1
 }
