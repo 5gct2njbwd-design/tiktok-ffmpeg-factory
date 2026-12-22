@@ -1,0 +1,528 @@
+{
+  "version": 4,
+  "format": "long",
+  "flex_timing": true,
+  "id": "018-suez",
+  "date": "2026-12-22",
+  "title": "La pelleteuse de Suez",
+  "description": "Que pouvait faire cette pelleteuse face à un géant de 400 mètres ? #Suez #EverGiven #HistoireVraie #fyp",
+  "cover_title": "SEULE FACE",
+  "cover_impact": "AU GÉANT",
+  "cover_footer": "SUEZ • 2021",
+  "cover_shot": 0,
+  "facts": [
+    {
+      "claim": "Treize remorqueurs et environ trente mille mètres cubes de sable dragués.",
+      "verified": true,
+      "url": "https://terramare.boskalis.com/en/uutiset/grounded-container-vessel-ever-given-successfully-refloated-in-the-suez-canal/"
+    },
+    {
+      "claim": "Échouement du 23 mars 2021 dans le canal de Suez.",
+      "verified": true,
+      "url": "https://marineindustrynews.co.uk/wp-content/uploads/2023/07/Final-Investigation-Report-Ever-Given-23-March-2021.pdf"
+    }
+  ],
+  "editorial": {
+    "topic": "Transport maritime",
+    "hook": "Cette pelleteuse paraît minuscule. Pourtant, elle creuse au bon endroit.",
+    "structure": "Du godet à la proue",
+    "experiment": "Contraste de taille. Autres accroches envisagées : Une pelleteuse contre quatre cents mètres de coque ? / Ces traits sur l’eau sont des navires à l’arrêt.",
+    "beats": [
+      2,
+      4,
+      5,
+      9,
+      11,
+      13,
+      16,
+      19
+    ]
+  },
+  "music_lift": 8,
+  "paragraphs": [
+    {
+      "text": "Cette pelleteuse paraît minuscule. Pourtant, elle creuse au bon endroit. Le vingt-trois mars deux mille vingt et un, en Égypte, l’Ever Given se met en travers du canal de Suez. Ce porte-conteneurs mesure quatre cents mètres de long. Sa proue s’enfonce dans la berge."
+    },
+    {
+      "text": "Sur cette image satellite, regarde les petits traits sur l’eau. Ce sont des navires à l’entrée du canal. Pendant ce temps, un homme creuse sous cet énorme mur d’acier. Sa photo fait le tour du monde. Mais qu’est-ce qu’il peut faire, tout seul, contre un tel géant ?"
+    },
+    {
+      "text": "En fait, il ne travaille pas seul. Depuis l’eau, des remorqueurs tirent sur le navire. Et sous la surface, une autre machine entre en jeu. Une drague aspire le sable autour de la proue. Au total, les équipes retirent environ trente mille mètres cubes de sable. Treize remorqueurs participent à l’opération."
+    },
+    {
+      "text": "Le vingt-neuf mars, l’arrière du bateau commence à pivoter. Mais l’avant reste coincé. Dans l’après-midi, la proue se dégage enfin. Six jours après l’échouement, le géant flotte à nouveau. Et pour comprendre ce qui le retenait, regarde bien où mord le godet."
+    }
+  ],
+  "assets": {
+    "p0": {
+      "file": "assets/suez/e52504fb180bac811130a8d74cd022cbf0923cda6f891bfe56836eea4bad38d7.jpg",
+      "sha256": "e52504fb180bac811130a8d74cd022cbf0923cda6f891bfe56836eea4bad38d7",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p1": {
+      "file": "assets/suez/1c4feacf6370602e3b50e126409a3d2fe96ab53ba58e82882479ea5b1cc66a35.jpg",
+      "sha256": "1c4feacf6370602e3b50e126409a3d2fe96ab53ba58e82882479ea5b1cc66a35",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p2": {
+      "file": "assets/suez/558f1ec84f55a9723d2c55fdad9243d0a1644bfca92e1eeaa1bdd0de095ebc5e.jpg",
+      "sha256": "558f1ec84f55a9723d2c55fdad9243d0a1644bfca92e1eeaa1bdd0de095ebc5e",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p3": {
+      "file": "assets/suez/4f959c076c4b7e4ed39b0b9169bb80f6bc0ef804ff2756788ffd670b0cd64bca.jpg",
+      "sha256": "4f959c076c4b7e4ed39b0b9169bb80f6bc0ef804ff2756788ffd670b0cd64bca",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p4": {
+      "file": "assets/suez/2c2e0eca586ed67e061537a80e59841a333d6b99bc2fd3ba2896206136ffbb81.jpg",
+      "sha256": "2c2e0eca586ed67e061537a80e59841a333d6b99bc2fd3ba2896206136ffbb81",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p5": {
+      "file": "assets/suez/46290a0c1720b108c3a4715529e5a9fb1a320005dcdf7c6f4ab89524807ca3e5.jpg",
+      "sha256": "46290a0c1720b108c3a4715529e5a9fb1a320005dcdf7c6f4ab89524807ca3e5",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p6": {
+      "file": "assets/suez/298db07c67eff5cf7bd62c37b3b942c862b4d9357b3e1390e743dc27620a9e58.jpg",
+      "sha256": "298db07c67eff5cf7bd62c37b3b942c862b4d9357b3e1390e743dc27620a9e58",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p7": {
+      "file": "assets/suez/c3e940540587a4f0a80a528872fff82231c27c2313c046b2727977eadd612880.jpg",
+      "sha256": "c3e940540587a4f0a80a528872fff82231c27c2313c046b2727977eadd612880",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p8": {
+      "file": "assets/suez/9579e3aaf4722449f3d7e18bccd49be75de9742bc3a5c752f0cd64f6d671063c.jpg",
+      "sha256": "9579e3aaf4722449f3d7e18bccd49be75de9742bc3a5c752f0cd64f6d671063c",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p9": {
+      "file": "assets/suez/8a2275dd1ac643dba1175d855369239d4267edbdb33460aea0882696a0e319b6.jpg",
+      "sha256": "8a2275dd1ac643dba1175d855369239d4267edbdb33460aea0882696a0e319b6",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p10": {
+      "file": "assets/suez/e2d681df2ee89d9bd09ddf9a64666af6020136b5aac853d164dd67893b8b888d.jpg",
+      "sha256": "e2d681df2ee89d9bd09ddf9a64666af6020136b5aac853d164dd67893b8b888d",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p11": {
+      "file": "assets/suez/f22aab8c315cd610e3cda3e506fad9915feab7de5c20ddc955f76951541a69c2.jpg",
+      "sha256": "f22aab8c315cd610e3cda3e506fad9915feab7de5c20ddc955f76951541a69c2",
+      "kind": "reconstruction",
+      "media": "image",
+      "provider": "Reconstitution IA",
+      "license": "Original",
+      "credit": "Les Marges de l’Histoire · ChatGPT Images",
+      "rights_checked": true
+    },
+    "p12": {
+      "kind": "archive",
+      "media": "image",
+      "commons": "Traffic Jam on the Suez Canal as seen by Landsat 8.jpg",
+      "provider": "NASA • Landsat 8",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Traffic_Jam_on_the_Suez_Canal_as_seen_by_Landsat_8.jpg#Licensing",
+      "credit": "NASA Earth Observatory / Lauren Dauphin, Joshua Stevens / USGS",
+      "page": "https://commons.wikimedia.org/wiki/File:Traffic_Jam_on_the_Suez_Canal_as_seen_by_Landsat_8.jpg",
+      "rights_checked": true
+    }
+  },
+  "shots": [
+    {
+      "start": [
+        0,
+        0
+      ],
+      "asset": "p0",
+      "accent": "pelleteuse",
+      "direction": {
+        "camera": "push",
+        "strength": 0.3,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Mouvement lent pour préserver les détails."
+      }
+    },
+    {
+      "start": [
+        0,
+        10
+      ],
+      "asset": "p8",
+      "accent": "vingt-trois",
+      "direction": {
+        "camera": "pull",
+        "strength": 0.3,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Mouvement lent pour préserver les détails."
+      }
+    },
+    {
+      "start": [
+        0,
+        20
+      ],
+      "asset": "p1",
+      "accent": "travers",
+      "direction": {
+        "camera": "push",
+        "strength": 0.3,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Mouvement lent pour préserver les détails."
+      }
+    },
+    {
+      "start": [
+        0,
+        30
+      ],
+      "asset": "p5",
+      "accent": "porte-conteneurs",
+      "direction": {
+        "camera": "pull",
+        "strength": 0.3,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Mouvement lent pour préserver les détails."
+      }
+    },
+    {
+      "start": [
+        0,
+        38
+      ],
+      "asset": "p2",
+      "accent": "s’enfonce",
+      "direction": {
+        "camera": "push",
+        "strength": 0.3,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Mouvement lent pour préserver les détails."
+      }
+    },
+    {
+      "start": [
+        1,
+        0
+      ],
+      "asset": "p12",
+      "accent": "satellite",
+      "direction": {
+        "camera": "pull",
+        "strength": 0.3,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Mouvement lent pour préserver les détails."
+      }
+    },
+    {
+      "start": [
+        1,
+        10
+      ],
+      "asset": "p3",
+      "accent": "l’entrée",
+      "direction": {
+        "camera": "push",
+        "strength": 0.3,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Mouvement lent pour préserver les détails."
+      }
+    },
+    {
+      "start": [
+        1,
+        18
+      ],
+      "asset": "p0",
+      "accent": "d’acier",
+      "direction": {
+        "camera": "pull",
+        "strength": 0.3,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Mouvement lent pour préserver les détails."
+      }
+    },
+    {
+      "start": [
+        1,
+        29
+      ],
+      "asset": "p10",
+      "accent": "monde",
+      "direction": {
+        "camera": "push",
+        "strength": 0.3,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Mouvement lent pour préserver les détails."
+      }
+    },
+    {
+      "start": [
+        1,
+        36
+      ],
+      "asset": "p1",
+      "accent": "qu’est-ce",
+      "direction": {
+        "camera": "pull",
+        "strength": 0.3,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Mouvement lent pour préserver les détails."
+      }
+    },
+    {
+      "start": [
+        2,
+        0
+      ],
+      "asset": "p7",
+      "accent": "travaille",
+      "direction": {
+        "camera": "push",
+        "strength": 0.3,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Mouvement lent pour préserver les détails."
+      }
+    },
+    {
+      "start": [
+        2,
+        7
+      ],
+      "asset": "p4",
+      "accent": "remorqueurs",
+      "direction": {
+        "camera": "pull",
+        "strength": 0.3,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Mouvement lent pour préserver les détails."
+      }
+    },
+    {
+      "start": [
+        2,
+        15
+      ],
+      "asset": "p11",
+      "accent": "surface",
+      "direction": {
+        "camera": "push",
+        "strength": 0.3,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Mouvement lent pour préserver les détails."
+      }
+    },
+    {
+      "start": [
+        2,
+        25
+      ],
+      "asset": "p6",
+      "accent": "drague",
+      "direction": {
+        "camera": "pull",
+        "strength": 0.3,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Mouvement lent pour préserver les détails."
+      }
+    },
+    {
+      "start": [
+        2,
+        34
+      ],
+      "asset": "p2",
+      "accent": "retirent",
+      "direction": {
+        "camera": "push",
+        "strength": 0.3,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Mouvement lent pour préserver les détails."
+      }
+    },
+    {
+      "start": [
+        2,
+        46
+      ],
+      "asset": "p7",
+      "accent": "l’opération",
+      "direction": {
+        "camera": "pull",
+        "strength": 0.3,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Mouvement lent pour préserver les détails."
+      }
+    },
+    {
+      "start": [
+        3,
+        0
+      ],
+      "asset": "p1",
+      "accent": "vingt-neuf",
+      "direction": {
+        "camera": "push",
+        "strength": 0.3,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Mouvement lent pour préserver les détails."
+      }
+    },
+    {
+      "start": [
+        3,
+        9
+      ],
+      "asset": "p4",
+      "accent": "l’avant",
+      "direction": {
+        "camera": "pull",
+        "strength": 0.3,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Mouvement lent pour préserver les détails."
+      }
+    },
+    {
+      "start": [
+        3,
+        13
+      ],
+      "asset": "p11",
+      "accent": "l’après-midi",
+      "direction": {
+        "camera": "push",
+        "strength": 0.3,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Mouvement lent pour préserver les détails."
+      }
+    },
+    {
+      "start": [
+        3,
+        20
+      ],
+      "asset": "p9",
+      "accent": "l’échouement",
+      "direction": {
+        "camera": "pull",
+        "strength": 0.3,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Mouvement lent pour préserver les détails."
+      }
+    },
+    {
+      "start": [
+        3,
+        29
+      ],
+      "asset": "p0",
+      "accent": "comprendre",
+      "direction": {
+        "camera": "pull",
+        "strength": 0.3,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Mouvement lent pour préserver les détails."
+      }
+    }
+  ],
+  "speed": 1.1
+}

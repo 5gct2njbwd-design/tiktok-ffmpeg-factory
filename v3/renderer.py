@@ -355,6 +355,9 @@ def film(ep, work, media):
     if ep.id == "017-svalbard":
         from v3.frost import frost
         soundtrack = frost
+    if ep.id == "018-suez":
+        from v3.harbor import harbor
+        soundtrack = harbor
     mix(tl, work, True, soundtrack=soundtrack, cinematic=ep.version == 4)
     render(edit, tl, media, work, decorate=graphics.decorate)
     return tl, stats
