@@ -53,7 +53,7 @@
       "text": "Pour irriguer le coton, on détourne l’eau des fleuves. Elle arrive dans les cultures. Pendant ce temps, le lac continue de s’évaporer. En deux mille neuf, cette partie est presque sèche. Et là, surprise. Un an après, elle se remplit à nouveau."
     },
     {
-      "text": "Alors, la mer est sauvée ? Regarde bien. Août deux mille quatorze. Le bassin oriental du sud est à sec. Mais tout en haut, une autre histoire se joue. Tu vois cette ligne au bord de l’eau ? En deux mille cinq, le Kazakhstan termine une digue."
+      "text": "Alors, la mer est sauvée ? Regarde bien. Août deux mille quatorze. Le bassin oriental du sud est à sec. Mais tout en haut, une autre histoire se joue. Regarde cette petite poche, tout au nord. En deux mille cinq, le Kazakhstan termine une digue."
     },
     {
       "text": "Elle retient au nord une partie de l’eau du Syr-Daria. Résultat, le niveau remonte de quatre mètres. L’eau devient moins salée. Des poissons d’eau douce peuvent à nouveau y vivre. Et pourtant, quelle image garde-t-on de cette mer ? Souvent, celle-ci."
@@ -106,18 +106,6 @@
       "license": "Public domain",
       "license_url": "https://science.nasa.gov/earth/earth-observatory/image-use-policy/",
       "credit": "NASA MODIS · recadrage 2000",
-      "rights_checked": true
-    },
-    "p18": {
-      "file": "assets/aral/10fd8ea5a68673d2a058bd76197f9f9bc97934ab89bac060a8be9f473febb983.jpg",
-      "sha256": "10fd8ea5a68673d2a058bd76197f9f9bc97934ab89bac060a8be9f473febb983",
-      "kind": "archive",
-      "media": "image",
-      "provider": "Bruce Allardice CC BY-SA 2.0",
-      "page": "https://commons.wikimedia.org/wiki/File:Karakalpakstan_Kyzyl_Qala_Cotton_Picking.jpg",
-      "license": "CC BY-SA 2.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
-      "credit": "Bruce Allardice · recadrage 18",
       "rights_checked": true
     },
     "p2003": {
@@ -216,18 +204,6 @@
       "credit": "NASA MODIS · recadrage 2016",
       "rights_checked": true
     },
-    "p38": {
-      "file": "assets/aral/442bd9c3e71babd880e9aee8fbacf82a6970a4972d31f0747235d6154f107144.jpg",
-      "sha256": "442bd9c3e71babd880e9aee8fbacf82a6970a4972d31f0747235d6154f107144",
-      "kind": "archive",
-      "media": "image",
-      "provider": "ESA Sentinel-2",
-      "page": "https://commons.wikimedia.org/wiki/File:Dike_Kokaral_2021-05-08_Sentinel-2_L2A_True_color.jpg",
-      "license": "Attribution",
-      "license_url": "https://commons.wikimedia.org/wiki/File:Dike_Kokaral_2021-05-08_Sentinel-2_L2A_True_color.jpg#Licensing",
-      "credit": "Contains modified Copernicus Sentinel data 2021",
-      "rights_checked": true
-    },
     "p2011": {
       "file": "assets/aral/0aec1af0a8bff5b91ffacb55700fa7c34d18fb2070152ffe25a836bef7067742.jpg",
       "sha256": "0aec1af0a8bff5b91ffacb55700fa7c34d18fb2070152ffe25a836bef7067742",
@@ -252,16 +228,52 @@
       "credit": "NASA MODIS · recadrage 2017",
       "rights_checked": true
     },
-    "p36": {
-      "file": "assets/aral/d6e2afcb0387ce3a4d560197964d2293d0c2702a1eb8f41e81324a57df1499a7.jpg",
-      "sha256": "d6e2afcb0387ce3a4d560197964d2293d0c2702a1eb8f41e81324a57df1499a7",
+    "p2001": {
+      "file": "assets/aral/809c875c81cfaf5870d69d83b5398cdc8416c4ae4f3ab6a976b927e13153ed3d.jpg",
+      "sha256": "809c875c81cfaf5870d69d83b5398cdc8416c4ae4f3ab6a976b927e13153ed3d",
       "kind": "archive",
       "media": "image",
-      "provider": "dpp_emye CC BY-SA 2.0",
-      "page": "https://commons.wikimedia.org/wiki/File:Kazakh_fisherman_Aralsk.jpg",
-      "license": "CC BY-SA 2.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
-      "credit": "dpp_emye · recadrage 36",
+      "provider": "NASA MODIS 2001",
+      "page": "https://science.nasa.gov/earth/earth-observatory/world-of-change/aral-sea/all-images/",
+      "license": "Public domain",
+      "license_url": "https://science.nasa.gov/earth/earth-observatory/image-use-policy/",
+      "credit": "NASA MODIS · recadrage 2001",
+      "rights_checked": true
+    },
+    "p2004": {
+      "file": "assets/aral/c50d65887516959ca78a1fef00c300ff3f9927f67c6c6267f1df0e26d6ad26e4.jpg",
+      "sha256": "c50d65887516959ca78a1fef00c300ff3f9927f67c6c6267f1df0e26d6ad26e4",
+      "kind": "archive",
+      "media": "image",
+      "provider": "NASA MODIS 2004",
+      "page": "https://science.nasa.gov/earth/earth-observatory/world-of-change/aral-sea/all-images/",
+      "license": "Public domain",
+      "license_url": "https://science.nasa.gov/earth/earth-observatory/image-use-policy/",
+      "credit": "NASA MODIS · recadrage 2004",
+      "rights_checked": true
+    },
+    "p2008": {
+      "file": "assets/aral/b12235dc82140667bea3966047df5ed742077ce9a7f4f368bc75fe6e662d106c.jpg",
+      "sha256": "b12235dc82140667bea3966047df5ed742077ce9a7f4f368bc75fe6e662d106c",
+      "kind": "archive",
+      "media": "image",
+      "provider": "NASA MODIS 2008",
+      "page": "https://science.nasa.gov/earth/earth-observatory/world-of-change/aral-sea/all-images/",
+      "license": "Public domain",
+      "license_url": "https://science.nasa.gov/earth/earth-observatory/image-use-policy/",
+      "credit": "NASA MODIS · recadrage 2008",
+      "rights_checked": true
+    },
+    "p2013": {
+      "file": "assets/aral/9c8c7d367702ad021b11b5102b59ff30c7997b6c4012d7d99eb9bfd9044b032e.jpg",
+      "sha256": "9c8c7d367702ad021b11b5102b59ff30c7997b6c4012d7d99eb9bfd9044b032e",
+      "kind": "archive",
+      "media": "image",
+      "provider": "NASA MODIS 2013",
+      "page": "https://science.nasa.gov/earth/earth-observatory/world-of-change/aral-sea/all-images/",
+      "license": "Public domain",
+      "license_url": "https://science.nasa.gov/earth/earth-observatory/image-use-policy/",
+      "credit": "NASA MODIS · recadrage 2013",
       "rights_checked": true
     }
   },
@@ -335,7 +347,7 @@
         0,
         44
       ],
-      "asset": "p18",
+      "asset": "p2001",
       "accent": "champs",
       "direction": {
         "camera": "push",
@@ -479,8 +491,8 @@
         2,
         29
       ],
-      "asset": "p38",
-      "accent": "eau",
+      "asset": "p2004",
+      "accent": "nord",
       "direction": {
         "camera": "pull",
         "strength": 0.3,
@@ -511,7 +523,7 @@
         3,
         0
       ],
-      "asset": "p38",
+      "asset": "p2008",
       "accent": "Syr-Daria",
       "direction": {
         "camera": "pull",
@@ -559,7 +571,7 @@
         3,
         21
       ],
-      "asset": "p36",
+      "asset": "p2013",
       "accent": "vivre",
       "direction": {
         "camera": "push",
