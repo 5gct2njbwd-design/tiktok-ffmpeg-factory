@@ -1,0 +1,648 @@
+{
+  "version": 4,
+  "format": "long",
+  "flex_timing": true,
+  "id": "021-endeavour",
+  "date": "2026-12-23",
+  "title": "Endeavour dans les rues de Los Angeles",
+  "description": "Qui conduisait la navette au milieu de Los Angeles ? 📷 NASA, Carla Cioffi et Bill Ingalls #Endeavour #NASA #LosAngeles #HistoireVraie #fyp",
+  "cover_title": "UNE NAVETTE",
+  "cover_impact": "DANS LA RUE",
+  "cover_footer": "LOS ANGELES",
+  "cover_shot": 0,
+  "facts": [
+    {
+      "claim": "Mission 26 après 25 vols",
+      "url": "https://store.californiasciencecenter.org/products/mission-26-standard-pin",
+      "verified": true
+    },
+    {
+      "claim": "Trajet de douze miles, envergure de 78 pieds",
+      "url": "https://www.cbsnews.com/news/after-slow-final-voyage-endeavour-at-new-home/",
+      "verified": true
+    },
+    {
+      "claim": "Quatre véhicules au joystick",
+      "url": "https://www.motortrend.com/news/2012-toyota-tundra-tows-endeavour-toward-california-science-center-275519",
+      "verified": true
+    },
+    {
+      "claim": "Grue et fils électriques",
+      "url": "https://images.nasa.gov/details/201210120010HQ",
+      "verified": true
+    }
+  ],
+  "editorial": {
+    "topic": "Endeavour",
+    "structure": "Carrefour, obstacles, conducteur à pied, regard des voisins",
+    "hook": "Une navette dans la rue. Mais qui la conduit ?",
+    "experiment": "Le carrefour rend le paradoxe immédiatement visible. Alternatives envisagées. Pourquoi cette grue soulève-t-elle des câbles ? / Comment faire tourner une navette au carrefour ?",
+    "beats": [
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18
+    ]
+  },
+  "music_lift": 8,
+  "paragraphs": [
+    {
+      "text": "Une navette dans la rue. Mais qui la conduit ? Regarde bien. Il y a deux cyclistes derrière elle. En octobre deux mille douze, Endeavour quitte l’aéroport de Los Angeles. Voici les pneus de son dernier atterrissage. Cette fois, elle rejoint un musée, à une vingtaine de kilomètres."
+    },
+    {
+      "text": "Et là, un détail complique sérieusement le trajet. Ses ailes font près de vingt-quatre mètres d’un bout à l’autre. Imagine le premier arbre au bord du trottoir. Pour les câbles électriques, regarde en haut de la photo. Une grue les soulève pour laisser passer la queue."
+    },
+    {
+      "text": "Même devant le marchand de donuts, la navette passe au ralenti. Mais reviens à la question du départ. Sous le nez, des rangées de roues. Et la cabine ? Cherche le conducteur tout en bas de l’image. Tu vois cet homme sur la chaussée ? C’est lui, avec sa télécommande."
+    },
+    {
+      "text": "Avec un joystick, il dirige quatre véhicules sous la navette. Après vingt-cinq missions dans l’espace, Endeavour vient de réussir la vingt-sixième. Et pour y assister, ces voisins avaient une place de rêve. D’habitude, pour la voir, il fallait lever les yeux. Ce matin-là, en regardant en bas, ils ont vu…"
+    }
+  ],
+  "assets": {
+    "p38": {
+      "file": "assets/endeavour/4794de0e39cc018284ed0cc448a0fd72902b8e3e76f5666a066d2bff68ab5d0f.jpg",
+      "sha256": "4794de0e39cc018284ed0cc448a0fd72902b8e3e76f5666a066d2bff68ab5d0f",
+      "kind": "archive",
+      "media": "image",
+      "provider": "NASA/Carla Cioffi",
+      "page": "https://images.nasa.gov/details/201210120029HQ",
+      "license": "Public domain",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "credit": "NASA/Carla Cioffi · 201210120029HQ",
+      "rights_checked": true
+    },
+    "p40": {
+      "file": "assets/endeavour/02905b9ddb8a81e04d888fa0ec8701fca734ac9d73742375619762043799d8fd.jpg",
+      "sha256": "02905b9ddb8a81e04d888fa0ec8701fca734ac9d73742375619762043799d8fd",
+      "kind": "archive",
+      "media": "image",
+      "provider": "NASA/Carla Cioffi",
+      "page": "https://images.nasa.gov/details/201210120022HQ",
+      "license": "Public domain",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "credit": "NASA/Carla Cioffi · 201210120022HQ",
+      "rights_checked": true
+    },
+    "p7": {
+      "file": "assets/endeavour/6483ab1acd072403f66265c585eb31379f1cdaac81d44ebec3ed005f7862c603.jpg",
+      "sha256": "6483ab1acd072403f66265c585eb31379f1cdaac81d44ebec3ed005f7862c603",
+      "kind": "archive",
+      "media": "image",
+      "provider": "NASA/Carla Cioffi",
+      "page": "https://images.nasa.gov/details/201210120017HQ",
+      "license": "Public domain",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "credit": "NASA/Carla Cioffi · 201210120017HQ",
+      "rights_checked": true
+    },
+    "p24": {
+      "file": "assets/endeavour/4d8e8e3ee7dd406afb1d244c24c33c90f1e982ed93402ed2b237439eeaaadd3f.jpg",
+      "sha256": "4d8e8e3ee7dd406afb1d244c24c33c90f1e982ed93402ed2b237439eeaaadd3f",
+      "kind": "archive",
+      "media": "image",
+      "provider": "NASA/Bill Ingalls",
+      "page": "https://images.nasa.gov/details/201210300016HQ",
+      "license": "Public domain",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "credit": "NASA/Bill Ingalls · 201210300016HQ",
+      "rights_checked": true
+    },
+    "p29": {
+      "file": "assets/endeavour/e31ff9f36aa46a43bb48d13e89ea9d9c9732910c4834ba9105fdf446f44f1ce9.jpg",
+      "sha256": "e31ff9f36aa46a43bb48d13e89ea9d9c9732910c4834ba9105fdf446f44f1ce9",
+      "kind": "archive",
+      "media": "image",
+      "provider": "NASA/Bill Ingalls",
+      "page": "https://images.nasa.gov/details/201210300009HQ",
+      "license": "Public domain",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "credit": "NASA/Bill Ingalls · 201210300009HQ",
+      "rights_checked": true
+    },
+    "p43": {
+      "file": "assets/endeavour/2e092aed69802f3638e56a6bce18c21d530b0573f5fd29201b46fd86b3a09eaf.jpg",
+      "sha256": "2e092aed69802f3638e56a6bce18c21d530b0573f5fd29201b46fd86b3a09eaf",
+      "kind": "archive",
+      "media": "image",
+      "provider": "NASA/Carla Cioffi",
+      "page": "https://images.nasa.gov/details/201210120023HQ",
+      "license": "Public domain",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "credit": "NASA/Carla Cioffi · 201210120023HQ",
+      "rights_checked": true
+    },
+    "p39": {
+      "file": "assets/endeavour/74bd5ebfbbd7da6f725de21c503db84bf63dfbc140efc3a9ea372af1b01da457.jpg",
+      "sha256": "74bd5ebfbbd7da6f725de21c503db84bf63dfbc140efc3a9ea372af1b01da457",
+      "kind": "archive",
+      "media": "image",
+      "provider": "NASA/Carla Cioffi",
+      "page": "https://images.nasa.gov/details/201210120020HQ",
+      "license": "Public domain",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "credit": "NASA/Carla Cioffi · 201210120020HQ",
+      "rights_checked": true
+    },
+    "p52": {
+      "file": "assets/endeavour/a843243c1e2ca4ebd0ad54096e43fc5c1b4a619811aa0786408f9d07d8444ba3.jpg",
+      "sha256": "a843243c1e2ca4ebd0ad54096e43fc5c1b4a619811aa0786408f9d07d8444ba3",
+      "kind": "archive",
+      "media": "image",
+      "provider": "NASA/Carla Cioffi",
+      "page": "https://images.nasa.gov/details/201210130021HQ",
+      "license": "Public domain",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "credit": "NASA/Carla Cioffi · 201210130021HQ",
+      "rights_checked": true
+    },
+    "p44": {
+      "file": "assets/endeavour/7ab77bfa2d40470c589f42bd3906a4811a61d384e31b901451e4cf5b7bde0b4c.jpg",
+      "sha256": "7ab77bfa2d40470c589f42bd3906a4811a61d384e31b901451e4cf5b7bde0b4c",
+      "kind": "archive",
+      "media": "image",
+      "provider": "NASA/Carla Cioffi",
+      "page": "https://images.nasa.gov/details/201210120010HQ",
+      "license": "Public domain",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "credit": "NASA/Carla Cioffi · 201210120010HQ",
+      "rights_checked": true
+    },
+    "p41": {
+      "file": "assets/endeavour/ed573564b3caf0d1b3602ee6114587c3ace03a8afccb9f96de89865a4b30c90a.jpg",
+      "sha256": "ed573564b3caf0d1b3602ee6114587c3ace03a8afccb9f96de89865a4b30c90a",
+      "kind": "archive",
+      "media": "image",
+      "provider": "NASA/Carla Cioffi",
+      "page": "https://images.nasa.gov/details/201210120009HQ",
+      "license": "Public domain",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "credit": "NASA/Carla Cioffi · 201210120009HQ",
+      "rights_checked": true
+    },
+    "p46": {
+      "file": "assets/endeavour/dbd0e4a84cafbec08b2db37359b469f081de1db5561ac9b381ac8dfe8232b293.jpg",
+      "sha256": "dbd0e4a84cafbec08b2db37359b469f081de1db5561ac9b381ac8dfe8232b293",
+      "kind": "archive",
+      "media": "image",
+      "provider": "NASA/Carla Cioffi",
+      "page": "https://images.nasa.gov/details/201210120007HQ",
+      "license": "Public domain",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "credit": "NASA/Carla Cioffi · 201210120007HQ",
+      "rights_checked": true
+    },
+    "p5": {
+      "file": "assets/endeavour/15f00986c27d723a53ed0554ea89c2724f261be29f16b69538d3b6d42c3d61f2.jpg",
+      "sha256": "15f00986c27d723a53ed0554ea89c2724f261be29f16b69538d3b6d42c3d61f2",
+      "kind": "archive",
+      "media": "image",
+      "provider": "NASA/Carla Cioffi",
+      "page": "https://images.nasa.gov/details/201210130019HQ",
+      "license": "Public domain",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "credit": "NASA/Carla Cioffi · 201210130019HQ",
+      "rights_checked": true
+    },
+    "p3": {
+      "file": "assets/endeavour/f0cf1ab97f90edf77baac3b050238ad8277783cd4a0321c01c12a7a5cf3035dc.jpg",
+      "sha256": "f0cf1ab97f90edf77baac3b050238ad8277783cd4a0321c01c12a7a5cf3035dc",
+      "kind": "archive",
+      "media": "image",
+      "provider": "NASA/Carla Cioffi",
+      "page": "https://images.nasa.gov/details/201210130027HQ",
+      "license": "Public domain",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "credit": "NASA/Carla Cioffi · 201210130027HQ",
+      "rights_checked": true
+    },
+    "p6": {
+      "file": "assets/endeavour/a764ae31391a8ead8be2224d685ad5421fbe78774f5007a13bc601e0ddc0b0c0.jpg",
+      "sha256": "a764ae31391a8ead8be2224d685ad5421fbe78774f5007a13bc601e0ddc0b0c0",
+      "kind": "archive",
+      "media": "image",
+      "provider": "NASA/Carla Cioffi",
+      "page": "https://images.nasa.gov/details/201210130015HQ",
+      "license": "Public domain",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "credit": "NASA/Carla Cioffi · 201210130015HQ",
+      "rights_checked": true
+    },
+    "p2": {
+      "file": "assets/endeavour/4f6c53959a691f9d43bcaad016dc2bb44532c2f34e125cb949e83d2557fb9b1e.jpg",
+      "sha256": "4f6c53959a691f9d43bcaad016dc2bb44532c2f34e125cb949e83d2557fb9b1e",
+      "kind": "archive",
+      "media": "image",
+      "provider": "NASA/Bill Ingalls",
+      "page": "https://images.nasa.gov/details/201210120003HQ",
+      "license": "Public domain",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "credit": "NASA/Bill Ingalls · 201210120003HQ",
+      "rights_checked": true
+    },
+    "p4": {
+      "file": "assets/endeavour/087ca349fc79ba17ebb586d787d92b08adf0194560afd88bbf9b45f7c43dba0b.jpg",
+      "sha256": "087ca349fc79ba17ebb586d787d92b08adf0194560afd88bbf9b45f7c43dba0b",
+      "kind": "archive",
+      "media": "image",
+      "provider": "NASA/Carla Cioffi",
+      "page": "https://images.nasa.gov/details/201210120027HQ",
+      "license": "Public domain",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "credit": "NASA/Carla Cioffi · 201210120027HQ",
+      "rights_checked": true
+    },
+    "p1": {
+      "file": "assets/endeavour/1664cfaaf5957da460cbe1fcd6d315faa55cde79fa7adb546a650987b5dd21ea.jpg",
+      "sha256": "1664cfaaf5957da460cbe1fcd6d315faa55cde79fa7adb546a650987b5dd21ea",
+      "kind": "archive",
+      "media": "image",
+      "provider": "NASA/Bill Ingalls",
+      "page": "https://images.nasa.gov/details/201210120004HQ",
+      "license": "Public domain",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "credit": "NASA/Bill Ingalls · 201210120004HQ",
+      "rights_checked": true
+    },
+    "p42": {
+      "file": "assets/endeavour/a9ac71629e12a61a5631d7ca099423763852a40aba6aa112f8bfe3726f51ad13.jpg",
+      "sha256": "a9ac71629e12a61a5631d7ca099423763852a40aba6aa112f8bfe3726f51ad13",
+      "kind": "archive",
+      "media": "image",
+      "provider": "NASA/Carla Cioffi",
+      "page": "https://images.nasa.gov/details/201210120006HQ",
+      "license": "Public domain",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "credit": "NASA/Carla Cioffi · 201210120006HQ",
+      "rights_checked": true
+    },
+    "p50": {
+      "file": "assets/endeavour/3b4bfe59ab6ebbd255b595f5620a080099a96f68a0d54e39ed2c392feaa1b8c2.jpg",
+      "sha256": "3b4bfe59ab6ebbd255b595f5620a080099a96f68a0d54e39ed2c392feaa1b8c2",
+      "kind": "archive",
+      "media": "image",
+      "provider": "NASA/Carla Cioffi",
+      "page": "https://images.nasa.gov/details/201210130017HQ",
+      "license": "Public domain",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "credit": "NASA/Carla Cioffi · 201210130017HQ",
+      "rights_checked": true
+    },
+    "p51": {
+      "file": "assets/endeavour/71d929d2bdc8b3d6e7319d5b755c9c26fd77d01d9098e370964dc2f8a05ec387.jpg",
+      "sha256": "71d929d2bdc8b3d6e7319d5b755c9c26fd77d01d9098e370964dc2f8a05ec387",
+      "kind": "archive",
+      "media": "image",
+      "provider": "NASA/Carla Cioffi",
+      "page": "https://images.nasa.gov/details/201210130001HQ",
+      "license": "Public domain",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "credit": "NASA/Carla Cioffi · 201210130001HQ",
+      "rights_checked": true
+    }
+  },
+  "shots": [
+    {
+      "start": [
+        0,
+        0
+      ],
+      "asset": "p38",
+      "accent": "conduit",
+      "direction": {
+        "camera": "push",
+        "strength": 0.3,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Mouvement lent pour préserver les détails."
+      }
+    },
+    {
+      "start": [
+        0,
+        10
+      ],
+      "asset": "p40",
+      "accent": "elle",
+      "direction": {
+        "camera": "pull",
+        "strength": 0.3,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Mouvement lent pour préserver les détails."
+      }
+    },
+    {
+      "start": [
+        0,
+        19
+      ],
+      "asset": "p7",
+      "accent": "Angeles",
+      "direction": {
+        "camera": "push",
+        "strength": 0.3,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Mouvement lent pour préserver les détails."
+      }
+    },
+    {
+      "start": [
+        0,
+        30
+      ],
+      "asset": "p24",
+      "accent": "atterrissage",
+      "direction": {
+        "camera": "pull",
+        "strength": 0.3,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Mouvement lent pour préserver les détails."
+      }
+    },
+    {
+      "start": [
+        0,
+        37
+      ],
+      "asset": "p29",
+      "accent": "kilomètres",
+      "direction": {
+        "camera": "push",
+        "strength": 0.3,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Mouvement lent pour préserver les détails."
+      }
+    },
+    {
+      "start": [
+        1,
+        0
+      ],
+      "asset": "p43",
+      "accent": "trajet",
+      "direction": {
+        "camera": "pull",
+        "strength": 0.3,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Mouvement lent pour préserver les détails."
+      }
+    },
+    {
+      "start": [
+        1,
+        8
+      ],
+      "asset": "p39",
+      "accent": "lautre",
+      "direction": {
+        "camera": "push",
+        "strength": 0.3,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Mouvement lent pour préserver les détails."
+      }
+    },
+    {
+      "start": [
+        1,
+        19
+      ],
+      "asset": "p52",
+      "accent": "trottoir",
+      "direction": {
+        "camera": "pull",
+        "strength": 0.3,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Mouvement lent pour préserver les détails."
+      }
+    },
+    {
+      "start": [
+        1,
+        27
+      ],
+      "asset": "p44",
+      "accent": "photo",
+      "direction": {
+        "camera": "push",
+        "strength": 0.3,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Mouvement lent pour préserver les détails."
+      }
+    },
+    {
+      "start": [
+        1,
+        37
+      ],
+      "asset": "p41",
+      "accent": "queue",
+      "direction": {
+        "camera": "pull",
+        "strength": 0.3,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Mouvement lent pour préserver les détails."
+      }
+    },
+    {
+      "start": [
+        2,
+        0
+      ],
+      "asset": "p46",
+      "accent": "ralenti",
+      "direction": {
+        "camera": "push",
+        "strength": 0.3,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Mouvement lent pour préserver les détails."
+      }
+    },
+    {
+      "start": [
+        2,
+        11
+      ],
+      "asset": "p5",
+      "accent": "départ",
+      "direction": {
+        "camera": "pull",
+        "strength": 0.3,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Mouvement lent pour préserver les détails."
+      }
+    },
+    {
+      "start": [
+        2,
+        18
+      ],
+      "asset": "p3",
+      "accent": "cabine",
+      "direction": {
+        "camera": "push",
+        "strength": 0.3,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Mouvement lent pour préserver les détails."
+      }
+    },
+    {
+      "start": [
+        2,
+        29
+      ],
+      "asset": "p6",
+      "accent": "limage",
+      "direction": {
+        "camera": "pull",
+        "strength": 0.3,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Mouvement lent pour préserver les détails."
+      }
+    },
+    {
+      "start": [
+        2,
+        37
+      ],
+      "asset": "p2",
+      "accent": "chaussée",
+      "direction": {
+        "camera": "push",
+        "strength": 0.3,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Mouvement lent pour préserver les détails."
+      }
+    },
+    {
+      "start": [
+        2,
+        45
+      ],
+      "asset": "p4",
+      "accent": "télécommande",
+      "direction": {
+        "camera": "pull",
+        "strength": 0.3,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Mouvement lent pour préserver les détails."
+      }
+    },
+    {
+      "start": [
+        3,
+        0
+      ],
+      "asset": "p1",
+      "accent": "navette",
+      "direction": {
+        "camera": "push",
+        "strength": 0.3,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Mouvement lent pour préserver les détails."
+      }
+    },
+    {
+      "start": [
+        3,
+        10
+      ],
+      "asset": "p42",
+      "accent": "vingt-sixième",
+      "direction": {
+        "camera": "pull",
+        "strength": 0.3,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Mouvement lent pour préserver les détails."
+      }
+    },
+    {
+      "start": [
+        3,
+        21
+      ],
+      "asset": "p50",
+      "accent": "rêve",
+      "direction": {
+        "camera": "push",
+        "strength": 0.3,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Mouvement lent pour préserver les détails."
+      }
+    },
+    {
+      "start": [
+        3,
+        32
+      ],
+      "asset": "p51",
+      "accent": "yeux",
+      "direction": {
+        "camera": "pull",
+        "strength": 0.3,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Mouvement lent pour préserver les détails."
+      }
+    },
+    {
+      "start": [
+        3,
+        41
+      ],
+      "asset": "p38",
+      "accent": "vu",
+      "direction": {
+        "camera": "pull",
+        "strength": 0.3,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Mouvement lent pour préserver les détails."
+      }
+    }
+  ],
+  "speed": 1.12
+}
