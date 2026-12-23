@@ -1,0 +1,607 @@
+{
+  "version": 4,
+  "format": "long",
+  "flex_timing": true,
+  "id": "020-aral",
+  "date": "2026-12-23",
+  "title": "La mer d’Aral, deux destins",
+  "description": "Pourquoi l’eau revient-elle au nord ? #MerDAral #Kazakhstan #Geographie #HistoireVraie #fyp",
+  "cover_title": "UN BATEAU",
+  "cover_impact": "À SEC",
+  "cover_footer": "MER D’ARAL",
+  "cover_shot": 0,
+  "facts": [
+    {
+      "claim": "Bassin oriental du sud asséché en août 2014",
+      "verified": true,
+      "url": "https://science.nasa.gov/earth/earth-observatory/the-aral-sea-loses-its-eastern-lobe-84437/"
+    },
+    {
+      "claim": "Niveau au nord relevé de quatre mètres",
+      "verified": true,
+      "url": "https://documents1.worldbank.org/curated/en/545591468269996472/pdf/573810AR0SOPE0101public10BOX353754B.pdf"
+    },
+    {
+      "claim": "Digue de 2005",
+      "verified": true,
+      "url": "https://science.nasa.gov/earth/earth-observatory/the-variable-sea-92169/"
+    }
+  ],
+  "editorial": {
+    "topic": "Mer d’Aral",
+    "structure": "Épave, coton, bassin oriental, digue au nord",
+    "hook": "Un bateau à sec. Et cet homme marche au fond d’un lac.",
+    "experiment": "Preuve visuelle immédiate comme Ships in the Desert. Deux alternatives envisagées. Comment une mer peut-elle disparaître et remonter en même temps ? / Ce trait sur la carte a changé le destin des pêcheurs.",
+    "beats": [
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18
+    ]
+  },
+  "music_lift": 8,
+  "paragraphs": [
+    {
+      "text": "Un bateau à sec. Et cet homme marche au fond d’un lac. Ici, au Kazakhstan, on pouvait prendre la mer. La mer d’Aral, c’était le quatrième plus grand lac du monde. Sur cette image de deux mille, regarde la grande étendue verte à droite. Le premier indice pousse dans les champs."
+    },
+    {
+      "text": "Pour irriguer le coton, on détourne l’eau des fleuves. Elle arrive dans les cultures. Pendant ce temps, le lac continue de s’évaporer. En deux mille neuf, cette partie est presque sèche. Et là, surprise. Un an après, elle se remplit à nouveau."
+    },
+    {
+      "text": "Alors, la mer est sauvée ? Regarde bien. Août deux mille quatorze. Le bassin oriental du sud est à sec. Mais tout en haut, une autre histoire se joue. Tu vois cette ligne au bord de l’eau ? En deux mille cinq, le Kazakhstan termine une digue."
+    },
+    {
+      "text": "Elle retient au nord une partie de l’eau du Syr-Daria. Résultat, le niveau remonte de quatre mètres. L’eau devient moins salée. Des poissons d’eau douce peuvent à nouveau y vivre. Et pourtant, quelle image garde-t-on de cette mer ? Souvent, celle-ci."
+    }
+  ],
+  "assets": {
+    "p34": {
+      "file": "assets/aral/64c36e5130b0cfae7784a13d3cc9d4b89807f5450fc8610dc16819f219276926.jpg",
+      "sha256": "64c36e5130b0cfae7784a13d3cc9d4b89807f5450fc8610dc16819f219276926",
+      "kind": "archive",
+      "media": "image",
+      "provider": "Staecker",
+      "page": "https://commons.wikimedia.org/wiki/File:Aralship2.jpg",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Aralship2.jpg#Licensing",
+      "credit": "Staecker · recadrage 34",
+      "rights_checked": true
+    },
+    "p35": {
+      "file": "assets/aral/05eb374450d55def560124a68713aff38cc56546152e3957a1f2711b74f17fe7.jpg",
+      "sha256": "05eb374450d55def560124a68713aff38cc56546152e3957a1f2711b74f17fe7",
+      "kind": "archive",
+      "media": "image",
+      "provider": "Staecker",
+      "page": "https://commons.wikimedia.org/wiki/File:AralskHarbor.jpg",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:AralskHarbor.jpg#Licensing",
+      "credit": "Staecker · recadrage 35",
+      "rights_checked": true
+    },
+    "p20": {
+      "file": "assets/aral/1e1ae55c62bffd75f893e67df8f504f07a6e9841cb41200a2e849ec96cf36d31.jpg",
+      "sha256": "1e1ae55c62bffd75f893e67df8f504f07a6e9841cb41200a2e849ec96cf36d31",
+      "kind": "archive",
+      "media": "image",
+      "provider": "NASA",
+      "page": "https://commons.wikimedia.org/wiki/File:Aral_Sea%2C_1964_NASA_space_image.jpg",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Aral_Sea%2C_1964_NASA_space_image.jpg#Licensing",
+      "credit": "NASA · recadrage 20",
+      "rights_checked": true
+    },
+    "p2000": {
+      "file": "assets/aral/6ac37bc00d5ae6b17eed20d0643a8f8d7eb5978e962be9e55c548ea41b42d154.jpg",
+      "sha256": "6ac37bc00d5ae6b17eed20d0643a8f8d7eb5978e962be9e55c548ea41b42d154",
+      "kind": "archive",
+      "media": "image",
+      "provider": "NASA MODIS 2000",
+      "page": "https://science.nasa.gov/earth/earth-observatory/world-of-change/aral-sea/all-images/",
+      "license": "Public domain",
+      "license_url": "https://science.nasa.gov/earth/earth-observatory/image-use-policy/",
+      "credit": "NASA MODIS · recadrage 2000",
+      "rights_checked": true
+    },
+    "p18": {
+      "file": "assets/aral/10fd8ea5a68673d2a058bd76197f9f9bc97934ab89bac060a8be9f473febb983.jpg",
+      "sha256": "10fd8ea5a68673d2a058bd76197f9f9bc97934ab89bac060a8be9f473febb983",
+      "kind": "archive",
+      "media": "image",
+      "provider": "Bruce Allardice CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Karakalpakstan_Kyzyl_Qala_Cotton_Picking.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "credit": "Bruce Allardice · recadrage 18",
+      "rights_checked": true
+    },
+    "p2003": {
+      "file": "assets/aral/ed9c206d24a9d319beadc0a39a39d98199b574c4e51322aea679f6b6d9898812.jpg",
+      "sha256": "ed9c206d24a9d319beadc0a39a39d98199b574c4e51322aea679f6b6d9898812",
+      "kind": "archive",
+      "media": "image",
+      "provider": "NASA MODIS 2003",
+      "page": "https://science.nasa.gov/earth/earth-observatory/world-of-change/aral-sea/all-images/",
+      "license": "Public domain",
+      "license_url": "https://science.nasa.gov/earth/earth-observatory/image-use-policy/",
+      "credit": "NASA MODIS · recadrage 2003",
+      "rights_checked": true
+    },
+    "p2005": {
+      "file": "assets/aral/a639b3b14664520c078ffaf72140ee6772d2d7a11b1b917885551f7d5bc880f5.jpg",
+      "sha256": "a639b3b14664520c078ffaf72140ee6772d2d7a11b1b917885551f7d5bc880f5",
+      "kind": "archive",
+      "media": "image",
+      "provider": "NASA MODIS 2005",
+      "page": "https://science.nasa.gov/earth/earth-observatory/world-of-change/aral-sea/all-images/",
+      "license": "Public domain",
+      "license_url": "https://science.nasa.gov/earth/earth-observatory/image-use-policy/",
+      "credit": "NASA MODIS · recadrage 2005",
+      "rights_checked": true
+    },
+    "p2007": {
+      "file": "assets/aral/759546be7c00e76798e7d2f1d527e2e6bd1371900b517a2681e6af1175ea0346.jpg",
+      "sha256": "759546be7c00e76798e7d2f1d527e2e6bd1371900b517a2681e6af1175ea0346",
+      "kind": "archive",
+      "media": "image",
+      "provider": "NASA MODIS 2007",
+      "page": "https://science.nasa.gov/earth/earth-observatory/world-of-change/aral-sea/all-images/",
+      "license": "Public domain",
+      "license_url": "https://science.nasa.gov/earth/earth-observatory/image-use-policy/",
+      "credit": "NASA MODIS · recadrage 2007",
+      "rights_checked": true
+    },
+    "p23": {
+      "file": "assets/aral/da108037d5c16eccfd45cda69ed731db5c55f97f6bcbcc7e7e8211d929476a2f.jpg",
+      "sha256": "da108037d5c16eccfd45cda69ed731db5c55f97f6bcbcc7e7e8211d929476a2f",
+      "kind": "archive",
+      "media": "image",
+      "provider": "NASA/Jesse Allen",
+      "page": "https://commons.wikimedia.org/wiki/File:Aral_Sea_Continues_to_Shrink%2C_August_2009.jpg",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Aral_Sea_Continues_to_Shrink%2C_August_2009.jpg#Licensing",
+      "credit": "NASA/Jesse Allen · recadrage 23",
+      "rights_checked": true
+    },
+    "p24": {
+      "file": "assets/aral/a7546c1f4fd4f594e14fa79d0c322d852c9d6e27ab1539382d5f76937f87b796.jpg",
+      "sha256": "a7546c1f4fd4f594e14fa79d0c322d852c9d6e27ab1539382d5f76937f87b796",
+      "kind": "archive",
+      "media": "image",
+      "provider": "NASA/Jesse Allen",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Shrinking_Aral_Sea_Recovers_2010.jpg",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:The_Shrinking_Aral_Sea_Recovers_2010.jpg#Licensing",
+      "credit": "NASA/Jesse Allen · recadrage 24",
+      "rights_checked": true
+    },
+    "p2012": {
+      "file": "assets/aral/067e7f4357cccc01aa443dd7fd4943d7097dd8911275d5b12a47194cdfc5c660.jpg",
+      "sha256": "067e7f4357cccc01aa443dd7fd4943d7097dd8911275d5b12a47194cdfc5c660",
+      "kind": "archive",
+      "media": "image",
+      "provider": "NASA MODIS 2012",
+      "page": "https://science.nasa.gov/earth/earth-observatory/world-of-change/aral-sea/all-images/",
+      "license": "Public domain",
+      "license_url": "https://science.nasa.gov/earth/earth-observatory/image-use-policy/",
+      "credit": "NASA MODIS · recadrage 2012",
+      "rights_checked": true
+    },
+    "p2014": {
+      "file": "assets/aral/9400fc5d9575da6b0b72f627a83c7407ca4fd7016f4008eadf2642419f5f35e8.jpg",
+      "sha256": "9400fc5d9575da6b0b72f627a83c7407ca4fd7016f4008eadf2642419f5f35e8",
+      "kind": "archive",
+      "media": "image",
+      "provider": "NASA MODIS 2014",
+      "page": "https://science.nasa.gov/earth/earth-observatory/world-of-change/aral-sea/all-images/",
+      "license": "Public domain",
+      "license_url": "https://science.nasa.gov/earth/earth-observatory/image-use-policy/",
+      "credit": "NASA MODIS · recadrage 2014",
+      "rights_checked": true
+    },
+    "p2016": {
+      "file": "assets/aral/5fba35b625ba981bf287a4f9a248a098afb16873a0af6140a678fe099c9a0e23.jpg",
+      "sha256": "5fba35b625ba981bf287a4f9a248a098afb16873a0af6140a678fe099c9a0e23",
+      "kind": "archive",
+      "media": "image",
+      "provider": "NASA MODIS 2016",
+      "page": "https://science.nasa.gov/earth/earth-observatory/world-of-change/aral-sea/all-images/",
+      "license": "Public domain",
+      "license_url": "https://science.nasa.gov/earth/earth-observatory/image-use-policy/",
+      "credit": "NASA MODIS · recadrage 2016",
+      "rights_checked": true
+    },
+    "p38": {
+      "file": "assets/aral/442bd9c3e71babd880e9aee8fbacf82a6970a4972d31f0747235d6154f107144.jpg",
+      "sha256": "442bd9c3e71babd880e9aee8fbacf82a6970a4972d31f0747235d6154f107144",
+      "kind": "archive",
+      "media": "image",
+      "provider": "ESA Sentinel-2",
+      "page": "https://commons.wikimedia.org/wiki/File:Dike_Kokaral_2021-05-08_Sentinel-2_L2A_True_color.jpg",
+      "license": "Attribution",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Dike_Kokaral_2021-05-08_Sentinel-2_L2A_True_color.jpg#Licensing",
+      "credit": "Contains modified Copernicus Sentinel data 2021",
+      "rights_checked": true
+    },
+    "p2011": {
+      "file": "assets/aral/0aec1af0a8bff5b91ffacb55700fa7c34d18fb2070152ffe25a836bef7067742.jpg",
+      "sha256": "0aec1af0a8bff5b91ffacb55700fa7c34d18fb2070152ffe25a836bef7067742",
+      "kind": "archive",
+      "media": "image",
+      "provider": "NASA MODIS 2011",
+      "page": "https://science.nasa.gov/earth/earth-observatory/world-of-change/aral-sea/all-images/",
+      "license": "Public domain",
+      "license_url": "https://science.nasa.gov/earth/earth-observatory/image-use-policy/",
+      "credit": "NASA MODIS · recadrage 2011",
+      "rights_checked": true
+    },
+    "p2017": {
+      "file": "assets/aral/a461098bcd47250e22cb7a7390fb202a147e6e1dfab83942ce99d9dc7e78c6ac.jpg",
+      "sha256": "a461098bcd47250e22cb7a7390fb202a147e6e1dfab83942ce99d9dc7e78c6ac",
+      "kind": "archive",
+      "media": "image",
+      "provider": "NASA MODIS 2017",
+      "page": "https://science.nasa.gov/earth/earth-observatory/world-of-change/aral-sea/all-images/",
+      "license": "Public domain",
+      "license_url": "https://science.nasa.gov/earth/earth-observatory/image-use-policy/",
+      "credit": "NASA MODIS · recadrage 2017",
+      "rights_checked": true
+    },
+    "p36": {
+      "file": "assets/aral/d6e2afcb0387ce3a4d560197964d2293d0c2702a1eb8f41e81324a57df1499a7.jpg",
+      "sha256": "d6e2afcb0387ce3a4d560197964d2293d0c2702a1eb8f41e81324a57df1499a7",
+      "kind": "archive",
+      "media": "image",
+      "provider": "dpp_emye CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Kazakh_fisherman_Aralsk.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "credit": "dpp_emye · recadrage 36",
+      "rights_checked": true
+    }
+  },
+  "shots": [
+    {
+      "start": [
+        0,
+        0
+      ],
+      "asset": "p34",
+      "accent": "lac",
+      "direction": {
+        "camera": "push",
+        "strength": 0.3,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Mouvement lent pour préserver les détails."
+      }
+    },
+    {
+      "start": [
+        0,
+        12
+      ],
+      "asset": "p35",
+      "accent": "mer",
+      "direction": {
+        "camera": "pull",
+        "strength": 0.3,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Mouvement lent pour préserver les détails."
+      }
+    },
+    {
+      "start": [
+        0,
+        20
+      ],
+      "asset": "p20",
+      "accent": "monde",
+      "direction": {
+        "camera": "push",
+        "strength": 0.3,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Mouvement lent pour préserver les détails."
+      }
+    },
+    {
+      "start": [
+        0,
+        31
+      ],
+      "asset": "p2000",
+      "accent": "droite",
+      "direction": {
+        "camera": "pull",
+        "strength": 0.3,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Mouvement lent pour préserver les détails."
+      }
+    },
+    {
+      "start": [
+        0,
+        44
+      ],
+      "asset": "p18",
+      "accent": "champs",
+      "direction": {
+        "camera": "push",
+        "strength": 0.3,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Mouvement lent pour préserver les détails."
+      }
+    },
+    {
+      "start": [
+        1,
+        0
+      ],
+      "asset": "p2003",
+      "accent": "fleuves",
+      "direction": {
+        "camera": "pull",
+        "strength": 0.3,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Mouvement lent pour préserver les détails."
+      }
+    },
+    {
+      "start": [
+        1,
+        9
+      ],
+      "asset": "p2005",
+      "accent": "cultures",
+      "direction": {
+        "camera": "push",
+        "strength": 0.3,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Mouvement lent pour préserver les détails."
+      }
+    },
+    {
+      "start": [
+        1,
+        14
+      ],
+      "asset": "p2007",
+      "accent": "s’évaporer",
+      "direction": {
+        "camera": "pull",
+        "strength": 0.3,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Mouvement lent pour préserver les détails."
+      }
+    },
+    {
+      "start": [
+        1,
+        22
+      ],
+      "asset": "p23",
+      "accent": "sèche",
+      "direction": {
+        "camera": "push",
+        "strength": 0.3,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Mouvement lent pour préserver les détails."
+      }
+    },
+    {
+      "start": [
+        1,
+        31
+      ],
+      "asset": "p24",
+      "accent": "nouveau",
+      "direction": {
+        "camera": "pull",
+        "strength": 0.3,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Mouvement lent pour préserver les détails."
+      }
+    },
+    {
+      "start": [
+        2,
+        0
+      ],
+      "asset": "p2012",
+      "accent": "sauvée",
+      "direction": {
+        "camera": "push",
+        "strength": 0.3,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Mouvement lent pour préserver les détails."
+      }
+    },
+    {
+      "start": [
+        2,
+        8
+      ],
+      "asset": "p2014",
+      "accent": "sec",
+      "direction": {
+        "camera": "pull",
+        "strength": 0.3,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Mouvement lent pour préserver les détails."
+      }
+    },
+    {
+      "start": [
+        2,
+        20
+      ],
+      "asset": "p2016",
+      "accent": "joue",
+      "direction": {
+        "camera": "push",
+        "strength": 0.3,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Mouvement lent pour préserver les détails."
+      }
+    },
+    {
+      "start": [
+        2,
+        29
+      ],
+      "asset": "p38",
+      "accent": "eau",
+      "direction": {
+        "camera": "pull",
+        "strength": 0.3,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Mouvement lent pour préserver les détails."
+      }
+    },
+    {
+      "start": [
+        2,
+        38
+      ],
+      "asset": "p2005",
+      "accent": "digue",
+      "direction": {
+        "camera": "push",
+        "strength": 0.3,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Mouvement lent pour préserver les détails."
+      }
+    },
+    {
+      "start": [
+        3,
+        0
+      ],
+      "asset": "p38",
+      "accent": "Syr-Daria",
+      "direction": {
+        "camera": "pull",
+        "strength": 0.3,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Mouvement lent pour préserver les détails."
+      }
+    },
+    {
+      "start": [
+        3,
+        10
+      ],
+      "asset": "p2011",
+      "accent": "mètres",
+      "direction": {
+        "camera": "push",
+        "strength": 0.3,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Mouvement lent pour préserver les détails."
+      }
+    },
+    {
+      "start": [
+        3,
+        17
+      ],
+      "asset": "p2017",
+      "accent": "salée",
+      "direction": {
+        "camera": "pull",
+        "strength": 0.3,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Mouvement lent pour préserver les détails."
+      }
+    },
+    {
+      "start": [
+        3,
+        21
+      ],
+      "asset": "p36",
+      "accent": "vivre",
+      "direction": {
+        "camera": "push",
+        "strength": 0.3,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Mouvement lent pour préserver les détails."
+      }
+    },
+    {
+      "start": [
+        3,
+        30
+      ],
+      "asset": "p35",
+      "accent": "mer",
+      "direction": {
+        "camera": "pull",
+        "strength": 0.3,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Mouvement lent pour préserver les détails."
+      }
+    },
+    {
+      "start": [
+        3,
+        39
+      ],
+      "asset": "p34",
+      "accent": "celle-ci",
+      "direction": {
+        "camera": "pull",
+        "strength": 0.3,
+        "transition": "cut",
+        "atmosphere": "none",
+        "sound": "none",
+        "reason": "Mouvement lent pour préserver les détails."
+      }
+    }
+  ],
+  "speed": 1.13
+}
