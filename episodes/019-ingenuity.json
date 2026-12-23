@@ -1,626 +1,626 @@
 {
-  "version": 4,
-  "format": "long",
-  "flex_timing": true,
-  "id": "019-ingenuity",
-  "date": "2026-12-23",
-  "title": "Ingenuity, l’éclaireur de Mars",
-  "description": "Que voit cet hélicoptère quand les cailloux disparaissent ? #Mars #Ingenuity #NASA #HistoireVraie #fyp",
-  "cover_title": "CINQ VOLS",
-  "cover_impact": "PRÉVUS",
-  "cover_footer": "MARS • 2021",
-  "cover_shot": 0,
-  "facts": [
-    {
-      "claim": "Cinq vols prévus en trente jours, 72 réalisés.",
-      "verified": true,
-      "url": "https://www.nasa.gov/news-release/after-three-years-on-mars-nasas-ingenuity-helicopter-mission-ends/"
+    "version": 4,
+    "format": "long",
+    "flex_timing": true,
+    "id": "019-ingenuity",
+    "date": "2026-12-23",
+    "title": "Ingenuity, l’éclaireur de Mars",
+    "description": "Que voit cet hélicoptère quand les cailloux disparaissent ? #Mars #Ingenuity #NASA #HistoireVraie #fyp",
+    "cover_title": "CINQ VOLS",
+    "cover_impact": "PRÉVUS",
+    "cover_footer": "MARS • 2021",
+    "cover_shot": 0,
+    "facts": [
+        {
+            "claim": "Cinq vols prévus en trente jours, 72 réalisés.",
+            "verified": true,
+            "url": "https://www.nasa.gov/news-release/after-three-years-on-mars-nasas-ingenuity-helicopter-mission-ends/"
+        },
+        {
+            "claim": "Atterrissage brutal lié probablement au manque de repères.",
+            "verified": true,
+            "url": "https://www.jpl.nasa.gov/images/pia26482-ingenuitys-hard-landing/"
+        }
+    ],
+    "editorial": {
+        "topic": "Exploration de Mars",
+        "structure": "Du premier décollage à l’ombre de la pale",
+        "hook": "Cinq vols prévus. Presque trois ans plus tard, il vole encore.",
+        "experiment": "Contradiction chiffrée comme DART et Londres. Variantes envisagées : Regarde cette ombre, un morceau a disparu. / Comment piloter un hélicoptère sur Mars sans joystick ?",
+        "beats": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18
+        ]
     },
-    {
-      "claim": "Atterrissage brutal lié probablement au manque de repères.",
-      "verified": true,
-      "url": "https://www.jpl.nasa.gov/images/pia26482-ingenuitys-hard-landing/"
-    }
-  ],
-  "editorial": {
-    "topic": "Exploration de Mars",
-    "structure": "Du premier décollage à l’ombre de la pale",
-    "hook": "Cinq vols prévus. Presque trois ans plus tard, il vole encore.",
-    "experiment": "Contradiction chiffrée comme DART et Londres. Variantes envisagées : Regarde cette ombre, un morceau a disparu. / Comment piloter un hélicoptère sur Mars sans joystick ?",
-    "beats": [
-      2,
-      4,
-      6,
-      8,
-      10,
-      12,
-      14,
-      16,
-      18
-    ]
-  },
-  "music_lift": 8,
-  "paragraphs": [
-    {
-      "text": "Cinq vols prévus. Presque trois ans plus tard, il vole encore. Pourtant, cet engin pèse à peine un kilo huit. Il arrive sur Mars, accroché sous le ventre d’un robot. Voici le robot qui l’a déposé. Et sous son fuselage, une caméra regarde droit vers le sol."
+    "music_lift": 8,
+    "paragraphs": [
+        {
+            "text": "Cinq vols prévus. Presque trois ans plus tard, il vole encore. Il pèse seulement un kilo huit. Il arrive sur Mars, accroché sous le ventre d’un robot. Voici le robot qui l’a déposé. Et sous son fuselage, une caméra regarde droit vers le sol."
+        },
+        {
+            "text": "En avril deux mille vingt et un, Ingenuity décolle. Premier vol motorisé sur une autre planète. La NASA lui avait réservé trente jours pour ses essais. Mais après le cinquième vol, sa mission change. Désormais, il part en éclaireur pour le robot."
+        },
+        {
+            "text": "Il photographie les terrains à explorer. Son secret ? Cette fameuse caméra. Regarde les cailloux. Quand l’hélicoptère avance, ils défilent sous lui. En comparant deux images, son ordinateur estime sa vitesse. Mais au-dessus du sable, que reste-t-il comme repères ?"
+        },
+        {
+            "text": "En janvier deux mille vingt-quatre, il survole des dunes. Privé de repères, il aurait touché le sol en glissant de côté. Regarde cette ombre. Il manque un bout de pale. Le bilan ? Plus de deux heures dans les airs. Soixante-douze vols sur Mars. Et au départ, sur le papier ?"
+        }
+    ],
+    "assets": {
+        "p0": {
+            "file": "assets/ingenuity/681b9c563edcb3aa1bf2eed9c33c5f5e225b3b647cb44780f3b0d2552133636d.jpg",
+            "sha256": "681b9c563edcb3aa1bf2eed9c33c5f5e225b3b647cb44780f3b0d2552133636d",
+            "kind": "illustration",
+            "provider": "NASA/JPL",
+            "page": "https://images.nasa.gov/details/PIA24466",
+            "license": "Public domain",
+            "license_url": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+            "credit": "NASA/JPL-Caltech · PIA24466",
+            "rights_checked": true,
+            "media": "image"
+        },
+        "p1": {
+            "file": "assets/ingenuity/f1f765f9a7ba0e9fc116791d3f14ece35aea7db00a9fb2c9020ad56c730b1f53.jpg",
+            "sha256": "f1f765f9a7ba0e9fc116791d3f14ece35aea7db00a9fb2c9020ad56c730b1f53",
+            "kind": "archive",
+            "provider": "NASA/JPL",
+            "page": "https://images.nasa.gov/details/PIA23882",
+            "license": "Public domain",
+            "license_url": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+            "credit": "NASA/JPL-Caltech · PIA23882",
+            "rights_checked": true,
+            "media": "image"
+        },
+        "p2": {
+            "file": "assets/ingenuity/947bc9d40829af73b349a1574fdf2481626c84951556da1c464175bd9a1d676d.jpg",
+            "sha256": "947bc9d40829af73b349a1574fdf2481626c84951556da1c464175bd9a1d676d",
+            "kind": "illustration",
+            "provider": "NASA/JPL",
+            "page": "https://images.nasa.gov/details/PIA23962",
+            "license": "Public domain",
+            "license_url": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+            "credit": "NASA/JPL-Caltech · PIA23962",
+            "rights_checked": true,
+            "media": "image"
+        },
+        "p3": {
+            "file": "assets/ingenuity/73475f0cd21960d0b2e11553a5fcc2e6077a5afcfa36ad3d71e8284926feed21.jpg",
+            "sha256": "73475f0cd21960d0b2e11553a5fcc2e6077a5afcfa36ad3d71e8284926feed21",
+            "kind": "archive",
+            "provider": "NASA/JPL",
+            "page": "https://images.nasa.gov/details/PIA24542",
+            "license": "Public domain",
+            "license_url": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+            "credit": "NASA/JPL-Caltech/MSSS · PIA24542",
+            "rights_checked": true,
+            "media": "image"
+        },
+        "p4": {
+            "file": "assets/ingenuity/f221c93ddf5ee66e2475fc8bff0ace9a2277316c19cab1d190a947fe954f4aa8.jpg",
+            "sha256": "f221c93ddf5ee66e2475fc8bff0ace9a2277316c19cab1d190a947fe954f4aa8",
+            "kind": "archive",
+            "provider": "NASA/JPL",
+            "page": "https://images.nasa.gov/details/PIA23969",
+            "license": "Public domain",
+            "license_url": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+            "credit": "NASA/JPL-Caltech · PIA23969",
+            "rights_checked": true,
+            "media": "image"
+        },
+        "p5": {
+            "file": "assets/ingenuity/5994e979274b0fa4f132595691257a84266286f0670d38d050bcab0b20fb1d37.jpg",
+            "sha256": "5994e979274b0fa4f132595691257a84266286f0670d38d050bcab0b20fb1d37",
+            "kind": "archive",
+            "provider": "NASA/JPL",
+            "page": "https://images.nasa.gov/details/PIA24594",
+            "license": "Public domain",
+            "license_url": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+            "credit": "NASA/JPL-Caltech/MSSS · PIA24594",
+            "rights_checked": true,
+            "media": "image"
+        },
+        "p6": {
+            "file": "assets/ingenuity/d43a7b1c140ecbd785dc03100a7e4f4f4cf6ad57ffa11d2e44dbf3218c93071a.jpg",
+            "sha256": "d43a7b1c140ecbd785dc03100a7e4f4f4cf6ad57ffa11d2e44dbf3218c93071a",
+            "kind": "archive",
+            "provider": "NASA/JPL",
+            "page": "https://images.nasa.gov/details/PIA24644",
+            "license": "Public domain",
+            "license_url": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+            "credit": "NASA/JPL-Caltech · PIA24644",
+            "rights_checked": true,
+            "media": "image"
+        },
+        "p7": {
+            "file": "assets/ingenuity/671fe989a77585c91e15521aae326e0e38e23dccd7a5c11797861df339db94f7.jpg",
+            "sha256": "671fe989a77585c91e15521aae326e0e38e23dccd7a5c11797861df339db94f7",
+            "kind": "archive",
+            "provider": "NASA/JPL",
+            "page": "https://images.nasa.gov/details/PIA24440",
+            "license": "Public domain",
+            "license_url": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+            "credit": "NASA/JPL-Caltech · PIA24440",
+            "rights_checked": true,
+            "media": "image"
+        },
+        "p8": {
+            "file": "assets/ingenuity/fddc7735be3e04f0181d2a0048543600726ef93e950389b16365816c46133b00.jpg",
+            "sha256": "fddc7735be3e04f0181d2a0048543600726ef93e950389b16365816c46133b00",
+            "kind": "archive",
+            "provider": "NASA/JPL",
+            "page": "https://images.nasa.gov/details/PIA24599",
+            "license": "Public domain",
+            "license_url": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+            "credit": "NASA/JPL-Caltech/MSSS · PIA24599",
+            "rights_checked": true,
+            "media": "image"
+        },
+        "p9": {
+            "file": "assets/ingenuity/c7d8a8c660c3365047c51e077d3de903ad3ac35baa1e4fe2516d812edbadfdcf.jpg",
+            "sha256": "c7d8a8c660c3365047c51e077d3de903ad3ac35baa1e4fe2516d812edbadfdcf",
+            "kind": "archive",
+            "provider": "NASA/JPL",
+            "page": "https://images.nasa.gov/details/PIA24690",
+            "license": "Public domain",
+            "license_url": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+            "credit": "NASA/JPL-Caltech · PIA24690",
+            "rights_checked": true,
+            "media": "image"
+        },
+        "p10": {
+            "file": "assets/ingenuity/9aa0c5e7a67a3e9412f04a55cd6566745cd4dce389a8441fad52ae1e1bac5750.jpg",
+            "sha256": "9aa0c5e7a67a3e9412f04a55cd6566745cd4dce389a8441fad52ae1e1bac5750",
+            "kind": "archive",
+            "provider": "NASA/JPL",
+            "page": "https://images.nasa.gov/details/PIA25687",
+            "license": "Public domain",
+            "license_url": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+            "credit": "NASA/JPL-Caltech · PIA25687",
+            "rights_checked": true,
+            "media": "image"
+        },
+        "p12": {
+            "file": "assets/ingenuity/e89c97d27549463aaec13039e01d41b7750e6edf5418754e2f779d3af9899a88.jpg",
+            "sha256": "e89c97d27549463aaec13039e01d41b7750e6edf5418754e2f779d3af9899a88",
+            "kind": "archive",
+            "provider": "NASA/JPL",
+            "page": "https://images.nasa.gov/details/PIA25881",
+            "license": "Public domain",
+            "license_url": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+            "credit": "NASA/JPL-Caltech/MSSS · PIA25881",
+            "rights_checked": true,
+            "media": "image"
+        },
+        "p18": {
+            "file": "assets/ingenuity/c6e6cc59f07b4bf08d2591c51b18ce38a3e0d774f648e1f99685fd837b4b7e37.jpg",
+            "sha256": "c6e6cc59f07b4bf08d2591c51b18ce38a3e0d774f648e1f99685fd837b4b7e37",
+            "kind": "archive",
+            "provider": "NASA/JPL",
+            "page": "https://images.nasa.gov/details/PIA24721",
+            "license": "Public domain",
+            "license_url": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+            "credit": "NASA/JPL-Caltech · PIA24721",
+            "rights_checked": true,
+            "media": "image"
+        },
+        "p13": {
+            "file": "assets/ingenuity/9bb9f46c4a4ad19b94c69e4763d6652b7accae23b694334e8ecf493a46251b90.jpg",
+            "sha256": "9bb9f46c4a4ad19b94c69e4763d6652b7accae23b694334e8ecf493a46251b90",
+            "kind": "archive",
+            "provider": "NASA/JPL",
+            "page": "https://images.nasa.gov/details/PIA24598",
+            "license": "Public domain",
+            "license_url": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+            "credit": "NASA/JPL-Caltech · PIA24598",
+            "rights_checked": true,
+            "media": "image"
+        },
+        "p11": {
+            "file": "assets/ingenuity/2f83abbc042a8781fbadf8614ba6ef1f120e146523ad4b0292c4b887803bb3ea.jpg",
+            "sha256": "2f83abbc042a8781fbadf8614ba6ef1f120e146523ad4b0292c4b887803bb3ea",
+            "kind": "archive",
+            "provider": "NASA/JPL",
+            "page": "https://images.nasa.gov/details/PIA25918",
+            "license": "Public domain",
+            "license_url": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+            "credit": "NASA/JPL-Caltech · PIA25918",
+            "rights_checked": true,
+            "media": "image"
+        },
+        "p17": {
+            "file": "assets/ingenuity/4acfdf587e539a613f164fe21c6b865e56cb8dd2e6d71abe2675ac1dca9c9831.jpg",
+            "sha256": "4acfdf587e539a613f164fe21c6b865e56cb8dd2e6d71abe2675ac1dca9c9831",
+            "kind": "illustration",
+            "provider": "NASA/JPL",
+            "page": "https://images.nasa.gov/details/PIA23720",
+            "license": "Public domain",
+            "license_url": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+            "credit": "NASA/JPL-Caltech · PIA23720",
+            "rights_checked": true,
+            "media": "image"
+        },
+        "p14": {
+            "file": "assets/ingenuity/30c72455b7e9e982c7760dc1ef3ee64b06b99cbea7db677eb50b235bb6f9b799.jpg",
+            "sha256": "30c72455b7e9e982c7760dc1ef3ee64b06b99cbea7db677eb50b235bb6f9b799",
+            "kind": "illustration",
+            "provider": "NASA/JPL",
+            "page": "https://images.nasa.gov/details/PIA26482",
+            "license": "Public domain",
+            "license_url": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+            "credit": "NASA/JPL-Caltech · PIA26482",
+            "rights_checked": true,
+            "media": "image"
+        },
+        "p15": {
+            "file": "assets/ingenuity/4a929e473217eefc5255b2f17addfb39c49916b6c3d7ce6cf99c95d19d7591b8.jpg",
+            "sha256": "4a929e473217eefc5255b2f17addfb39c49916b6c3d7ce6cf99c95d19d7591b8",
+            "kind": "archive",
+            "provider": "NASA/JPL",
+            "page": "https://images.nasa.gov/details/PIA26243",
+            "license": "Public domain",
+            "license_url": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+            "credit": "NASA/JPL-Caltech · PIA26243",
+            "rights_checked": true,
+            "media": "image"
+        },
+        "p16": {
+            "file": "assets/ingenuity/9085c0c56b5ccc15e3950531d48187c52c02dbe2a842f64b31a02c323979c78e.jpg",
+            "sha256": "9085c0c56b5ccc15e3950531d48187c52c02dbe2a842f64b31a02c323979c78e",
+            "kind": "archive",
+            "provider": "NASA/JPL",
+            "page": "https://images.nasa.gov/details/PIA26317",
+            "license": "Public domain",
+            "license_url": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+            "credit": "NASA/JPL-Caltech · PIA26317",
+            "rights_checked": true,
+            "media": "image"
+        }
     },
-    {
-      "text": "Le dix-neuf avril deux mille vingt et un, Ingenuity décolle. Pour la première fois, un engin motorisé vole sur une autre planète. La NASA lui avait réservé trente jours pour ses essais. Mais après le cinquième vol, sa mission change. Désormais, il part en éclaireur pour le robot."
-    },
-    {
-      "text": "Il photographie des terrains que les ingénieurs veulent explorer. Et pour se repérer, il utilise cette fameuse caméra. Regarde les cailloux. Quand l’hélicoptère avance, ils défilent sous lui. En comparant deux images, son ordinateur estime sa vitesse. Mais au-dessus du sable, que reste-t-il comme repères ?"
-    },
-    {
-      "text": "En janvier deux mille vingt-quatre, il survole des dunes presque uniformes. Privé de repères, il aurait touché le sol en glissant de côté. Sur cette ombre, regarde le bout de la pale. Il manque un morceau. Le bilan ? Plus de deux heures dans les airs. Soixante-douze vols sur Mars. Et au départ, sur le papier ?"
-    }
-  ],
-  "assets": {
-    "p0": {
-      "file": "assets/ingenuity/681b9c563edcb3aa1bf2eed9c33c5f5e225b3b647cb44780f3b0d2552133636d.jpg",
-      "sha256": "681b9c563edcb3aa1bf2eed9c33c5f5e225b3b647cb44780f3b0d2552133636d",
-      "kind": "illustration",
-      "provider": "NASA/JPL",
-      "page": "https://images.nasa.gov/details/PIA24466",
-      "license": "Public domain",
-      "license_url": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
-      "credit": "NASA/JPL-Caltech · PIA24466",
-      "rights_checked": true,
-      "media": "image"
-    },
-    "p1": {
-      "file": "assets/ingenuity/f1f765f9a7ba0e9fc116791d3f14ece35aea7db00a9fb2c9020ad56c730b1f53.jpg",
-      "sha256": "f1f765f9a7ba0e9fc116791d3f14ece35aea7db00a9fb2c9020ad56c730b1f53",
-      "kind": "archive",
-      "provider": "NASA/JPL",
-      "page": "https://images.nasa.gov/details/PIA23882",
-      "license": "Public domain",
-      "license_url": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
-      "credit": "NASA/JPL-Caltech · PIA23882",
-      "rights_checked": true,
-      "media": "image"
-    },
-    "p2": {
-      "file": "assets/ingenuity/947bc9d40829af73b349a1574fdf2481626c84951556da1c464175bd9a1d676d.jpg",
-      "sha256": "947bc9d40829af73b349a1574fdf2481626c84951556da1c464175bd9a1d676d",
-      "kind": "illustration",
-      "provider": "NASA/JPL",
-      "page": "https://images.nasa.gov/details/PIA23962",
-      "license": "Public domain",
-      "license_url": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
-      "credit": "NASA/JPL-Caltech · PIA23962",
-      "rights_checked": true,
-      "media": "image"
-    },
-    "p3": {
-      "file": "assets/ingenuity/73475f0cd21960d0b2e11553a5fcc2e6077a5afcfa36ad3d71e8284926feed21.jpg",
-      "sha256": "73475f0cd21960d0b2e11553a5fcc2e6077a5afcfa36ad3d71e8284926feed21",
-      "kind": "archive",
-      "provider": "NASA/JPL",
-      "page": "https://images.nasa.gov/details/PIA24542",
-      "license": "Public domain",
-      "license_url": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
-      "credit": "NASA/JPL-Caltech/MSSS · PIA24542",
-      "rights_checked": true,
-      "media": "image"
-    },
-    "p4": {
-      "file": "assets/ingenuity/f221c93ddf5ee66e2475fc8bff0ace9a2277316c19cab1d190a947fe954f4aa8.jpg",
-      "sha256": "f221c93ddf5ee66e2475fc8bff0ace9a2277316c19cab1d190a947fe954f4aa8",
-      "kind": "archive",
-      "provider": "NASA/JPL",
-      "page": "https://images.nasa.gov/details/PIA23969",
-      "license": "Public domain",
-      "license_url": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
-      "credit": "NASA/JPL-Caltech · PIA23969",
-      "rights_checked": true,
-      "media": "image"
-    },
-    "p5": {
-      "file": "assets/ingenuity/5994e979274b0fa4f132595691257a84266286f0670d38d050bcab0b20fb1d37.jpg",
-      "sha256": "5994e979274b0fa4f132595691257a84266286f0670d38d050bcab0b20fb1d37",
-      "kind": "archive",
-      "provider": "NASA/JPL",
-      "page": "https://images.nasa.gov/details/PIA24594",
-      "license": "Public domain",
-      "license_url": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
-      "credit": "NASA/JPL-Caltech/MSSS · PIA24594",
-      "rights_checked": true,
-      "media": "image"
-    },
-    "p6": {
-      "file": "assets/ingenuity/d43a7b1c140ecbd785dc03100a7e4f4f4cf6ad57ffa11d2e44dbf3218c93071a.jpg",
-      "sha256": "d43a7b1c140ecbd785dc03100a7e4f4f4cf6ad57ffa11d2e44dbf3218c93071a",
-      "kind": "archive",
-      "provider": "NASA/JPL",
-      "page": "https://images.nasa.gov/details/PIA24644",
-      "license": "Public domain",
-      "license_url": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
-      "credit": "NASA/JPL-Caltech · PIA24644",
-      "rights_checked": true,
-      "media": "image"
-    },
-    "p7": {
-      "file": "assets/ingenuity/671fe989a77585c91e15521aae326e0e38e23dccd7a5c11797861df339db94f7.jpg",
-      "sha256": "671fe989a77585c91e15521aae326e0e38e23dccd7a5c11797861df339db94f7",
-      "kind": "archive",
-      "provider": "NASA/JPL",
-      "page": "https://images.nasa.gov/details/PIA24440",
-      "license": "Public domain",
-      "license_url": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
-      "credit": "NASA/JPL-Caltech · PIA24440",
-      "rights_checked": true,
-      "media": "image"
-    },
-    "p8": {
-      "file": "assets/ingenuity/fddc7735be3e04f0181d2a0048543600726ef93e950389b16365816c46133b00.jpg",
-      "sha256": "fddc7735be3e04f0181d2a0048543600726ef93e950389b16365816c46133b00",
-      "kind": "archive",
-      "provider": "NASA/JPL",
-      "page": "https://images.nasa.gov/details/PIA24599",
-      "license": "Public domain",
-      "license_url": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
-      "credit": "NASA/JPL-Caltech/MSSS · PIA24599",
-      "rights_checked": true,
-      "media": "image"
-    },
-    "p9": {
-      "file": "assets/ingenuity/c7d8a8c660c3365047c51e077d3de903ad3ac35baa1e4fe2516d812edbadfdcf.jpg",
-      "sha256": "c7d8a8c660c3365047c51e077d3de903ad3ac35baa1e4fe2516d812edbadfdcf",
-      "kind": "archive",
-      "provider": "NASA/JPL",
-      "page": "https://images.nasa.gov/details/PIA24690",
-      "license": "Public domain",
-      "license_url": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
-      "credit": "NASA/JPL-Caltech · PIA24690",
-      "rights_checked": true,
-      "media": "image"
-    },
-    "p10": {
-      "file": "assets/ingenuity/9aa0c5e7a67a3e9412f04a55cd6566745cd4dce389a8441fad52ae1e1bac5750.jpg",
-      "sha256": "9aa0c5e7a67a3e9412f04a55cd6566745cd4dce389a8441fad52ae1e1bac5750",
-      "kind": "archive",
-      "provider": "NASA/JPL",
-      "page": "https://images.nasa.gov/details/PIA25687",
-      "license": "Public domain",
-      "license_url": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
-      "credit": "NASA/JPL-Caltech · PIA25687",
-      "rights_checked": true,
-      "media": "image"
-    },
-    "p12": {
-      "file": "assets/ingenuity/e89c97d27549463aaec13039e01d41b7750e6edf5418754e2f779d3af9899a88.jpg",
-      "sha256": "e89c97d27549463aaec13039e01d41b7750e6edf5418754e2f779d3af9899a88",
-      "kind": "archive",
-      "provider": "NASA/JPL",
-      "page": "https://images.nasa.gov/details/PIA25881",
-      "license": "Public domain",
-      "license_url": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
-      "credit": "NASA/JPL-Caltech/MSSS · PIA25881",
-      "rights_checked": true,
-      "media": "image"
-    },
-    "p18": {
-      "file": "assets/ingenuity/c6e6cc59f07b4bf08d2591c51b18ce38a3e0d774f648e1f99685fd837b4b7e37.jpg",
-      "sha256": "c6e6cc59f07b4bf08d2591c51b18ce38a3e0d774f648e1f99685fd837b4b7e37",
-      "kind": "archive",
-      "provider": "NASA/JPL",
-      "page": "https://images.nasa.gov/details/PIA24721",
-      "license": "Public domain",
-      "license_url": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
-      "credit": "NASA/JPL-Caltech · PIA24721",
-      "rights_checked": true,
-      "media": "image"
-    },
-    "p13": {
-      "file": "assets/ingenuity/9bb9f46c4a4ad19b94c69e4763d6652b7accae23b694334e8ecf493a46251b90.jpg",
-      "sha256": "9bb9f46c4a4ad19b94c69e4763d6652b7accae23b694334e8ecf493a46251b90",
-      "kind": "archive",
-      "provider": "NASA/JPL",
-      "page": "https://images.nasa.gov/details/PIA24598",
-      "license": "Public domain",
-      "license_url": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
-      "credit": "NASA/JPL-Caltech · PIA24598",
-      "rights_checked": true,
-      "media": "image"
-    },
-    "p11": {
-      "file": "assets/ingenuity/2f83abbc042a8781fbadf8614ba6ef1f120e146523ad4b0292c4b887803bb3ea.jpg",
-      "sha256": "2f83abbc042a8781fbadf8614ba6ef1f120e146523ad4b0292c4b887803bb3ea",
-      "kind": "archive",
-      "provider": "NASA/JPL",
-      "page": "https://images.nasa.gov/details/PIA25918",
-      "license": "Public domain",
-      "license_url": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
-      "credit": "NASA/JPL-Caltech · PIA25918",
-      "rights_checked": true,
-      "media": "image"
-    },
-    "p17": {
-      "file": "assets/ingenuity/4acfdf587e539a613f164fe21c6b865e56cb8dd2e6d71abe2675ac1dca9c9831.jpg",
-      "sha256": "4acfdf587e539a613f164fe21c6b865e56cb8dd2e6d71abe2675ac1dca9c9831",
-      "kind": "illustration",
-      "provider": "NASA/JPL",
-      "page": "https://images.nasa.gov/details/PIA23720",
-      "license": "Public domain",
-      "license_url": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
-      "credit": "NASA/JPL-Caltech · PIA23720",
-      "rights_checked": true,
-      "media": "image"
-    },
-    "p14": {
-      "file": "assets/ingenuity/30c72455b7e9e982c7760dc1ef3ee64b06b99cbea7db677eb50b235bb6f9b799.jpg",
-      "sha256": "30c72455b7e9e982c7760dc1ef3ee64b06b99cbea7db677eb50b235bb6f9b799",
-      "kind": "illustration",
-      "provider": "NASA/JPL",
-      "page": "https://images.nasa.gov/details/PIA26482",
-      "license": "Public domain",
-      "license_url": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
-      "credit": "NASA/JPL-Caltech · PIA26482",
-      "rights_checked": true,
-      "media": "image"
-    },
-    "p15": {
-      "file": "assets/ingenuity/4a929e473217eefc5255b2f17addfb39c49916b6c3d7ce6cf99c95d19d7591b8.jpg",
-      "sha256": "4a929e473217eefc5255b2f17addfb39c49916b6c3d7ce6cf99c95d19d7591b8",
-      "kind": "archive",
-      "provider": "NASA/JPL",
-      "page": "https://images.nasa.gov/details/PIA26243",
-      "license": "Public domain",
-      "license_url": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
-      "credit": "NASA/JPL-Caltech · PIA26243",
-      "rights_checked": true,
-      "media": "image"
-    },
-    "p16": {
-      "file": "assets/ingenuity/9085c0c56b5ccc15e3950531d48187c52c02dbe2a842f64b31a02c323979c78e.jpg",
-      "sha256": "9085c0c56b5ccc15e3950531d48187c52c02dbe2a842f64b31a02c323979c78e",
-      "kind": "archive",
-      "provider": "NASA/JPL",
-      "page": "https://images.nasa.gov/details/PIA26317",
-      "license": "Public domain",
-      "license_url": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
-      "credit": "NASA/JPL-Caltech · PIA26317",
-      "rights_checked": true,
-      "media": "image"
-    }
-  },
-  "shots": [
-    {
-      "start": [
-        0,
-        0
-      ],
-      "asset": "p0",
-      "accent": "vols",
-      "direction": {
-        "camera": "push",
-        "strength": 0.3,
-        "transition": "cut",
-        "atmosphere": "none",
-        "sound": "none",
-        "reason": "Mouvement lent pour préserver les détails."
-      }
-    },
-    {
-      "start": [
-        0,
-        11
-      ],
-      "asset": "p1",
-      "accent": "kilo",
-      "direction": {
-        "camera": "pull",
-        "strength": 0.3,
-        "transition": "cut",
-        "atmosphere": "none",
-        "sound": "none",
-        "reason": "Mouvement lent pour préserver les détails."
-      }
-    },
-    {
-      "start": [
-        0,
-        20
-      ],
-      "asset": "p2",
-      "accent": "ventre",
-      "direction": {
-        "camera": "push",
-        "strength": 0.3,
-        "transition": "cut",
-        "atmosphere": "none",
-        "sound": "none",
-        "reason": "Mouvement lent pour préserver les détails."
-      }
-    },
-    {
-      "start": [
-        0,
-        30
-      ],
-      "asset": "p3",
-      "accent": "robot",
-      "direction": {
-        "camera": "pull",
-        "strength": 0.3,
-        "transition": "cut",
-        "atmosphere": "none",
-        "sound": "none",
-        "reason": "Mouvement lent pour préserver les détails."
-      }
-    },
-    {
-      "start": [
-        0,
-        36
-      ],
-      "asset": "p4",
-      "accent": "caméra",
-      "direction": {
-        "camera": "push",
-        "strength": 0.3,
-        "transition": "cut",
-        "atmosphere": "none",
-        "sound": "none",
-        "reason": "Mouvement lent pour préserver les détails."
-      }
-    },
-    {
-      "start": [
-        1,
-        0
-      ],
-      "asset": "p5",
-      "accent": "décolle",
-      "direction": {
-        "camera": "pull",
-        "strength": 0.3,
-        "transition": "cut",
-        "atmosphere": "none",
-        "sound": "none",
-        "reason": "Mouvement lent pour préserver les détails."
-      }
-    },
-    {
-      "start": [
-        1,
-        10
-      ],
-      "asset": "p6",
-      "accent": "motorisé",
-      "direction": {
-        "camera": "push",
-        "strength": 0.3,
-        "transition": "cut",
-        "atmosphere": "none",
-        "sound": "none",
-        "reason": "Mouvement lent pour préserver les détails."
-      }
-    },
-    {
-      "start": [
-        1,
-        22
-      ],
-      "asset": "p7",
-      "accent": "trente",
-      "direction": {
-        "camera": "pull",
-        "strength": 0.3,
-        "transition": "cut",
-        "atmosphere": "none",
-        "sound": "none",
-        "reason": "Mouvement lent pour préserver les détails."
-      }
-    },
-    {
-      "start": [
-        1,
-        32
-      ],
-      "asset": "p8",
-      "accent": "mission",
-      "direction": {
-        "camera": "push",
-        "strength": 0.3,
-        "transition": "cut",
-        "atmosphere": "none",
-        "sound": "none",
-        "reason": "Mouvement lent pour préserver les détails."
-      }
-    },
-    {
-      "start": [
-        1,
-        40
-      ],
-      "asset": "p9",
-      "accent": "éclaireur",
-      "direction": {
-        "camera": "pull",
-        "strength": 0.3,
-        "transition": "cut",
-        "atmosphere": "none",
-        "sound": "none",
-        "reason": "Mouvement lent pour préserver les détails."
-      }
-    },
-    {
-      "start": [
-        2,
-        0
-      ],
-      "asset": "p10",
-      "accent": "terrains",
-      "direction": {
-        "camera": "push",
-        "strength": 0.3,
-        "transition": "cut",
-        "atmosphere": "none",
-        "sound": "none",
-        "reason": "Mouvement lent pour préserver les détails."
-      }
-    },
-    {
-      "start": [
-        2,
-        9
-      ],
-      "asset": "p12",
-      "accent": "caméra",
-      "direction": {
-        "camera": "pull",
-        "strength": 0.3,
-        "transition": "cut",
-        "atmosphere": "none",
-        "sound": "none",
-        "reason": "Mouvement lent pour préserver les détails."
-      }
-    },
-    {
-      "start": [
-        2,
-        18
-      ],
-      "asset": "p18",
-      "accent": "cailloux",
-      "direction": {
-        "camera": "push",
-        "strength": 0.3,
-        "transition": "cut",
-        "atmosphere": "none",
-        "sound": "none",
-        "reason": "Mouvement lent pour préserver les détails."
-      }
-    },
-    {
-      "start": [
-        2,
-        28
-      ],
-      "asset": "p13",
-      "accent": "vitesse",
-      "direction": {
-        "camera": "pull",
-        "strength": 0.3,
-        "transition": "cut",
-        "atmosphere": "none",
-        "sound": "none",
-        "reason": "Mouvement lent pour préserver les détails."
-      }
-    },
-    {
-      "start": [
-        2,
-        37
-      ],
-      "asset": "p11",
-      "accent": "sable",
-      "direction": {
-        "camera": "push",
-        "strength": 0.3,
-        "transition": "cut",
-        "atmosphere": "none",
-        "sound": "none",
-        "reason": "Mouvement lent pour préserver les détails."
-      }
-    },
-    {
-      "start": [
-        3,
-        0
-      ],
-      "asset": "p17",
-      "accent": "dunes",
-      "direction": {
-        "camera": "pull",
-        "strength": 0.3,
-        "transition": "cut",
-        "atmosphere": "none",
-        "sound": "none",
-        "reason": "Mouvement lent pour préserver les détails."
-      }
-    },
-    {
-      "start": [
-        3,
-        11
-      ],
-      "asset": "p14",
-      "accent": "glissant",
-      "direction": {
-        "camera": "push",
-        "strength": 0.3,
-        "transition": "cut",
-        "atmosphere": "none",
-        "sound": "none",
-        "reason": "Mouvement lent pour préserver les détails."
-      }
-    },
-    {
-      "start": [
-        3,
-        23
-      ],
-      "asset": "p15",
-      "accent": "pale",
-      "direction": {
-        "camera": "pull",
-        "strength": 0.3,
-        "transition": "cut",
-        "atmosphere": "none",
-        "sound": "none",
-        "reason": "Mouvement lent pour préserver les détails."
-      }
-    },
-    {
-      "start": [
-        3,
-        36
-      ],
-      "asset": "p16",
-      "accent": "heures",
-      "direction": {
-        "camera": "push",
-        "strength": 0.3,
-        "transition": "cut",
-        "atmosphere": "none",
-        "sound": "none",
-        "reason": "Mouvement lent pour préserver les détails."
-      }
-    },
-    {
-      "start": [
-        3,
-        46
-      ],
-      "asset": "p12",
-      "accent": "vols",
-      "direction": {
-        "camera": "pull",
-        "strength": 0.3,
-        "transition": "cut",
-        "atmosphere": "none",
-        "sound": "none",
-        "reason": "Mouvement lent pour préserver les détails."
-      }
-    },
-    {
-      "start": [
-        3,
-        50
-      ],
-      "asset": "p0",
-      "accent": "papier",
-      "direction": {
-        "camera": "pull",
-        "strength": 0.3,
-        "transition": "cut",
-        "atmosphere": "none",
-        "sound": "none",
-        "reason": "Mouvement lent pour préserver les détails."
-      }
-    }
-  ],
-  "speed": 1.12
+    "shots": [
+        {
+            "start": [
+                0,
+                0
+            ],
+            "asset": "p0",
+            "accent": "vols",
+            "direction": {
+                "camera": "push",
+                "strength": 0.3,
+                "transition": "cut",
+                "atmosphere": "none",
+                "sound": "none",
+                "reason": "Mouvement lent pour préserver les détails."
+            }
+        },
+        {
+            "start": [
+                0,
+                11
+            ],
+            "asset": "p1",
+            "accent": "kilo",
+            "direction": {
+                "camera": "pull",
+                "strength": 0.3,
+                "transition": "cut",
+                "atmosphere": "none",
+                "sound": "none",
+                "reason": "Mouvement lent pour préserver les détails."
+            }
+        },
+        {
+            "start": [
+                0,
+                17
+            ],
+            "asset": "p2",
+            "accent": "ventre",
+            "direction": {
+                "camera": "push",
+                "strength": 0.3,
+                "transition": "cut",
+                "atmosphere": "none",
+                "sound": "none",
+                "reason": "Mouvement lent pour préserver les détails."
+            }
+        },
+        {
+            "start": [
+                0,
+                27
+            ],
+            "asset": "p3",
+            "accent": "robot",
+            "direction": {
+                "camera": "pull",
+                "strength": 0.3,
+                "transition": "cut",
+                "atmosphere": "none",
+                "sound": "none",
+                "reason": "Mouvement lent pour préserver les détails."
+            }
+        },
+        {
+            "start": [
+                0,
+                33
+            ],
+            "asset": "p4",
+            "accent": "caméra",
+            "direction": {
+                "camera": "push",
+                "strength": 0.3,
+                "transition": "cut",
+                "atmosphere": "none",
+                "sound": "none",
+                "reason": "Mouvement lent pour préserver les détails."
+            }
+        },
+        {
+            "start": [
+                1,
+                0
+            ],
+            "asset": "p5",
+            "accent": "décolle",
+            "direction": {
+                "camera": "pull",
+                "strength": 0.3,
+                "transition": "cut",
+                "atmosphere": "none",
+                "sound": "none",
+                "reason": "Mouvement lent pour préserver les détails."
+            }
+        },
+        {
+            "start": [
+                1,
+                9
+            ],
+            "asset": "p6",
+            "accent": "motorisé",
+            "direction": {
+                "camera": "push",
+                "strength": 0.3,
+                "transition": "cut",
+                "atmosphere": "none",
+                "sound": "none",
+                "reason": "Mouvement lent pour préserver les détails."
+            }
+        },
+        {
+            "start": [
+                1,
+                16
+            ],
+            "asset": "p7",
+            "accent": "trente",
+            "direction": {
+                "camera": "pull",
+                "strength": 0.3,
+                "transition": "cut",
+                "atmosphere": "none",
+                "sound": "none",
+                "reason": "Mouvement lent pour préserver les détails."
+            }
+        },
+        {
+            "start": [
+                1,
+                26
+            ],
+            "asset": "p8",
+            "accent": "mission",
+            "direction": {
+                "camera": "push",
+                "strength": 0.3,
+                "transition": "cut",
+                "atmosphere": "none",
+                "sound": "none",
+                "reason": "Mouvement lent pour préserver les détails."
+            }
+        },
+        {
+            "start": [
+                1,
+                34
+            ],
+            "asset": "p9",
+            "accent": "éclaireur",
+            "direction": {
+                "camera": "pull",
+                "strength": 0.3,
+                "transition": "cut",
+                "atmosphere": "none",
+                "sound": "none",
+                "reason": "Mouvement lent pour préserver les détails."
+            }
+        },
+        {
+            "start": [
+                2,
+                0
+            ],
+            "asset": "p10",
+            "accent": "terrains",
+            "direction": {
+                "camera": "push",
+                "strength": 0.3,
+                "transition": "cut",
+                "atmosphere": "none",
+                "sound": "none",
+                "reason": "Mouvement lent pour préserver les détails."
+            }
+        },
+        {
+            "start": [
+                2,
+                6
+            ],
+            "asset": "p12",
+            "accent": "caméra",
+            "direction": {
+                "camera": "pull",
+                "strength": 0.3,
+                "transition": "cut",
+                "atmosphere": "none",
+                "sound": "none",
+                "reason": "Mouvement lent pour préserver les détails."
+            }
+        },
+        {
+            "start": [
+                2,
+                12
+            ],
+            "asset": "p18",
+            "accent": "cailloux",
+            "direction": {
+                "camera": "push",
+                "strength": 0.3,
+                "transition": "cut",
+                "atmosphere": "none",
+                "sound": "none",
+                "reason": "Mouvement lent pour préserver les détails."
+            }
+        },
+        {
+            "start": [
+                2,
+                22
+            ],
+            "asset": "p13",
+            "accent": "vitesse",
+            "direction": {
+                "camera": "pull",
+                "strength": 0.3,
+                "transition": "cut",
+                "atmosphere": "none",
+                "sound": "none",
+                "reason": "Mouvement lent pour préserver les détails."
+            }
+        },
+        {
+            "start": [
+                2,
+                31
+            ],
+            "asset": "p11",
+            "accent": "sable",
+            "direction": {
+                "camera": "push",
+                "strength": 0.3,
+                "transition": "cut",
+                "atmosphere": "none",
+                "sound": "none",
+                "reason": "Mouvement lent pour préserver les détails."
+            }
+        },
+        {
+            "start": [
+                3,
+                0
+            ],
+            "asset": "p17",
+            "accent": "dunes",
+            "direction": {
+                "camera": "pull",
+                "strength": 0.3,
+                "transition": "cut",
+                "atmosphere": "none",
+                "sound": "none",
+                "reason": "Mouvement lent pour préserver les détails."
+            }
+        },
+        {
+            "start": [
+                3,
+                9
+            ],
+            "asset": "p14",
+            "accent": "glissant",
+            "direction": {
+                "camera": "push",
+                "strength": 0.3,
+                "transition": "cut",
+                "atmosphere": "none",
+                "sound": "none",
+                "reason": "Mouvement lent pour préserver les détails."
+            }
+        },
+        {
+            "start": [
+                3,
+                21
+            ],
+            "asset": "p15",
+            "accent": "pale",
+            "direction": {
+                "camera": "pull",
+                "strength": 0.3,
+                "transition": "cut",
+                "atmosphere": "none",
+                "sound": "none",
+                "reason": "Mouvement lent pour préserver les détails."
+            }
+        },
+        {
+            "start": [
+                3,
+                30
+            ],
+            "asset": "p16",
+            "accent": "heures",
+            "direction": {
+                "camera": "push",
+                "strength": 0.3,
+                "transition": "cut",
+                "atmosphere": "none",
+                "sound": "none",
+                "reason": "Mouvement lent pour préserver les détails."
+            }
+        },
+        {
+            "start": [
+                3,
+                40
+            ],
+            "asset": "p12",
+            "accent": "vols",
+            "direction": {
+                "camera": "pull",
+                "strength": 0.3,
+                "transition": "cut",
+                "atmosphere": "none",
+                "sound": "none",
+                "reason": "Mouvement lent pour préserver les détails."
+            }
+        },
+        {
+            "start": [
+                3,
+                44
+            ],
+            "asset": "p0",
+            "accent": "papier",
+            "direction": {
+                "camera": "pull",
+                "strength": 0.3,
+                "transition": "cut",
+                "atmosphere": "none",
+                "sound": "none",
+                "reason": "Mouvement lent pour préserver les détails."
+            }
+        }
+    ],
+    "speed": 1.12
 }
